@@ -54,7 +54,7 @@ jobs:
           Compress-Archive -Path "release/G502 Hub" -DestinationPath G502Hub-windows-x64.zip -Force
           "{0:N1} MB  G502Hub.exe" -f ((Get-Item dist/G502Hub.exe).Length / 1MB)
           "{0:N1} MB  G502Hub-windows-x64.zip" -f ((Get-Item G502Hub-windows-x64.zip).Length / 1MB)
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: G502Hub-windows
           path: |
@@ -79,7 +79,7 @@ jobs:
           $notes | Set-Content release-notes.md -Encoding utf8
       - name: Attach to the release
         if: startsWith(github.ref, 'refs/tags/v')
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           body_path: release-notes.md
           files: |
