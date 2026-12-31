@@ -2,6 +2,9 @@
 
 Windows answers both directly (GetAsyncKeyState / GetKeyState), so nothing reads or grabs the
 keyboard and only the modifier and lock keys are ever looked at.
+
+Adapted from pxmouse (MIT license, https://github.com/Gianlz/pxmouse); its Linux keyboard reading
+was replaced by Windows' own answers in the Windows version.
 """
 
 from .. import winplat

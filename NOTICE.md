@@ -39,12 +39,8 @@ public source code and notes of other open-source projects (see
 the mouse itself. It contains no code from Logitech, and no Logitech software
 was decompiled to write it.
 
-The LIGHTSYNC bridge (`bridge/logitechled/`) is an independent implementation
-of the function names of Logitech's LED SDK, written so that games can talk to
-G502 Hub for interoperability. It contains no Logitech code or headers.
-
-CS2 and Dota 2 lighting uses Valve's Game State Integration, a feature Valve
-provides for exactly this purpose.
+The original G502 Hub's LIGHTSYNC bridge and its CS2 and Dota 2 lighting (Valve's
+Game State Integration) are not part of this Windows version.
 
 ## Third-party software
 

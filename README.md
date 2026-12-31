@@ -1,7 +1,8 @@
 # G502 Hub for Windows
 
 An unofficial G HUB alternative for Logitech G502 mice, on Windows 10 and 11. Version 1.0.1 is a
-Windows version of [G502 Hub](https://github.com/Ahmedxsaad/g502-hub) 0.11.1: it talks to the mouse over
+Windows version of [G502 Hub](https://github.com/Ahmedxsaad/g502-hub) 0.11.1 by Ahmed Saad (see
+[Credits](#credits)): it talks to the mouse over
 HID++ 2.0 and sets up DPI levels and DPI shift, buttons and G-Shift, lighting with live screen, audio
 and Lightsync effects, macros, Lua scripts, and rules that change all of it when you start a game or a
 video. How it differs from Logitech G HUB is [listed below](#whats-different-from-logitech-g-hub);
@@ -504,7 +505,36 @@ PLUS's real memory dump; `tests/test_pc_profiles.py`, `test_pc_rules.py` and `te
 run Windows Mode against it (Windows Default, saving, loading, G9, waiting rules, the rule panel and
 the drop-down actions). The tests also run on other systems, with the Windows parts simulated.
 
+## Credits
+
+**G502 Hub** was made by **Ahmed Saad**: [ahmedxsaad.me](https://ahmedxsaad.me) ·
+[GitHub](https://github.com/Ahmedxsaad) · [LinkedIn](https://www.linkedin.com/in/ahmedsaad0/).
+This Windows version is built from his [G502 Hub 0.11.1](https://github.com/Ahmedxsaad/g502-hub):
+the way it talks to the mouse, the onboard memory format, the pages, the lighting effects, the
+macros and the safety rules are his work. What changed for Windows is listed in
+[WINDOWS-PORT.md](WINDOWS-PORT.md).
+
+G502 Hub is built on the public work of [libratbag](https://github.com/libratbag/libratbag),
+[Solaar](https://github.com/pwr-Solaar/Solaar),
+[cvuchener/hidpp](https://github.com/cvuchener/hidpp),
+[OpenRGB](https://gitlab.com/CalcProgrammer1/OpenRGB) and the Linux kernel's
+`hid-logitech-hidpp` driver, whose notes on Logitech's HID++ protocol helped map the mouse (see
+[docs/protocol.md](docs/protocol.md)).
+
+The Lua scripting runtime is adapted from [pxmouse](https://github.com/Gianlz/pxmouse) by Gianlz
+(MIT licence). The icons are [Lucide](https://lucide.dev) (ISC licence), the font is
+[Inter](https://github.com/rsms/inter) by The Inter Project Authors (SIL Open Font Licence), and
+the app runs on [Qt 6 / PySide6](https://www.qt.io/qt-for-python),
+[NumPy](https://numpy.org), [hidapi](https://github.com/trezor/cython-hidapi),
+[soundcard](https://github.com/bastibe/SoundCard), [pywinrt](https://github.com/pywinrt/pywinrt)
+and [lupa](https://github.com/scoder/lupa). Their licences are listed in [NOTICE.md](NOTICE.md).
+
+Ahmed Saad, the protocol projects and pxmouse are also credited on the app's About page.
+
 ## Licence
 
-GPL-3.0-or-later, like G502 Hub. What changed for Windows is listed in WINDOWS-PORT.md. Not
-affiliated with Logitech.
+[GNU GPL v3 or later](LICENSE), like G502 Hub. See [NOTICE.md](NOTICE.md) for trademarks, the
+mouse photo and third-party components.
+
+An unofficial, independent project. Not affiliated with, endorsed or supported by Logitech.
+Logitech, Logitech G, G HUB, LIGHTSYNC, HERO and G502 are trademarks of Logitech Europe S.A.

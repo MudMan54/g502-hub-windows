@@ -44,6 +44,9 @@
 
 ### Fixed
 
+- The README's **Credits** section is back (it was left out of 1.0.0's README): G502 Hub's author
+  Ahmed Saad, the projects whose HID++ notes it's built on, pxmouse for the Lua runtime, and the
+  icons, font and libraries. The keyboard monitor's source again says it's adapted from pxmouse.
 - In Windows Mode, a DPI level picked with the mouse's DPI buttons followed you into the next
   window's profile. Now each profile keeps its own level: switch away and back, and it's on the
   level you left it on, also after G502 Hub closes and the PC restarts. A profile not left yet
