@@ -1,0 +1,40 @@
+[project]
+name = "g502-hub-windows"
+version = "1.0.1"
+description = "An unofficial G HUB alternative for Logitech G502 mice on Windows"
+license = "GPL-3.0-or-later"
+authors = [{ name = "Ahmed Saad" }]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["hidapi>=0.14"]
+
+[project.urls]
+Homepage = "https://github.com/MudMan54/g502-hub-windows"
+Source = "https://github.com/MudMan54/g502-hub-windows"
+Issues = "https://github.com/MudMan54/g502-hub-windows/issues"
+Original = "https://github.com/Ahmedxsaad/g502-hub"
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.5", "numpy", "soundcard>=0.4.4",
+       "winrt-runtime>=2.0", "winrt-Windows.Foundation>=2.0", "winrt-Windows.Foundation.Collections>=2.0",
+       "winrt-Windows.Media.Control>=2.0", "winrt-Windows.Storage.Streams>=2.0"]
+lua = ["lupa>=2.0"]
+
+[project.scripts]
+g502hub = "g502hub.cli:main"
+
+[project.gui-scripts]
+g502hub-gui = "g502hub.gui.app:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["g502hub*"]
+
+[tool.setuptools.package-data]
+"g502hub.gui" = ["assets/*", "assets/lucide/*", "translations/*.qm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

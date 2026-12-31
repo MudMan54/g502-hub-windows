@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+backups/
+dist/
+.build-env/
+g502hub/_built.py
+release/
+G502Hub-windows-x64.zip
+.ruff_cache/

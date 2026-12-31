@@ -1,0 +1,87 @@
+name: Windows
+
+# Every test on Windows, a smoke start of the app, then the app built two ways and each started once:
+#   G502Hub.exe                 one file
+#   G502Hub-windows-x64.zip     a "G502 Hub" folder with G502Hub.exe and its parts (starts faster),
+#                               the readme and the licence
+# Pushing a tag v* also attaches both to that tag's GitHub release, with that version's
+# part of CHANGELOG.md as the release notes.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-windows.txt pytest pyinstaller
+      - name: Tests
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: python -m pytest -q
+      - name: Start the app once (no mouse, no input, no network)
+        run: python tools/windows_smoke.py
+      - name: Build G502Hub.exe (one file, and a folder)
+        run: pyinstaller packaging/windows/G502Hub.spec --noconfirm
+      - name: Start each build once (the window opens, shows every page and closes)
+        shell: pwsh
+        run: |
+          foreach ($exe in @("dist/G502Hub.exe", "dist/G502Hub-folder/G502Hub.exe")) {
+            $p = Start-Process $exe -ArgumentList "--startup-check" -PassThru
+            $null = $p.Handle  # so the exit code is kept
+            if (-not $p.WaitForExit(180000)) { $p.Kill(); throw "$exe didn't finish starting" }
+            if ($p.ExitCode -ne 0) { throw "$exe failed its start check (exit code $($p.ExitCode))" }
+            "$exe started, showed every page and closed"
+          }
+      - name: Zip the folder build with its readme and licence
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force "release/G502 Hub" | Out-Null
+          Copy-Item -Recurse dist/G502Hub-folder/* "release/G502 Hub/"
+          Copy-Item README.md, README.pdf, CHANGELOG.md, LICENSE, NOTICE.md, WINDOWS-PORT.md "release/G502 Hub/"
+          Compress-Archive -Path "release/G502 Hub" -DestinationPath G502Hub-windows-x64.zip -Force
+          "{0:N1} MB  G502Hub.exe" -f ((Get-Item dist/G502Hub.exe).Length / 1MB)
+          "{0:N1} MB  G502Hub-windows-x64.zip" -f ((Get-Item G502Hub-windows-x64.zip).Length / 1MB)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: G502Hub-windows
+          path: |
+            dist/G502Hub.exe
+            G502Hub-windows-x64.zip
+      - name: Release notes from CHANGELOG.md
+        if: startsWith(github.ref, 'refs/tags/v')
+        shell: pwsh
+        run: |
+          $version = "${{ github.ref_name }}".TrimStart("v")
+          $notes = @()
+          $inside = $false
+          foreach ($line in Get-Content CHANGELOG.md -Encoding utf8) {
+            if ($line -match '^## ') {
+              if ($inside) { break }
+              $inside = $line -match ('^## ' + [regex]::Escape($version) + '( |$)')
+              continue
+            }
+            if ($inside) { $notes += $line }
+          }
+          if (-not $notes) { $notes = @("See CHANGELOG.md.") }
+          $notes | Set-Content release-notes.md -Encoding utf8
+      - name: Attach to the release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          body_path: release-notes.md
+          files: |
+            dist/G502Hub.exe
+            G502Hub-windows-x64.zip

@@ -1,0 +1,47 @@
+name: Bug report
+description: Something doesn't work right
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Windows 10 or 11, and the version from Settings › System › About (e.g. 24H2).
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: System info
+      description: In G502 Hub, open About and press "Copy for a bug report", then paste here.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: mouse
+    attributes:
+      label: Which mouse?
+      options:
+        - G502 HERO (wired, 046d:c08b)
+        - G502 Proteus Spectrum (046d:c332)
+        - G502 Proteus Core, the first G502 (046d:c07d)
+        - G502 LIGHTSPEED, wireless (046d:c08d, or through its receiver)
+        - G502 X LIGHTSPEED (046d:c098, or through its receiver)
+        - G502 X, wired (046d:c099)
+        - G502 X PLUS (046d:c095, or through its receiver)
+        - Another G502 (please say which in the description)
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Command Prompt output
+      description: "Optional, when running from the Python files (G502Hub.exe shows no console). Start it from a Command Prompt with `py -m g502hub.gui` and paste any errors. If saving or switching profiles fails, run `set G502HUB_TRACE=1` first, in the same window: it also prints every message to and from the mouse (macros included)."
+      render: text

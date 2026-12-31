@@ -1,0 +1,2 @@
+# cmd reads labels (goto) wrongly with Unix line endings
+*.bat text eol=crlf

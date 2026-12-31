@@ -1,0 +1,12 @@
+# G502 Hub: pip install -r requirements-windows.txt
+PySide6>=6.5
+numpy>=1.26
+hidapi>=0.14            # talks HID++ to the mouse (required)
+soundcard>=0.4.4        # audio visualizer: WASAPI loopback of what's playing
+lupa>=2.0               # Lua scripts
+# Games & apps rules: what's playing, from Windows' media controls
+winrt-runtime>=2.0
+winrt-Windows.Foundation>=2.0
+winrt-Windows.Foundation.Collections>=2.0
+winrt-Windows.Media.Control>=2.0
+winrt-Windows.Storage.Streams>=2.0
