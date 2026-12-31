@@ -71,7 +71,8 @@ def move_documents(old=None, new=None):
     try:
         if not old.is_dir() or old.resolve() == new.resolve():
             return []
-        files = sorted(p for p in old.rglob("*") if p.is_file())
+        files = sorted((p for p in old.rglob("*") if p.is_file()),
+                       key=lambda p: p.relative_to(old).as_posix())  # the same order on every system
     except OSError:
         return []
     moved = []
