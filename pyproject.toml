@@ -1,6 +1,6 @@
 [project]
 name = "g502-hub-windows"
-version = "1.0.1"
+version = "1.0.3"
 description = "An unofficial G HUB alternative for Logitech G502 mice on Windows"
 license = "GPL-3.0-or-later"
 authors = [{ name = "Ahmed Saad" }]

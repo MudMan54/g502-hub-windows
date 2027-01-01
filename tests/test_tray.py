@@ -211,17 +211,20 @@ class PopupTray:
         return QRect(700, 770, 24, 24)  # the icon, by the clock
 
 
-def popup_window(active=False, visible=True, minimized=False, status=("COD", "Call of Duty"), onboard=False):
+def popup_window(active=False, visible=True, minimized=False, status=("COD", "Call of Duty"), onboard=False,
+                 picture=None):
     return SimpleNamespace(tray=PopupTray(), tr=lambda text: text, _tray_status=lambda: status,
                            state=SimpleNamespace(onboard=onboard), isVisible=lambda: visible,
-                           isActiveWindow=lambda: active, isMinimized=lambda: minimized)
+                           isActiveWindow=lambda: active, isMinimized=lambda: minimized,
+                           _profile_picture=lambda: picture)
 
 
 def test_the_pop_up_says_the_profile_and_the_rule_that_switched_it(monkeypatch):
     from g502hub import settings
     from g502hub.gui import system
     shown = []
-    monkeypatch.setattr(system, "show_tray_card", lambda title, text, anchor: shown.append((title, text, anchor)))
+    monkeypatch.setattr(system, "show_tray_card",
+                        lambda title, text, anchor, icon=None: shown.append((title, text, anchor)))
     settings.update(profile_popup=True, osd=True)
 
     def announce(**kw):

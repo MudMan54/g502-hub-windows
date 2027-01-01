@@ -39,14 +39,14 @@ def show_osd(text, icon="input-mouse"):
     return True
 
 
-def show_tray_card(title, text, anchor=None):
+def show_tray_card(title, text, anchor=None, icon=None):
     """A two-line card just above the tray icon (anchor: its place on screen), drawn by the app:
     it shows at once and a newer one replaces it, unlike Windows' notifications, which take a
-    second or more to slide in and queue up behind each other."""
+    second or more to slide in and queue up behind each other. icon: the rule's program's."""
     global _tray_card
     if _tray_card is None:
         _tray_card = _tray_card_class()()
-    _tray_card.show_card(title, text, anchor)
+    _tray_card.show_card(title, text, anchor, icon)
     return _tray_card
 
 
@@ -142,6 +142,7 @@ def _tray_card_class():
             self.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
             self.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating)
             self.title = self.text = ""
+            self.icon = None
             self.title_font = QFont(self.font())
             self.title_font.setPointSize(11)
             self.title_font.setBold(True)
@@ -149,8 +150,8 @@ def _tray_card_class():
             self.text_font.setPointSize(10)
             self.timer = QTimer(self, singleShot=True, interval=TRAY_CARD_MS, timeout=self.hide)
 
-        def show_card(self, title, text, anchor=None):
-            self.title, self.text = title, text
+        def show_card(self, title, text, anchor=None, icon=None):
+            self.title, self.text, self.icon = title, text, icon
             w = max(QFontMetrics(self.title_font).horizontalAdvance(title),
                     QFontMetrics(self.text_font).horizontalAdvance(text)) + 72
             w = max(220, w)
@@ -180,7 +181,11 @@ def _tray_card_class():
             p.setPen(QPen(QColor("#262b36"), 1))
             p.setBrush(QColor(16, 18, 22, 240))
             p.drawRoundedRect(QRectF(self.rect()).adjusted(0.5, 0.5, -0.5, -0.5), 12, 12)
-            dot(p, QPointF(26, self.height() / 2), 9, theme.ACCENT)
+            if self.icon is not None and not self.icon.isNull():
+                from . import appicons
+                appicons.draw(p, self.icon, QRectF(12, self.height() / 2 - 14, 28, 28), ring="#101216")
+            else:
+                dot(p, QPointF(26, self.height() / 2), 9, theme.ACCENT)
             title_h = QFontMetrics(self.title_font).height()
             p.setPen(QColor(theme.TEXT))
             p.setFont(self.title_font)

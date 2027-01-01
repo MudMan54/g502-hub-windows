@@ -15,7 +15,7 @@ from PySide6.QtWidgets import (QAbstractSpinBox, QApplication, QButtonGroup, QFr
 from .. import about, pcprofiles, settings, winplat
 from ..device import saved_leds
 from ..keylabels import KeyLabels
-from . import labels, pcactions, system, theme, unsaved
+from . import appicons, labels, pcactions, system, theme, unsaved
 from ..pcprofiles import DEFAULT as DEFAULT_PROFILE
 from .collector import MainThreadCollector
 from .chrome import (ONBOARD_RED, Backdrop, BatteryPill, DeviceCard, DeviceChip, HelpButton, Mark, Menu, ProfilePill,
@@ -228,6 +228,8 @@ class MainWindow(QMainWindow):
         self._activity = ActivityWatch(self.rules.note_activity, self)
         QApplication.instance().installEventFilter(self._activity)
         self.rules.editingChanged.connect(self._fill_profile_box)
+        self.rules.changed.connect(self._check_profile_picture)  # another rule, another program's icon
+        appicons.notifier().changed.connect(lambda _name: self._fill_profile_box())
         self.keylabels = KeyLabels()
         self.macros = MacroEngine(self.state, self.keylabels)
         self.lua = LuaEngine(self.state, self.macros)
@@ -488,7 +490,8 @@ class MainWindow(QMainWindow):
             cycle = self.tr("In the G9 cycle") if entry.enabled else self.tr("Not in the G9 cycle")
             sub = self.tr("{cycle} · {hz} Hz").format(cycle=cycle, hz=profile.report_rate_hz)
             menu.row(f"{n} · {name}", lambda n=n: s.activate(n), sub=sub, color=self._profile_color(profile),
-                     checked=n == s.active_slot)
+                     checked=n == s.active_slot,
+                     picture=appicons.profile_icon(r for r in self.rules.mode_rules() if r.slot == n))
         menu.addSeparator()
         menu.row(self.tr("Manage profiles"), lambda: self.open_page(ProfilesPage), icon="profiles")
         self._popup(menu, self.profile_box)
@@ -510,6 +513,7 @@ class MainWindow(QMainWindow):
             sub = " · ".join(parts)
             menu.row(name, lambda n=name: unsaved.switch_to(self, s, n), sub=sub, checked=current,
                      color=self._profile_color(s.profile(1)) if current and s.profiles else None,
+                     picture=appicons.profile_icon(sorted(self.rules.rules_with(name), key=lambda r: r.profile != name)),
                      on_right=lambda pos, n=name: self._pc_profile_actions(menu, n, pos))
         if not s.pc_names:
             menu.row(self.tr("No saved profiles yet"))
@@ -1117,17 +1121,30 @@ class MainWindow(QMainWindow):
             # Windows Mode: the active rule's profile (another one loaded to edit has the chip)
             name = (engine.rule_profile if engine is not None else None) or s.pc_current
             self.profile_box.show_profile(name.upper() + (" •" if s.has_pending and editing is None else ""),
-                                          self._profile_color(profile))
+                                          self._profile_color(profile), self._profile_picture())
         elif s.active_slot and profile is not None:
             # An unnamed profile is just "PROFILE 2", not "PROFILE 2:  PROFILE 2"
             text = (self.tr("PROFILE {n}:  {name}").format(n=s.active_slot, name=profile.label.upper())
                     if profile.label else self.tr("PROFILE {n}").format(n=s.active_slot))
-            self.profile_box.show_profile(text, self._profile_color(profile))
+            self.profile_box.show_profile(text, self._profile_color(profile), self._profile_picture())
         levels = [slot for slot, _ in profile.dpi_levels()] if profile else []
         if profile and s.dpi_index in levels:
             self.live_dpi.show_dpi(profile.dpi[s.dpi_index], levels.index(s.dpi_index) + 1, len(levels))
         self._has_dpi = bool(profile and s.dpi_index in levels)
         self.live_dpi.setVisible(self._has_dpi and not self._making_room())
+
+    def _profile_picture(self):
+        """The icon of the program the rule in effect is for (None: no rule, or not an app's)."""
+        engine = getattr(self, "rules", None)
+        active = engine.active if engine is not None else None
+        return appicons.rule_icon(active, look=False) if active is not None else None  # kept as it came to the front
+
+    def _check_profile_picture(self):
+        program = appicons.rule_program(self.rules.active)
+        if program != getattr(self, "_shown_program", ""):
+            self._shown_program = program
+            if getattr(self, "profile_box", None) is not None:
+                self._fill_profile_box()
 
     def _warn_ghub(self):
         if winplat.ghub_running():
@@ -1327,7 +1344,8 @@ class MainWindow(QMainWindow):
         if profile is None:
             return
         system.show_tray_card(self.tr("Profile: {name}").format(name=_short(profile)),
-                              self.tr("Rule: {name}").format(name=_short(rule)), self.tray.geometry())
+                              self.tr("Rule: {name}").format(name=_short(rule)), self.tray.geometry(),
+                              icon=self._profile_picture())
 
     def _pages_can_leave(self):
         """The built pages that hold something unsaved of their own (a rule not saved with Done)."""

@@ -421,6 +421,7 @@ def test_the_profile_window_names_the_active_rules_profile_with_an_editing_chip(
     w._profile_color = lambda p: "#ffffff"
     w.editing_profile = lambda: False
     w._making_room = lambda: False  # no note after the profile name
+    w._profile_picture = lambda: None
     fill = MainWindow._fill_profile_box.__get__(w)
     w.rules.rule_profile = "Windows Default"
     fill()

@@ -5,7 +5,7 @@ import html
 from dataclasses import replace
 from pathlib import Path
 
-from PySide6.QtCore import QCoreApplication, QPoint, QRectF, Qt, QUrl
+from PySide6.QtCore import QCoreApplication, QPoint, QRectF, QSize, Qt, QUrl
 from PySide6.QtGui import QColor, QImage, QKeySequence, QPainter, QPainterPath, QPen, QShortcut
 from PySide6.QtWidgets import (QComboBox, QFrame, QHBoxLayout, QLabel, QLineEdit, QMenu,
                                QPushButton, QSizePolicy, QToolButton, QVBoxLayout, QWidget)
@@ -13,7 +13,7 @@ from PySide6.QtWidgets import (QComboBox, QFrame, QHBoxLayout, QLabel, QLineEdit
 from ... import pcprofiles, rulefiles, rules, rulestore, winplat
 from ...rules import LIGHTING, TRIGGERS, Rule
 from ..rules_engine import WINDOWS_ID
-from .. import labels, theme
+from .. import appicons, labels, theme
 from ..chrome import Menu
 from ..widgets import ColorPicker, Dropdown, SliderRow, Switch, Switcher, heading, muted
 from . import Page
@@ -113,15 +113,15 @@ class Cover(QWidget):
 
 
 def app_icon(name):
-    """The icon of a running program by its name ("chrome", "spotify"), from its .exe, or None."""
-    from PySide6.QtCore import QFileInfo
-    from PySide6.QtWidgets import QFileIconProvider
-    want = name.lower()
-    for path in winplat.processes().values():
-        if winplat.app_name_of(path) == want:
-            icon = QFileIconProvider().icon(QFileInfo(path))
-            return None if icon.isNull() else icon
-    return None
+    """A program's icon by its name ("chrome", "spotify"): kept from before, or from its .exe if it
+    runs now; None if neither."""
+    return appicons.icon_of(name)
+
+
+def _with_icon(menu, name, text, slot):
+    """A menu entry for a program, with its icon when it's known."""
+    icon = appicons.icon_of(name)
+    return menu.addAction(icon, text, slot) if icon is not None else menu.addAction(text, slot)
 
 
 def narrow(box):
@@ -171,8 +171,10 @@ class RuleCard(QFrame):
             self.setStyleSheet(f"#RuleCard {{ background: rgba({color.red()}, {color.green()}, {color.blue()}, 22);"
                                f" border: 1px solid rgba({color.red()}, {color.green()}, {color.blue()}, 170); }}")
         row = QHBoxLayout(self)
-        row.setContentsMargins(16, 12, 10, 12)
+        row.setContentsMargins(14, 12, 10, 12)
         row.setSpacing(12)
+        self.tile = appicons.AppTile(rule)  # its program's icon
+        row.addWidget(self.tile, 0, Qt.AlignmentFlag.AlignTop)
         texts = QVBoxLayout()
         texts.setSpacing(4)
         title = QHBoxLayout()
@@ -387,15 +389,15 @@ class GamesPage(Page):
         if recent:
             m.addSection(self.tr("Used recently"))
         for app in recent:
-            m.addAction(self.tr("While {app} is in front").format(app=app), lambda a=app: self.new_rule(a, "app", a))
+            _with_icon(m, app, self.tr("While {app} is in front").format(app=app), lambda a=app: self.new_rule(a, "app", a))
         listed = {a.lower() for a in recent}
         running = [(n, t) for n, t in winplat.windowed_programs() if n.lower() not in listed | OWN_PROGRAMS]
         if running:
             m.addSection(self.tr("Running now"))
         for name, title in running:
             short = title if len(title) <= 40 else title[:39] + "…"
-            m.addAction(self.tr("While {app} is in front").format(app=name) + f"  ·  {short}",
-                        lambda a=name: self.new_rule(a, "app", a))
+            _with_icon(m, name, self.tr("While {app} is in front").format(app=name) + f"  ·  {short}",
+                       lambda a=name: self.new_rule(a, "app", a))
         if not m.isEmpty():
             m.addSeparator()
         m.addAction(self.tr("Blank rule"), lambda: self.new_rule(self.tr("New rule"), "app", ""))
@@ -529,6 +531,7 @@ class GamesPage(Page):
         self.value.textEdited.connect(self._changed)
         col.addWidget(self.value)
         self.recent = narrow(QComboBox())
+        self.recent.setIconSize(QSize(18, 18))  # the programs' icons
         self.recent.activated.connect(self._recent_picked)
         col.addWidget(self.recent)
         self.value_hint = muted("", "Faint")
@@ -806,6 +809,8 @@ class GamesPage(Page):
             path, _ = QFileDialog.getOpenFileName(self.panel, self.tr("Pick the program"),
                                                   r"C:\Program Files", self.tr("Programs (*.exe)"))
             value = winplat.app_name_of(path) if path else None
+            if value:
+                appicons.remember(value, path)  # its icon, from the file picked
         self.recent.setCurrentIndex(0)
         if value:
             self.value.setText(value)
@@ -889,11 +894,17 @@ class GamesPage(Page):
             self.recent.addItem(self.tr("Pick a program…") if trigger == "app" else self.tr("Recently seen…"), None)
             for v in seen:
                 self.recent.addItem(v if len(v) <= 50 else v[:49] + "…", v)
+                icon = appicons.icon_of(v) if trigger == "app" else None
+                if icon is not None:
+                    self.recent.setItemIcon(self.recent.count() - 1, icon)
             if running:
                 self.recent.insertSeparator(self.recent.count())
             for name, title in running:
                 short = title if len(title) <= 40 else title[:39] + "…"
                 self.recent.addItem(self.tr("Running now: {name}.exe · {title}").format(name=name, title=short), name)
+                icon = appicons.icon_of(name)
+                if icon is not None:
+                    self.recent.setItemIcon(self.recent.count() - 1, icon)
             if trigger == "app":
                 self.recent.insertSeparator(self.recent.count())
                 self.recent.addItem(self.tr("Browse for a program file…"), self.BROWSE)

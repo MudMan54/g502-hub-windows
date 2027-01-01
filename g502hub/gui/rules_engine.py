@@ -14,6 +14,7 @@ import time
 from PySide6.QtCore import QCoreApplication, QObject, QTimer, Signal
 
 from .. import pcprofiles, rules, rulestore, settings
+from . import appicons
 from ..pcprofiles import DEFAULT
 from ..rules import Rule
 
@@ -342,6 +343,11 @@ class RulesEngine(QObject):
         if ctx != self.context:
             self.context = ctx
             self._remember(self.seen_apps, ctx.app)
+            if ctx.app and ctx.pid:
+                try:
+                    appicons.seen(ctx.app, ctx.pid)  # its icon, kept for its rules and profiles
+                except Exception:  # noqa: BLE001 - an icon is never worth a rule
+                    pass
             for m in ctx.media:
                 if m.status == "Playing":
                     self._remember(self.seen_media, m.title)

@@ -28,10 +28,12 @@ def _isolated_profiles(monkeypatch, tmp_path):
     monkeypatch.setattr(winplat, "_double_click_live", False)
     monkeypatch.setattr(winplat, "_double_click_here", winplat.DOUBLE_CLICK_DEFAULT_MS)
     try:
-        from g502hub.gui import state
+        from g502hub.gui import appicons, state
     except ImportError:
         return
     monkeypatch.setattr(state, "ONBOARD_DEFAULT", True)
+    monkeypatch.setattr(appicons, "folder", lambda: tmp_path / "icons")  # programs' icons: each test its own
+    appicons.forget_all()
 
 
 # As in the app (gui/collector.py): Python's garbage collection only on the main thread, between tests,

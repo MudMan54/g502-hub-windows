@@ -1,6 +1,6 @@
 # G502 Hub for Windows
 
-An unofficial G HUB alternative for Logitech G502 mice, on Windows 10 and 11. Version 1.0.1 is a
+An unofficial G HUB alternative for Logitech G502 mice, on Windows 10 and 11. Version 1.0.3 is a
 Windows version of [G502 Hub](https://github.com/Ahmedxsaad/g502-hub) 0.11.1 by Ahmed Saad (see
 [Credits](#credits)): it talks to the mouse over
 HID++ 2.0 and sets up DPI levels and DPI shift, buttons and G-Shift, lighting with live screen, audio
@@ -49,6 +49,8 @@ G HUB doesn't, or does its own way.
   the level you left it on.
 - **A rule can change the lighting** while it's on, colors from the game's Steam cover art
   included, and **rules are saved and shared as files** with copies of their profiles.
+- **Each rule and profile shows its program's icon**: on the rule's card, beside the profile name
+  in the top bar and the profile menu, and on the card over the tray icon.
 
 **Sensitivity**
 
@@ -147,7 +149,7 @@ keyboards, Qt's translations for languages G502 Hub doesn't have, and every Lua 
 out.
 
 The EXE carries the day it was built: once the mouse is found, the top bar shows the version and
-that day after the mouse's name ("G502 X PLUS ● v1.0.1 · Dec 29, 2026"), and the About page shows
+that day after the mouse's name ("G502 X PLUS ● v1.0.3 · Jan 1, 2027"), and the About page shows
 them too. Run from the Python files, it shows the day that copy was made.
 
 Its own environment keeps the build apart from the Python you use for other things: PyInstaller
@@ -332,6 +334,15 @@ A rule says "while this happens, use these profiles (and this lighting)".
   profile came in.
 - Long game names and window titles are cut short in the drop-downs (and shown whole in their
   lists), so the panel always fits.
+- **Each rule shows its program's icon**, the one Windows shows for its `.exe`: on its card, beside
+  the profile name in the top bar while the rule is on (with the profile's color as a small dot on
+  its corner), beside each profile in the Profile drop-down (from the rule it's the default of
+  first), on the card over the tray icon, and in **+ New rule** and **Pick a program…**. Rules
+  keep only a program's name, so G502 Hub takes the icon the first time the program comes to the
+  front, is running, or is picked with **Browse for a program file…**, and keeps it in
+  `%LOCALAPPDATA%\G502 Hub\icons`: it still shows after the program closes. Until then, and for a
+  window title, playing media or the Windows rule, the card shows a small sign of its kind (a
+  gamepad, a magnifier, a playlist, a screen).
 
 ## Double-click speed
 
@@ -383,8 +394,8 @@ to pick it. A long mapping
 ## About
 
 The About page says this is the **Windows-only version** and who made it, next to G502 Hub's own
-author and the projects it's built on, with the version and the day it was built ("Version 1.0.1 ·
-built Dec 30, 2026"; also in **Copy for a bug report**). The same version and day follow the
+author and the projects it's built on, with the version and the day it was built ("Version 1.0.3 ·
+built Jan 1, 2027"; also in **Copy for a bug report**). The same version and day follow the
 mouse's name in the top bar once the mouse is found.
 
 ## What works on Windows
@@ -462,6 +473,7 @@ mouse's name in the top bar once the mouse is found.
 | Settings, the onboard slots' scripts, each profile's DPI level | `%APPDATA%\G502 Hub\settings.json` |
 | Backups of the mouse's memory | `%LOCALAPPDATA%\G502 Hub\backups` |
 | The mouse photo, cover art | `%LOCALAPPDATA%\G502 Hub` |
+| Programs' icons for the rules (a PNG each) | `%LOCALAPPDATA%\G502 Hub\icons` |
 
 A saved profile is also an ordinary exported profile: on another PC, **Import from a file…** on a
 slot takes it (its macros stay behind, as with any shared profile). A file in the `rules` folder is

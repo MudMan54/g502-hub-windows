@@ -399,10 +399,13 @@ class ProfilePill(_Hover, Flip, QAbstractButton):
         self.setCursor(Qt.CursorShape.PointingHandCursor)
         self.setFixedSize(300, 44)
         self.color = theme.ACCENT
+        self.picture = None  # the icon of the program the rule in effect is for
 
-    def show_profile(self, text, color):
+    def show_profile(self, text, color, picture=None):
+        """picture: the rule's program's icon; it takes the dot's place, the dot on its corner."""
         self.setText(text)
         self.color = color or theme.ACCENT
+        self.picture = picture
         self.update()
 
     def contextMenuEvent(self, e):
@@ -411,12 +414,18 @@ class ProfilePill(_Hover, Flip, QAbstractButton):
     def paintEvent(self, _):
         p = _painter(self)
         pill(p, self.rect(), theme.SURFACE, theme.ACCENT if self._hover else theme.BORDER)
-        dot(p, self.fp(22, self.height() / 2), 8, self.color)
+        x = 36
+        if self.picture is not None and not self.picture.isNull():
+            from . import appicons
+            appicons.draw(p, self.picture, self.fr(12, (self.height() - 24) / 2, 24, 24), badge=self.color)
+            x = 44
+        else:
+            dot(p, self.fp(22, self.height() / 2), 8, self.color)
         f = caps(13, QFont.Weight.Bold, 1.5)
         p.setFont(f)
         p.setPen(QColor(theme.TEXT))
-        text = QFontMetrics(f).elidedText(self.text(), Qt.TextElideMode.ElideRight, self.width() - 36 - 40)
-        p.drawText(self.fr(36, 0, self.width() - 76, self.height()), self.lead(), text)
+        text = QFontMetrics(f).elidedText(self.text(), Qt.TextElideMode.ElideRight, self.width() - x - 40)
+        p.drawText(self.fr(x, 0, self.width() - x - 40, self.height()), self.lead(), text)
         paint_icon(p, "chevron", self.fr(self.width() - 34, 13, 18, 18), theme.MUTED)
 
 
@@ -617,9 +626,11 @@ class _Row(_Hover, Flip, QWidget):
     clicked = Signal()
     rightClicked = Signal(QPoint)  # where, on the screen
 
-    def __init__(self, title, sub="", color=None, icon=None, checked=False, hint="", danger=False):
+    def __init__(self, title, sub="", color=None, icon=None, checked=False, hint="", danger=False, picture=None):
+        """picture: a program's icon (a profile's rule), in the dot's place with the dot on its corner."""
         super().__init__()
         self.title, self.sub, self.color, self.icon = title, sub, color, icon
+        self.picture = picture
         self.checked, self.hint, self.danger = checked, hint, danger
         self.setMouseTracking(True)
         self.setFixedHeight(50 if sub else 38)
@@ -645,7 +656,10 @@ class _Row(_Hover, Flip, QWidget):
             p.drawRoundedRect(QRectF(self.rect()), 9, 9)
         mid = self.height() / 2
         enabled = self.isEnabled()
-        if self.color:
+        if self.picture is not None and not self.picture.isNull():
+            from . import appicons
+            appicons.draw(p, self.picture, self.fr(7, mid - 11, 22, 22), badge=self.color, ring="#151821")  # the menu's
+        elif self.color:
             dot(p, self.fp(18, mid), 9, self.color, lit=enabled)
         elif self.icon:
             paint_icon(p, self.icon, self.fr(10, mid - 8, 16, 16),

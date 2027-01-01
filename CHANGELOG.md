@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.0.3 (2027-01-01)
+
+### Added
+
+- **Each rule shows its program's icon**, taken from its `.exe`: on the rule's card, beside the
+  profile name in the top bar while the rule is on (the profile's color as a dot on its corner),
+  beside each profile in the Profile drop-down, on the card over the tray icon, and in **+ New
+  rule** and **Pick a program…**. The icon is kept (in `%LOCALAPPDATA%\G502 Hub\icons`) from the
+  first time the program comes to the front, runs or is picked with **Browse for a program
+  file…**, so it shows after the program closes. Rules for a window title, playing media and the
+  Windows rule show a small sign of their kind.
+
+## 1.0.2 (2026-12-31)
+
+- The GitHub build uses the Node.js 24 versions of its actions. No changes to the app.
+
 ## 1.0.1 (2026-12-30)
 
 ### Changed

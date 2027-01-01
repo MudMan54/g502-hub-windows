@@ -9,7 +9,7 @@ _built.py, which only the EXE reads.
 import datetime
 import sys
 
-DATE = "2026-12-30"
+DATE = "2027-01-01"
 
 
 def date():

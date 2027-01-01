@@ -646,47 +646,47 @@ Continuare?</translation>
         <translation>Wireless</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="433"/>
+        <location filename="../chrome.py" line="442"/>
         <source>Current DPI on the mouse: level {level} of {total}</source>
         <translation>DPI attuali del mouse: livello {level} di {total}</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="491"/>
+        <location filename="../chrome.py" line="500"/>
         <source>Battery: {percent} %, charging</source>
         <translation>Batteria: {percent}%, in carica</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="493"/>
+        <location filename="../chrome.py" line="502"/>
         <source>Battery: {percent} %, low: charge the mouse soon</source>
         <translation>Batteria: {percent} %, scarica: ricarica presto il mouse</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="495"/>
+        <location filename="../chrome.py" line="504"/>
         <source>Battery: {percent} %</source>
         <translation>Batteria: {percent}%</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="528"/>
+        <location filename="../chrome.py" line="537"/>
         <source>{percent}%</source>
         <translation>{percent}%</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="750"/>
+        <location filename="../chrome.py" line="764"/>
         <source>Battery</source>
         <translation>Batteria</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="753"/>
+        <location filename="../chrome.py" line="767"/>
         <source>{percent} %, charging</source>
         <translation>{percent}%, in carica</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="754"/>
+        <location filename="../chrome.py" line="768"/>
         <source>{percent} %</source>
         <translation>{percent}%</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="872"/>
+        <location filename="../chrome.py" line="886"/>
         <source>Undo</source>
         <translation>Annulla</translation>
     </message>
@@ -849,415 +849,415 @@ Fai clic sul numero per misurare la tua: fai doppio clic qui tre volte al tuo ri
 <context>
     <name>GamesPage</name>
     <message>
-        <location filename="../pages/games.py" line="268"/>
+        <location filename="../pages/games.py" line="270"/>
         <source>GAMES &amp; APPS</source>
         <translation>GIOCHI E APP</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="295"/>
+        <location filename="../pages/games.py" line="297"/>
         <source>Games &amp; apps</source>
         <translation>Giochi e app</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="304"/>
-        <location filename="../pages/games.py" line="619"/>
+        <location filename="../pages/games.py" line="306"/>
+        <location filename="../pages/games.py" line="622"/>
         <source>Load…</source>
         <translation>Carica…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="307"/>
-        <location filename="../pages/games.py" line="619"/>
+        <location filename="../pages/games.py" line="309"/>
+        <location filename="../pages/games.py" line="622"/>
         <source>Load a rule file (the rule and its profiles)</source>
         <translation>Carica un file di regola (la regola e i suoi profili)</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="328"/>
+        <location filename="../pages/games.py" line="330"/>
         <source>Right now</source>
         <translation>Adesso</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="351"/>
+        <location filename="../pages/games.py" line="353"/>
         <source>Rules</source>
         <translation>Regole</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="367"/>
+        <location filename="../pages/games.py" line="369"/>
         <source>While “{short}” plays</source>
         <translation>Mentre è in riproduzione “{short}”</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="370"/>
-        <location filename="../pages/games.py" line="390"/>
-        <location filename="../pages/games.py" line="397"/>
+        <location filename="../pages/games.py" line="372"/>
+        <location filename="../pages/games.py" line="392"/>
+        <location filename="../pages/games.py" line="399"/>
         <source>While {app} is in front</source>
         <translation>Mentre {app} è in primo piano</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="373"/>
+        <location filename="../pages/games.py" line="375"/>
         <source>For something you did recently</source>
         <translation>Per qualcosa che hai fatto di recente</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="378"/>
-        <location filename="../pages/games.py" line="379"/>
+        <location filename="../pages/games.py" line="380"/>
+        <location filename="../pages/games.py" line="381"/>
         <source>Windows default</source>
         <translation>Predefinito di Windows</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="381"/>
-        <location filename="../pages/games.py" line="401"/>
+        <location filename="../pages/games.py" line="383"/>
+        <location filename="../pages/games.py" line="403"/>
         <source>Blank rule</source>
         <translation>Regola vuota</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="381"/>
-        <location filename="../pages/games.py" line="401"/>
-        <location filename="../pages/games.py" line="983"/>
-        <location filename="../pages/games.py" line="1042"/>
-        <location filename="../pages/games.py" line="1065"/>
+        <location filename="../pages/games.py" line="383"/>
+        <location filename="../pages/games.py" line="403"/>
+        <location filename="../pages/games.py" line="994"/>
+        <location filename="../pages/games.py" line="1053"/>
+        <location filename="../pages/games.py" line="1076"/>
         <source>New rule</source>
         <translation>Nuova regola</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="388"/>
+        <location filename="../pages/games.py" line="390"/>
         <source>Used recently</source>
         <translation>Usate di recente</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="394"/>
+        <location filename="../pages/games.py" line="396"/>
         <source>Running now</source>
         <translation>In esecuzione</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="402"/>
+        <location filename="../pages/games.py" line="404"/>
         <source>From a rule file…</source>
         <translation>Da un file di regola…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="418"/>
+        <location filename="../pages/games.py" line="420"/>
         <source>No rules for games or apps yet: + New rule adds one.</source>
         <translation>Ancora nessuna regola per giochi o app: + Nuova regola ne aggiunge una.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="432"/>
+        <location filename="../pages/games.py" line="434"/>
         <source>Not watching yet.</source>
         <translation>Monitoraggio non ancora attivo.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="440"/>
+        <location filename="../pages/games.py" line="442"/>
         <source>Looking…</source>
         <translation>Ricerca…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="451"/>
-        <location filename="../pages/games.py" line="459"/>
+        <location filename="../pages/games.py" line="453"/>
+        <location filename="../pages/games.py" line="461"/>
         <source>Game: {name}</source>
         <translation>Gioco: {name}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="456"/>
+        <location filename="../pages/games.py" line="458"/>
         <source>In front: {app}{sub}</source>
         <translation>In primo piano: {app}{sub}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="536"/>
+        <location filename="../pages/games.py" line="539"/>
         <source>Wait before letting go</source>
         <translation>Attesa prima di rilasciare</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="538"/>
+        <location filename="../pages/games.py" line="541"/>
         <source>How long the rule stays on after what it watches for goes away, in case it&apos;s back at once</source>
         <translation>Per quanto la regola resta attiva dopo che ciò che osserva sparisce, nel caso torni subito</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="605"/>
+        <location filename="../pages/games.py" line="608"/>
         <source>Done saves the rule; Discard (or Esc) throws the changes away. Leaving it another way asks first. Save… writes the rule and its profiles to a file, to keep or share; Load… brings one in.</source>
         <translation>Fine salva la regola; Annulla (o Esc) scarta le modifiche. Uscire in altro modo chiede prima. Salva… scrive la regola e i suoi profili in un file, da conservare o condividere; Carica… ne importa una.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="614"/>
+        <location filename="../pages/games.py" line="617"/>
         <source>New</source>
         <translation>Nuova</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="614"/>
+        <location filename="../pages/games.py" line="617"/>
         <source>A new rule</source>
         <translation>Una nuova regola</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="615"/>
+        <location filename="../pages/games.py" line="618"/>
         <source>Copy</source>
         <translation>Copia</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="615"/>
+        <location filename="../pages/games.py" line="618"/>
         <source>A copy of this rule, with the same profiles</source>
         <translation>Una copia di questa regola, con gli stessi profili</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="616"/>
+        <location filename="../pages/games.py" line="619"/>
         <source>Delete this rule (its profiles stay saved)</source>
         <translation>Elimina questa regola (i suoi profili restano salvati)</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="617"/>
+        <location filename="../pages/games.py" line="620"/>
         <source>Save…</source>
         <translation>Salva…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="617"/>
+        <location filename="../pages/games.py" line="620"/>
         <source>Save this rule and its profiles to a file</source>
         <translation>Salva questa regola e i suoi profili in un file</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="630"/>
+        <location filename="../pages/games.py" line="633"/>
         <source>Discard</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="633"/>
+        <location filename="../pages/games.py" line="636"/>
         <source>Throw away the changes and go back to the list of rules (Esc)</source>
         <translation>Annulla le modifiche e torna all&apos;elenco delle regole (Esc)</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="637"/>
+        <location filename="../pages/games.py" line="640"/>
         <source>Done</source>
         <translation>Fine</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="657"/>
+        <location filename="../pages/games.py" line="660"/>
         <source>Profiles</source>
         <translation>Profili</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="692"/>
+        <location filename="../pages/games.py" line="695"/>
         <source>The default: loaded while the rule matches</source>
         <translation>Il predefinito: caricato finché la regola corrisponde</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="698"/>
+        <location filename="../pages/games.py" line="701"/>
         <source>default</source>
         <translation>predefinito</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="705"/>
+        <location filename="../pages/games.py" line="708"/>
         <source>Take this profile out of the rule (it stays saved)</source>
         <translation>Togli questo profilo dalla regola (resta salvato)</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="713"/>
+        <location filename="../pages/games.py" line="716"/>
         <source>Add a profile…</source>
         <translation>Aggiungi un profilo…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="717"/>
+        <location filename="../pages/games.py" line="720"/>
         <source>New profile from the settings in use…</source>
         <translation>Nuovo profilo dalle impostazioni in uso…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="720"/>
+        <location filename="../pages/games.py" line="723"/>
         <source>The profiles no other rule has. The default is used when nothing else matches, and while G502 Hub is in front.</source>
         <translation>I profili che nessun’altra regola ha. Il predefinito si usa quando nient’altro corrisponde e mentre G502 Hub è in primo piano.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="723"/>
+        <location filename="../pages/games.py" line="726"/>
         <source>While the rule matches, its default profile is used. Its other profiles are there to switch to in the Profile window.</source>
         <translation>Finché la regola corrisponde si usa il suo profilo predefinito. Gli altri profili sono lì per passarci dalla finestra Profilo.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="725"/>
+        <location filename="../pages/games.py" line="728"/>
         <source>Add a profile: one saved on this PC, or a new one from the settings in use.</source>
         <translation>Aggiungi un profilo: uno salvato su questo PC o uno nuovo dalle impostazioni in uso.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="758"/>
-        <location filename="../pages/games.py" line="759"/>
+        <location filename="../pages/games.py" line="761"/>
+        <location filename="../pages/games.py" line="762"/>
         <source>New profile</source>
         <translation>Nuovo profilo</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="806"/>
+        <location filename="../pages/games.py" line="809"/>
         <source>Pick the program</source>
         <translation>Scegli il programma</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="853"/>
+        <location filename="../pages/games.py" line="858"/>
         <source>Default for this kind ({wait})</source>
         <translation>Predefinito per questo tipo ({wait})</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1078"/>
+        <location filename="../pages/games.py" line="1089"/>
         <source>{name} copy</source>
         <translation>{name} copia</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1093"/>
-        <location filename="../pages/games.py" line="1102"/>
+        <location filename="../pages/games.py" line="1104"/>
+        <location filename="../pages/games.py" line="1113"/>
         <source>Save the rule</source>
         <translation>Salva la regola</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1094"/>
-        <location filename="../pages/games.py" line="1119"/>
+        <location filename="../pages/games.py" line="1105"/>
+        <location filename="../pages/games.py" line="1130"/>
         <source>G502 Hub rules (*{suffix})</source>
         <translation>Regole di G502 Hub (*{suffix})</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1104"/>
+        <location filename="../pages/games.py" line="1115"/>
         <source>Saved the rule “{name}” to {file}</source>
         <translation>Regola «{name}» salvata in {file}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1111"/>
+        <location filename="../pages/games.py" line="1122"/>
         <source>Load a rule</source>
         <translation>Carica una regola</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1126"/>
+        <location filename="../pages/games.py" line="1137"/>
         <source>Couldn&apos;t load {filename}: {error}</source>
         <translation>Impossibile caricare {filename}: {error}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1135"/>
+        <location filename="../pages/games.py" line="1146"/>
         <source>These profiles weren&apos;t in the file, or are for another mouse, so they weren&apos;t added: {names}</source>
         <translation>Questi profili non erano nel file o sono per un altro mouse, quindi non sono stati aggiunti: {names}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="896"/>
+        <location filename="../pages/games.py" line="904"/>
         <source>Running now: {name}.exe · {title}</source>
         <translation>In esecuzione: {name}.exe · {title}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="807"/>
+        <location filename="../pages/games.py" line="810"/>
         <source>Programs (*.exe)</source>
         <translation>Programmi (*.exe)</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="868"/>
+        <location filename="../pages/games.py" line="873"/>
         <source>Applies whenever no other rule matches, like G HUB&apos;s Desktop default. Only the first one counts.</source>
         <translation>Si applica quando nessun’altra regola corrisponde, come il profilo predefinito del desktop di G HUB. Conta solo la prima.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="871"/>
+        <location filename="../pages/games.py" line="876"/>
         <source>Program name, e.g. chrome, spotify, cs2</source>
         <translation>Nome del programma, ad es. chrome, spotify, cs2</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="908"/>
+        <location filename="../pages/games.py" line="919"/>
         <source>Takes two colors from the picture of what&apos;s playing: the album in Spotify, the video&apos;s thumbnail, or the game&apos;s cover in your Steam library. They change with each song.</source>
         <translation>Prende due colori dall&apos;immagine di ciò che è in riproduzione: l&apos;album su Spotify, la miniatura del video o la copertina del gioco nella tua libreria Steam. Cambiano a ogni brano.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="445"/>
-        <location filename="../pages/games.py" line="461"/>
+        <location filename="../pages/games.py" line="447"/>
+        <location filename="../pages/games.py" line="463"/>
         <source>(untitled)</source>
         <translation>(senza titolo)</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="461"/>
+        <location filename="../pages/games.py" line="463"/>
         <source>Playing: {title} · {player}</source>
         <translation>In riproduzione: {title} · {player}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="466"/>
+        <location filename="../pages/games.py" line="468"/>
         <source>Rule: {name}</source>
         <translation>Regola: {name}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="466"/>
+        <location filename="../pages/games.py" line="468"/>
         <source>No rule matches</source>
         <translation>Nessuna regola corrisponde</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="501"/>
-        <location filename="../pages/games.py" line="923"/>
+        <location filename="../pages/games.py" line="503"/>
+        <location filename="../pages/games.py" line="934"/>
         <source>Rule</source>
         <translation>Regola</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="506"/>
+        <location filename="../pages/games.py" line="508"/>
         <source>Name</source>
         <translation>Nome</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="523"/>
+        <location filename="../pages/games.py" line="525"/>
         <source>When</source>
         <translation>Quando</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="551"/>
+        <location filename="../pages/games.py" line="554"/>
         <source>Lighting</source>
         <translation>Illuminazione</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="552"/>
-        <location filename="../pages/games.py" line="575"/>
+        <location filename="../pages/games.py" line="555"/>
+        <location filename="../pages/games.py" line="578"/>
         <source>Don&apos;t change</source>
         <translation>Non cambiare</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="559"/>
+        <location filename="../pages/games.py" line="562"/>
         <source>Breathing speed</source>
         <translation>Velocità respirazione</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="572"/>
+        <location filename="../pages/games.py" line="575"/>
         <source>Profile slot</source>
         <translation>Slot del profilo</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="573"/>
+        <location filename="../pages/games.py" line="576"/>
         <source>Switch to an onboard profile (its DPI levels, buttons and report rate) while the rule matches.</source>
         <translation>Passa a un profilo integrato (con i suoi livelli DPI, pulsanti e frequenza di report) finché la regola corrisponde.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="575"/>
+        <location filename="../pages/games.py" line="578"/>
         <source>Slot {n}</source>
         <translation>Slot {n}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="595"/>
+        <location filename="../pages/games.py" line="598"/>
         <source>Save rule</source>
         <translation>Salva regola</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="591"/>
+        <location filename="../pages/games.py" line="594"/>
         <source>Cancel</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="299"/>
+        <location filename="../pages/games.py" line="301"/>
         <source>+  New rule</source>
         <translation>+  Nuova regola</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="446"/>
+        <location filename="../pages/games.py" line="448"/>
         <source>Playing in {player}</source>
         <translation>In riproduzione in {player}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="585"/>
-        <location filename="../pages/games.py" line="616"/>
+        <location filename="../pages/games.py" line="588"/>
+        <location filename="../pages/games.py" line="619"/>
         <source>Delete</source>
         <translation>Canc</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="859"/>
+        <location filename="../pages/games.py" line="864"/>
         <source>Playing media comes and goes for a moment (the next song), so it waits 3 s; an app or a window title 0.5 s.</source>
         <translation>Ciò che è in riproduzione va e viene per un attimo (il brano successivo), quindi attende 3 s; un&apos;app o un titolo di finestra 0,5 s.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="873"/>
+        <location filename="../pages/games.py" line="878"/>
         <source>Matches while that program is in front, games too: pick one running now, seen recently, or its program file.</source>
         <translation>Vale finché quel programma è in primo piano, anche i giochi: scegline uno in esecuzione, visto di recente, o il suo file di programma.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="939"/>
+        <location filename="../pages/games.py" line="950"/>
         <source>Pick or type the program first.</source>
         <translation>Prima scegli o digita il programma.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="983"/>
+        <location filename="../pages/games.py" line="994"/>
         <source>Edit rule</source>
         <translation>Modifica regola</translation>
     </message>
@@ -1277,107 +1277,107 @@ Fai clic sul numero per misurare la tua: fai doppio clic qui tre volte al tuo ri
         <translation>Continua a modificare</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="427"/>
+        <location filename="../pages/games.py" line="429"/>
         <source>No rules yet: + New rule adds one.</source>
         <translation>Ancora nessuna regola: + Nuova regola ne aggiunge una.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="639"/>
+        <location filename="../pages/games.py" line="642"/>
         <source>Save the rule and go back to the list of rules</source>
         <translation>Salva la regola e torna all&apos;elenco delle regole</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="830"/>
+        <location filename="../pages/games.py" line="835"/>
         <source>Used when no other rule matches, and while G502 Hub is in front.</source>
         <translation>Si usa quando nessun’altra regola corrisponde e mentre G502 Hub è in primo piano.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="876"/>
+        <location filename="../pages/games.py" line="881"/>
         <source>Text in the window title, e.g. YouTube</source>
         <translation>Testo nel titolo della finestra, ad es. YouTube</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="878"/>
+        <location filename="../pages/games.py" line="883"/>
         <source>Matches any window title containing this text, upper or lower case.</source>
         <translation>Corrisponde a qualsiasi titolo di finestra che contiene questo testo, in maiuscolo o minuscolo.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="880"/>
+        <location filename="../pages/games.py" line="885"/>
         <source>Text in the title, artist or page, e.g. youtube or One Piece</source>
         <translation>Testo nel titolo, nell&apos;artista o nella pagina, ad es. youtube o One Piece</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="882"/>
+        <location filename="../pages/games.py" line="887"/>
         <source>Matches while something is playing (browsers, mpv, VLC, Spotify, anime apps…) and its title, artist or web address contains this text.</source>
         <translation>Corrisponde mentre qualcosa è in riproduzione (browser, mpv, VLC, Spotify, app per anime…) e il titolo, l&apos;artista o l&apos;indirizzo web contiene questo testo.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="889"/>
+        <location filename="../pages/games.py" line="894"/>
         <source>Recently seen…</source>
         <translation>Rilevati di recente…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="889"/>
+        <location filename="../pages/games.py" line="894"/>
         <source>Pick a program…</source>
         <translation>Scegli un programma…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="899"/>
+        <location filename="../pages/games.py" line="910"/>
         <source>Browse for a program file…</source>
         <translation>Cerca un file di programma…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="911"/>
+        <location filename="../pages/games.py" line="922"/>
         <source>Uses your Screen sampler settings from Lightsync.</source>
         <translation>Usa le impostazioni del Campionatore schermo di Lightsync.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="912"/>
+        <location filename="../pages/games.py" line="923"/>
         <source>Uses your Audio visualizer settings from Lightsync.</source>
         <translation>Usa le impostazioni del Visualizzatore audio di Lightsync.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="913"/>
+        <location filename="../pages/games.py" line="924"/>
         <source>Uses your Color wave settings from Lightsync.</source>
         <translation>Usa le impostazioni dell&apos;Onda di colori di Lightsync.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="914"/>
+        <location filename="../pages/games.py" line="925"/>
         <source>Uses your DPI colors from Lightsync.</source>
         <translation>Usa i tuoi Colori DPI di Lightsync.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="940"/>
+        <location filename="../pages/games.py" line="951"/>
         <source>Type what to look for first.</source>
         <translation>Prima scrivi cosa cercare.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="951"/>
+        <location filename="../pages/games.py" line="962"/>
         <source>Pick a profile slot for this rule to switch to.</source>
         <translation>Scegli lo slot del profilo a cui questa regola deve passare.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1137"/>
+        <location filename="../pages/games.py" line="1148"/>
         <source>Loaded the rule “{name}”: Done saves it</source>
         <translation>Regola «{name}» caricata: Fine la salva</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1151"/>
+        <location filename="../pages/games.py" line="1162"/>
         <source>Rule “{name}” deleted</source>
         <translation>Regola “{name}” eliminata</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1181"/>
+        <location filename="../pages/games.py" line="1192"/>
         <source>Like G HUB: each game or app has its own profiles, and its default one loads while it&apos;s in front. Windows has the rest: its default is used when nothing else matches.</source>
         <translation>Come in G HUB: ogni gioco o app ha i suoi profili, e il predefinito si carica mentre è in primo piano. Windows ha il resto: il suo predefinito si usa quando nient’altro corrisponde.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1185"/>
+        <location filename="../pages/games.py" line="1196"/>
         <source>The mouse follows what you do: a game, an app, a video. The first rule that matches wins; when none does, your profile comes back.</source>
         <translation>Il mouse segue quello che fai: un gioco, un&apos;app, un video. Vince la prima regola che corrisponde; quando nessuna corrisponde, torna il tuo profilo.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="1195"/>
+        <location filename="../pages/games.py" line="1206"/>
         <source>Slot {value}</source>
         <translation>Slot {value}</translation>
     </message>
@@ -2734,105 +2734,105 @@ Fai clic sul numero per misurare la tua: fai doppio clic qui tre volte al tuo ri
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../app.py" line="398"/>
+        <location filename="../app.py" line="400"/>
         <source>Active onboard profile</source>
         <translation>Profilo integrato attivo</translation>
     </message>
     <message>
-        <location filename="../app.py" line="861"/>
+        <location filename="../app.py" line="865"/>
         <source>{page}  (Ctrl+{n})</source>
         <translation>{page}  (Ctrl+{n})</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1123"/>
+        <location filename="../app.py" line="1127"/>
         <source>PROFILE {n}:  {name}</source>
         <translation>PROFILO {n}:  {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1124"/>
+        <location filename="../app.py" line="1128"/>
         <source>PROFILE {n}</source>
         <translation>PROFILO {n}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="391"/>
+        <location filename="../app.py" line="393"/>
         <source>The mouse, and how it&apos;s connected</source>
         <translation>Il mouse e come è collegato</translation>
     </message>
     <message>
-        <location filename="../app.py" line="429"/>
+        <location filename="../app.py" line="431"/>
         <source>Discard</source>
         <translation>Annulla</translation>
     </message>
     <message>
-        <location filename="../app.py" line="435"/>
-        <location filename="../app.py" line="1008"/>
+        <location filename="../app.py" line="437"/>
+        <location filename="../app.py" line="1012"/>
         <source>Write to mouse</source>
         <translation>Scrivi sul mouse</translation>
     </message>
     <message>
-        <location filename="../app.py" line="461"/>
+        <location filename="../app.py" line="463"/>
         <source>See what&apos;s new and how to update</source>
         <translation>Scopri le novità e come aggiornare</translation>
     </message>
     <message>
-        <location filename="../app.py" line="285"/>
+        <location filename="../app.py" line="287"/>
         <source>Help</source>
         <translation>Aiuto</translation>
     </message>
     <message>
-        <location filename="../app.py" line="484"/>
+        <location filename="../app.py" line="486"/>
         <source>On the mouse</source>
         <translation>Sul mouse</translation>
     </message>
     <message>
-        <location filename="../app.py" line="487"/>
+        <location filename="../app.py" line="489"/>
         <location filename="../pages/settings.py" line="293"/>
         <source>Profile {n}</source>
         <translation>Profilo {n}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="488"/>
+        <location filename="../app.py" line="490"/>
         <source>In the G9 cycle</source>
         <translation>Nel ciclo di G9</translation>
     </message>
     <message>
-        <location filename="../app.py" line="488"/>
+        <location filename="../app.py" line="490"/>
         <source>Not in the G9 cycle</source>
         <translation>Fuori dal ciclo di G9</translation>
     </message>
     <message>
-        <location filename="../app.py" line="489"/>
+        <location filename="../app.py" line="491"/>
         <source>{cycle} · {hz} Hz</source>
         <translation>{cycle} · {hz} Hz</translation>
     </message>
     <message>
-        <location filename="../app.py" line="493"/>
+        <location filename="../app.py" line="496"/>
         <source>Manage profiles</source>
         <translation>Gestisci profili</translation>
     </message>
     <message>
-        <location filename="../app.py" line="504"/>
+        <location filename="../app.py" line="507"/>
         <source>In use</source>
         <translation>In uso</translation>
     </message>
     <message>
-        <location filename="../app.py" line="515"/>
+        <location filename="../app.py" line="519"/>
         <source>No saved profiles yet</source>
         <translation>Ancora nessun profilo salvato</translation>
     </message>
     <message>
-        <location filename="../app.py" line="298"/>
-        <location filename="../app.py" line="1008"/>
+        <location filename="../app.py" line="300"/>
+        <location filename="../app.py" line="1012"/>
         <source>Save</source>
         <translation>Salva</translation>
     </message>
     <message>
-        <location filename="../app.py" line="642"/>
+        <location filename="../app.py" line="646"/>
         <source>turning ON-BOARD memory on</source>
         <translation>attivare la memoria ON-BOARD</translation>
     </message>
     <message>
-        <location filename="../app.py" line="628"/>
+        <location filename="../app.py" line="632"/>
         <source>ON-BOARD memory</source>
         <translation>Memoria ON-BOARD</translation>
     </message>
@@ -2842,220 +2842,220 @@ Fai clic sul numero per misurare la tua: fai doppio clic qui tre volte al tuo ri
         <translation>Modalità modifica scaduta: «{name}» è finito, e le regole scelgono di nuovo il profilo</translation>
     </message>
     <message>
-        <location filename="../app.py" line="299"/>
+        <location filename="../app.py" line="301"/>
         <source>Save the settings as a profile on this PC</source>
         <translation>Salva le impostazioni come profilo su questo PC</translation>
     </message>
     <message>
-        <location filename="../app.py" line="301"/>
+        <location filename="../app.py" line="303"/>
         <source>Load</source>
         <translation>Carica</translation>
     </message>
     <message>
-        <location filename="../app.py" line="302"/>
+        <location filename="../app.py" line="304"/>
         <source>Load a profile saved on this PC</source>
         <translation>Carica un profilo salvato su questo PC</translation>
     </message>
     <message>
-        <location filename="../app.py" line="392"/>
+        <location filename="../app.py" line="394"/>
         <source>G502 Hub {version}, built {date}</source>
         <translation>G502 Hub {version}, compilato il {date}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="408"/>
+        <location filename="../app.py" line="410"/>
         <source>Click when you&apos;re done editing: the active rule&apos;s profile loads</source>
         <translation>Fai clic quando hai finito: si carica il profilo della regola attiva</translation>
     </message>
     <message>
-        <location filename="../app.py" line="505"/>
-        <location filename="../app.py" line="1001"/>
+        <location filename="../app.py" line="508"/>
+        <location filename="../app.py" line="1005"/>
         <source>Editing</source>
         <translation>In modifica</translation>
     </message>
     <message>
-        <location filename="../app.py" line="505"/>
+        <location filename="../app.py" line="508"/>
         <source>Active rule</source>
         <translation>Regola attiva</translation>
     </message>
     <message>
-        <location filename="../app.py" line="524"/>
-        <location filename="../app.py" line="533"/>
+        <location filename="../app.py" line="528"/>
+        <location filename="../app.py" line="537"/>
         <source>New profile…</source>
         <translation>Nuovo profilo…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="525"/>
+        <location filename="../app.py" line="529"/>
         <source>With the mouse&apos;s factory settings</source>
         <translation>Con le impostazioni di fabbrica del mouse</translation>
     </message>
     <message>
-        <location filename="../app.py" line="554"/>
+        <location filename="../app.py" line="558"/>
         <source>Save profile</source>
         <translation>Salva profilo</translation>
     </message>
     <message>
-        <location filename="../app.py" line="554"/>
+        <location filename="../app.py" line="558"/>
         <source>My profile</source>
         <translation>Il mio profilo</translation>
     </message>
     <message>
-        <location filename="../app.py" line="568"/>
+        <location filename="../app.py" line="572"/>
         <source>Load a profile</source>
         <translation>Carica un profilo</translation>
     </message>
     <message>
-        <location filename="../app.py" line="569"/>
+        <location filename="../app.py" line="573"/>
         <source>G502 Hub profiles (*{suffix})</source>
         <translation>Profili G502 Hub (*{suffix})</translation>
     </message>
     <message>
-        <location filename="../app.py" line="578"/>
+        <location filename="../app.py" line="582"/>
         <source>Couldn&apos;t load {filename}: {error}</source>
         <translation>Impossibile caricare {filename}: {error}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="592"/>
+        <location filename="../app.py" line="596"/>
         <source>Done editing</source>
         <translation>Fine modifica</translation>
     </message>
     <message>
-        <location filename="../app.py" line="593"/>
+        <location filename="../app.py" line="597"/>
         <source>Are you done editing “{name}”? It has unsaved changes.</source>
         <translation>Hai finito di modificare «{name}»? Ha modifiche non salvate.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="673"/>
+        <location filename="../app.py" line="677"/>
         <source>Back up the mouse now</source>
         <translation>Esegui ora il backup del mouse</translation>
     </message>
     <message>
-        <location filename="../app.py" line="674"/>
+        <location filename="../app.py" line="678"/>
         <source>Restore a backup…</source>
         <translation>Ripristina un backup…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="675"/>
+        <location filename="../app.py" line="679"/>
         <source>Open the backups folder</source>
         <translation>Apri la cartella dei backup</translation>
     </message>
     <message>
-        <location filename="../app.py" line="677"/>
+        <location filename="../app.py" line="681"/>
         <source>Copy details for a bug report</source>
         <translation>Copia i dettagli per una segnalazione di bug</translation>
     </message>
     <message>
-        <location filename="../app.py" line="679"/>
+        <location filename="../app.py" line="683"/>
         <source>Copied. Paste it into your bug report.</source>
         <translation>Copiato. Incollalo nella tua segnalazione di bug.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="688"/>
+        <location filename="../app.py" line="692"/>
         <source>Backing up…</source>
         <translation>Backup in corso…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="689"/>
+        <location filename="../app.py" line="693"/>
         <source>Backup failed: {error}</source>
         <translation>Backup non riuscito: {error}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="690"/>
+        <location filename="../app.py" line="694"/>
         <source>Saved a backup of the mouse</source>
         <translation>Backup del mouse salvato</translation>
     </message>
     <message>
-        <location filename="../app.py" line="694"/>
+        <location filename="../app.py" line="698"/>
         <source>Take the tour</source>
         <translation>Fai il tour</translation>
     </message>
     <message>
-        <location filename="../app.py" line="697"/>
+        <location filename="../app.py" line="701"/>
         <source>Report a bug</source>
         <translation>Segnala un bug</translation>
     </message>
     <message>
-        <location filename="../app.py" line="699"/>
+        <location filename="../app.py" line="703"/>
         <source>Website and guides</source>
         <translation>Sito web e guide</translation>
     </message>
     <message>
-        <location filename="../app.py" line="701"/>
+        <location filename="../app.py" line="705"/>
         <source>About G502 Hub</source>
         <translation>Info su G502 Hub</translation>
     </message>
     <message>
-        <location filename="../app.py" line="707"/>
+        <location filename="../app.py" line="711"/>
         <source>{connection} · profiles on this PC</source>
         <translation>{connection} · profili su questo PC</translation>
     </message>
     <message>
-        <location filename="../app.py" line="708"/>
+        <location filename="../app.py" line="712"/>
         <source>{connection} · onboard memory</source>
         <translation>{connection} · memoria integrata</translation>
     </message>
     <message>
-        <location filename="../app.py" line="933"/>
+        <location filename="../app.py" line="937"/>
         <source>{connection} · asleep</source>
         <translation>{connection} · in standby</translation>
     </message>
     <message>
-        <location filename="../app.py" line="943"/>
+        <location filename="../app.py" line="947"/>
         <source>No mouse</source>
         <translation>Nessun mouse</translation>
     </message>
     <message>
-        <location filename="../app.py" line="943"/>
+        <location filename="../app.py" line="947"/>
         <source>Looking for your mouse…</source>
         <translation>Ricerca del tuo mouse…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1633"/>
+        <location filename="../app.py" line="1651"/>
         <source>Moved the saved profiles, rules and macros to {folder}</source>
         <translation>Profili, regole e macro salvati spostati in {folder}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1048"/>
+        <location filename="../app.py" line="1052"/>
         <source>Discard the unsaved changes to “{name}”?</source>
         <translation>Eliminare le modifiche non salvate a “{name}”?</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1049"/>
+        <location filename="../app.py" line="1053"/>
         <source>Discard unsaved changes and read the mouse again?</source>
         <translation>Scartare le modifiche non salvate e rileggere il mouse?</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1055"/>
+        <location filename="../app.py" line="1059"/>
         <source>Changes discarded</source>
         <translation>Modifiche annullate</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1115"/>
+        <location filename="../app.py" line="1119"/>
         <source>EDITING {name}</source>
         <translation>MODIFICA {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1134"/>
+        <location filename="../app.py" line="1151"/>
         <source>Logitech G HUB is running and may overwrite the mouse&apos;s settings. Quit it from the tray and turn it off in Task Manager › Startup apps.</source>
         <translation>Logitech G HUB è in esecuzione e potrebbe sovrascrivere le impostazioni del mouse. Chiudilo dall’area di notifica e disattivalo in Gestione attività › App di avvio.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1148"/>
-        <location filename="../app.py" line="1276"/>
+        <location filename="../app.py" line="1165"/>
+        <location filename="../app.py" line="1293"/>
         <source>Profile {slot}</source>
         <translation>Profilo {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1149"/>
+        <location filename="../app.py" line="1166"/>
         <source>{name}  ·  slot {slot}</source>
         <translation>{name}  ·  slot {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1181"/>
+        <location filename="../app.py" line="1198"/>
         <source>Welcome to G502 Hub</source>
         <translation>Ti diamo il benvenuto in G502 Hub</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1182"/>
+        <location filename="../app.py" line="1199"/>
         <source>Set up your {model} on Windows: lighting, buttons, DPI, profiles and macros.
 
 What you change is saved on the mouse itself, so it keeps working on any computer, even without this app. This short tour shows where everything is.</source>
@@ -3064,7 +3064,7 @@ What you change is saved on the mouse itself, so it keeps working on any compute
 Le modifiche vengono salvate direttamente sul mouse, quindi funziona su qualsiasi computer, anche senza questa app. Questo breve tour ti mostra dove si trova tutto.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1186"/>
+        <location filename="../app.py" line="1203"/>
         <source>Set up your {model} on Windows: buttons, DPI, profiles and macros.
 
 What you change is saved on the mouse itself, so it keeps working on any computer, even without this app. This short tour shows where everything is.</source>
@@ -3073,126 +3073,126 @@ What you change is saved on the mouse itself, so it keeps working on any compute
 Le modifiche vengono salvate direttamente sul mouse, quindi funziona su qualsiasi computer, anche senza questa app. Questo breve tour ti mostra dove si trova tutto.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1206"/>
+        <location filename="../app.py" line="1223"/>
         <source>Up to 5 DPI levels: G8 and G7 step up and down through them, and the DPI shift level applies while you hold G6. The top bar shows the level in use.</source>
         <translation>Fino a 5 livelli DPI: G8 e G7 salgono e scendono tra i livelli, e il livello di shift DPI vale finché tieni premuto G6. La barra in alto mostra il livello in uso.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1271"/>
+        <location filename="../app.py" line="1288"/>
         <source>{name}, editing</source>
         <translation>{name}, in modifica</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1275"/>
+        <location filename="../app.py" line="1292"/>
         <source>Profile {n}: {name}</source>
         <translation>Profilo {n}: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1280"/>
+        <location filename="../app.py" line="1297"/>
         <source>None</source>
         <translation>Nessuna</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1288"/>
+        <location filename="../app.py" line="1305"/>
         <source>No mouse connected</source>
         <translation>Nessun mouse collegato</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1290"/>
-        <location filename="../app.py" line="1329"/>
+        <location filename="../app.py" line="1307"/>
+        <location filename="../app.py" line="1346"/>
         <source>Profile: {name}</source>
         <translation>Profilo: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1291"/>
-        <location filename="../app.py" line="1330"/>
+        <location filename="../app.py" line="1308"/>
+        <location filename="../app.py" line="1347"/>
         <source>Rule: {name}</source>
         <translation>Regola: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="625"/>
-        <location filename="../app.py" line="1189"/>
+        <location filename="../app.py" line="629"/>
+        <location filename="../app.py" line="1206"/>
         <source>Profiles</source>
         <translation>Profili</translation>
     </message>
     <message>
-        <location filename="../app.py" line="269"/>
+        <location filename="../app.py" line="271"/>
         <source>Windows Mode or ON-BOARD memory</source>
         <translation>Modalità Windows o memoria ON-BOARD</translation>
     </message>
     <message>
-        <location filename="../app.py" line="500"/>
-        <location filename="../app.py" line="626"/>
+        <location filename="../app.py" line="503"/>
+        <location filename="../app.py" line="630"/>
         <source>Windows Mode</source>
         <translation>Modalità Windows</translation>
     </message>
     <message>
-        <location filename="../app.py" line="506"/>
+        <location filename="../app.py" line="509"/>
         <source>{rule} (default)</source>
         <translation>{rule} (predefinito)</translation>
     </message>
     <message>
-        <location filename="../app.py" line="509"/>
+        <location filename="../app.py" line="512"/>
         <source>unsaved changes</source>
         <translation>modifiche non salvate</translation>
     </message>
     <message>
-        <location filename="../app.py" line="537"/>
+        <location filename="../app.py" line="541"/>
         <source>Rename…</source>
         <translation>Rinomina…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="539"/>
+        <location filename="../app.py" line="543"/>
         <source>Duplicate</source>
         <translation>Duplica</translation>
     </message>
     <message>
-        <location filename="../app.py" line="540"/>
+        <location filename="../app.py" line="544"/>
         <source>Export to a file…</source>
         <translation>Esporta in un file…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="542"/>
+        <location filename="../app.py" line="546"/>
         <source>Delete</source>
         <translation>Elimina</translation>
     </message>
     <message>
-        <location filename="../app.py" line="627"/>
+        <location filename="../app.py" line="631"/>
         <source>Saved on this PC, picked by your rules</source>
         <translation>Salvati su questo PC, scelti dalle tue regole</translation>
     </message>
     <message>
-        <location filename="../app.py" line="629"/>
+        <location filename="../app.py" line="633"/>
         <source>The mouse&apos;s own profiles</source>
         <translation>I profili del mouse stesso</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1001"/>
+        <location filename="../app.py" line="1005"/>
         <source>Unsaved</source>
         <translation>Non salvato</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1190"/>
+        <location filename="../app.py" line="1207"/>
         <source>Your mouse holds {n} profiles. This is the one in use: pick another here, or press G9 on the mouse. Every page edits the profile shown here.</source>
         <translation>Il tuo mouse contiene {n} profili. Questo è quello in uso: scegline un altro qui o premi G9 sul mouse. Ogni pagina modifica il profilo mostrato qui.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1195"/>
+        <location filename="../app.py" line="1212"/>
         <source>Lighting</source>
         <translation>Illuminazione</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1196"/>
+        <location filename="../app.py" line="1213"/>
         <source>Colors and effects for the DPI lights and the logo, saved on the mouse. Live effects follow your screen, your music or your game while the app runs.</source>
         <translation>Colori ed effetti per le luci DPI e il logo, salvati sul mouse. Gli effetti live seguono lo schermo, la musica o il gioco mentre l&apos;app è in esecuzione.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1200"/>
+        <location filename="../app.py" line="1217"/>
         <source>Buttons</source>
         <translation>Pulsanti</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1201"/>
+        <location filename="../app.py" line="1218"/>
         <source>Click a button on the picture, then choose what it does on the left: a click, a key, a media key, a DPI change or a macro. Try it now.
 
 The G-Shift tab gives every button a second action, used while you hold the button set to G-Shift.</source>
@@ -3201,82 +3201,82 @@ The G-Shift tab gives every button a second action, used while you hold the butt
 La scheda G-Shift dà a ogni pulsante una seconda azione, usata mentre tieni premuto il pulsante impostato su G-Shift.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1205"/>
+        <location filename="../app.py" line="1222"/>
         <source>Sensitivity</source>
         <translation>Sensibilità</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1209"/>
+        <location filename="../app.py" line="1226"/>
         <source>Onboard profiles</source>
         <translation>Profili integrati</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1210"/>
+        <location filename="../app.py" line="1227"/>
         <source>Name each profile, leave it out of the G9 cycle, copy it to another slot, save it to a file or reset it. Backups of the mouse&apos;s memory are under the cards.</source>
         <translation>Dai un nome a ogni profilo, escludilo dal ciclo di G9, copialo in un altro slot, salvalo in un file o reimpostalo. I backup della memoria del mouse sono sotto le schede.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1225"/>
+        <location filename="../app.py" line="1242"/>
         <source>Start G502 Hub with your computer, keep it in the tray and change the language. Updates are in About, and the ? button at the top shows this tour again.</source>
         <translation>Avvia G502 Hub insieme al computer, tienilo nell&apos;area di notifica e cambia lingua. Gli aggiornamenti sono in Info e il pulsante ? in alto mostra di nuovo questo tour.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1446"/>
+        <location filename="../app.py" line="1464"/>
         <source>{version} is out</source>
         <translation>È uscita la {version}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1459"/>
+        <location filename="../app.py" line="1477"/>
         <source>G502 Hub {version} is out. See About to update it.</source>
         <translation>È disponibile G502 Hub {version}. Aggiornalo da Info.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1213"/>
+        <location filename="../app.py" line="1230"/>
         <source>Macros</source>
         <translation>Macro</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1214"/>
+        <location filename="../app.py" line="1231"/>
         <source>Record keys, clicks, scrolling and waits, then put the macro on a button. Macros saved on the mouse work anywhere; ones run by G502 Hub can also type text and repeat while you hold the button.</source>
         <translation>Registra tasti, clic, scorrimento e attese, poi assegna la macro a un pulsante. Le macro salvate sul mouse funzionano ovunque; quelle eseguite da G502 Hub possono anche digitare testo e ripetersi mentre tieni premuto il pulsante.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1218"/>
+        <location filename="../app.py" line="1235"/>
         <source>Games &amp; apps</source>
         <translation>Giochi e app</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1219"/>
+        <location filename="../app.py" line="1236"/>
         <source>Rules change the lighting or switch profile while a game, an app or a video is in front, and switch back when it&apos;s gone.</source>
         <translation>Le regole cambiano l&apos;illuminazione o il profilo mentre un gioco, un&apos;app o un video è in primo piano, e ripristinano tutto quando non c&apos;è più.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1221"/>
+        <location filename="../app.py" line="1238"/>
         <source>Rules switch profile while a game, an app or a video is in front, and switch back when it&apos;s gone.</source>
         <translation>Le regole cambiano profilo mentre un gioco, un&apos;app o un video è in primo piano, e tornano al precedente quando non c&apos;è più.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1224"/>
+        <location filename="../app.py" line="1241"/>
         <source>Settings</source>
         <translation>Impostazioni</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1243"/>
+        <location filename="../app.py" line="1260"/>
         <source>Open G502 Hub</source>
         <translation>Apri G502 Hub</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1245"/>
+        <location filename="../app.py" line="1262"/>
         <source>Quit</source>
         <translation>Esci</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1429"/>
+        <location filename="../app.py" line="1447"/>
         <source>quitting</source>
         <translation>uscire</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1500"/>
+        <location filename="../app.py" line="1518"/>
         <source>G502 Hub keeps running in the tray. Quit it from the tray menu.</source>
         <translation>G502 Hub resta in esecuzione nell&apos;area di notifica. Per chiuderlo usa il menu dell&apos;area di notifica.</translation>
     </message>
@@ -3719,72 +3719,72 @@ Formato profilo {format}, memoria integrata da {sectors} × {size} B</translatio
 <context>
     <name>RuleCard</name>
     <message>
-        <location filename="../pages/games.py" line="185"/>
+        <location filename="../pages/games.py" line="187"/>
         <source>ACTIVE</source>
         <translation>ATTIVA</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="190"/>
+        <location filename="../pages/games.py" line="192"/>
         <source>When no other rule matches, and while G502 Hub is in front</source>
         <translation>Quando nessun’altra regola corrisponde, e mentre G502 Hub è in primo piano</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="193"/>
+        <location filename="../pages/games.py" line="195"/>
         <source>lets go after {wait}</source>
         <translation>si rilascia dopo {wait}</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="198"/>
+        <location filename="../pages/games.py" line="200"/>
         <source>Not used yet: pick what it watches for, and add a profile.</source>
         <translation>Non ancora usata: scegli cosa controlla e aggiungi un profilo.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="200"/>
+        <location filename="../pages/games.py" line="202"/>
         <source>Not used yet: pick what it watches for.</source>
         <translation>Non ancora usata: scegli cosa controlla.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="201"/>
+        <location filename="../pages/games.py" line="203"/>
         <source>Not used yet: add a profile.</source>
         <translation>Non ancora usata: aggiungi un profilo.</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="216"/>
+        <location filename="../pages/games.py" line="218"/>
         <source>No profile yet</source>
         <translation>Ancora nessun profilo</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="231"/>
+        <location filename="../pages/games.py" line="233"/>
         <source>Turn this rule on or off</source>
         <translation>Attiva o disattiva questa regola</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="246"/>
+        <location filename="../pages/games.py" line="248"/>
         <source>Edit</source>
         <translation>Modifica</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="248"/>
+        <location filename="../pages/games.py" line="250"/>
         <source>Copy</source>
         <translation>Copia</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="249"/>
+        <location filename="../pages/games.py" line="251"/>
         <source>Save…</source>
         <translation>Salva…</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="250"/>
+        <location filename="../pages/games.py" line="252"/>
         <source>Check this rule earlier</source>
         <translation>Controlla questa regola prima</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="251"/>
+        <location filename="../pages/games.py" line="253"/>
         <source>Check this rule later</source>
         <translation>Controlla questa regola dopo</translation>
     </message>
     <message>
-        <location filename="../pages/games.py" line="253"/>
+        <location filename="../pages/games.py" line="255"/>
         <source>Delete</source>
         <translation>Elimina</translation>
     </message>
@@ -3792,17 +3792,17 @@ Formato profilo {format}, memoria integrata da {sectors} × {size} B</translatio
 <context>
     <name>RulesEngine</name>
     <message>
-        <location filename="../rules_engine.py" line="131"/>
+        <location filename="../rules_engine.py" line="132"/>
         <source>Couldn&apos;t save the rules in {folder}: {error}</source>
         <translation>Impossibile salvare le regole in {folder}: {error}</translation>
     </message>
     <message>
-        <location filename="../rules_engine.py" line="417"/>
+        <location filename="../rules_engine.py" line="423"/>
         <source>Rule “{name}” is on</source>
         <translation>Regola “{name}” attiva</translation>
     </message>
     <message>
-        <location filename="../rules_engine.py" line="419"/>
+        <location filename="../rules_engine.py" line="425"/>
         <source>Rule “{name}” ended</source>
         <translation>Regola “{name}” terminata</translation>
     </message>
