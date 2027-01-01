@@ -821,27 +821,27 @@ Kendi hızınızı ölçmek için sayıya tıklayın: her zamanki temponuzda bur
 <context>
     <name>EraseDialog</name>
     <message>
-        <location filename="../pages/settings.py" line="298"/>
+        <location filename="../pages/settings.py" line="316"/>
         <source>Erase onboard memory</source>
         <translation>Dahili belleği sil</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="303"/>
+        <location filename="../pages/settings.py" line="321"/>
         <source>Pick the profile slots to erase.</source>
         <translation>Silinecek profil yuvalarını seçin.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="312"/>
+        <location filename="../pages/settings.py" line="330"/>
         <source>Keep at least one profile.</source>
         <translation>En az bir profil kalmalı.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="318"/>
+        <location filename="../pages/settings.py" line="336"/>
         <source>Erase</source>
         <translation>Sil</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="336"/>
+        <location filename="../pages/settings.py" line="354"/>
         <source>Erase the selected profile slots? Only the backup saved first can bring them back.</source>
         <translation>Seçili profil yuvaları silinsin mi? Onları yalnızca önceden kaydedilen yedek geri getirebilir.</translation>
     </message>
@@ -2739,17 +2739,17 @@ Kendi hızınızı ölçmek için sayıya tıklayın: her zamanki temponuzda bur
         <translation>Etkin dahili profil</translation>
     </message>
     <message>
-        <location filename="../app.py" line="868"/>
+        <location filename="../app.py" line="869"/>
         <source>{page}  (Ctrl+{n})</source>
         <translation>{page}  (Ctrl+{n})</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1130"/>
+        <location filename="../app.py" line="1131"/>
         <source>PROFILE {n}:  {name}</source>
         <translation>PROFİL {n}:  {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1131"/>
+        <location filename="../app.py" line="1132"/>
         <source>PROFILE {n}</source>
         <translation>PROFİL {n}</translation>
     </message>
@@ -2765,7 +2765,7 @@ Kendi hızınızı ölçmek için sayıya tıklayın: her zamanki temponuzda bur
     </message>
     <message>
         <location filename="../app.py" line="439"/>
-        <location filename="../app.py" line="1015"/>
+        <location filename="../app.py" line="1016"/>
         <source>Write to mouse</source>
         <translation>Fareye yaz</translation>
     </message>
@@ -2786,7 +2786,7 @@ Kendi hızınızı ölçmek için sayıya tıklayın: her zamanki temponuzda bur
     </message>
     <message>
         <location filename="../app.py" line="491"/>
-        <location filename="../pages/settings.py" line="307"/>
+        <location filename="../pages/settings.py" line="325"/>
         <source>Profile {n}</source>
         <translation>Profil {n}</translation>
     </message>
@@ -2822,7 +2822,7 @@ Kendi hızınızı ölçmek için sayıya tıklayın: her zamanki temponuzda bur
     </message>
     <message>
         <location filename="../app.py" line="300"/>
-        <location filename="../app.py" line="1015"/>
+        <location filename="../app.py" line="1016"/>
         <source>Save</source>
         <translation>Kaydet</translation>
     </message>
@@ -2868,7 +2868,7 @@ Kendi hızınızı ölçmek için sayıya tıklayın: her zamanki temponuzda bur
     </message>
     <message>
         <location filename="../app.py" line="510"/>
-        <location filename="../app.py" line="1008"/>
+        <location filename="../app.py" line="1009"/>
         <source>Editing</source>
         <translation>Düzenleniyor</translation>
     </message>
@@ -2994,68 +2994,68 @@ Kendi hızınızı ölçmek için sayıya tıklayın: her zamanki temponuzda bur
         <translation>{connection} · dahili bellek</translation>
     </message>
     <message>
-        <location filename="../app.py" line="940"/>
+        <location filename="../app.py" line="941"/>
         <source>{connection} · asleep</source>
         <translation>{connection} · uykuda</translation>
     </message>
     <message>
-        <location filename="../app.py" line="950"/>
+        <location filename="../app.py" line="951"/>
         <source>No mouse</source>
         <translation>Fare yok</translation>
     </message>
     <message>
-        <location filename="../app.py" line="950"/>
+        <location filename="../app.py" line="951"/>
         <source>Looking for your mouse…</source>
         <translation>Faren aranıyor…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1655"/>
+        <location filename="../app.py" line="1656"/>
         <source>Moved the saved profiles, rules and macros to {folder}</source>
         <translation>Kayıtlı profiller, kurallar ve makrolar {folder} konumuna taşındı</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1055"/>
+        <location filename="../app.py" line="1056"/>
         <source>Discard the unsaved changes to “{name}”?</source>
         <translation>“{name}” üzerindeki kaydedilmemiş değişiklikler atılsın mı?</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1056"/>
+        <location filename="../app.py" line="1057"/>
         <source>Discard unsaved changes and read the mouse again?</source>
         <translation>Kaydedilmemiş değişikliklerden vazgeçilip fare yeniden okunsun mu?</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1062"/>
+        <location filename="../app.py" line="1063"/>
         <source>Changes discarded</source>
         <translation>Değişiklikler atıldı</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1122"/>
+        <location filename="../app.py" line="1123"/>
         <source>EDITING {name}</source>
         <translation>DÜZENLENİYOR {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1154"/>
+        <location filename="../app.py" line="1155"/>
         <source>Logitech G HUB is running and may overwrite the mouse&apos;s settings. Quit it from the tray and turn it off in Task Manager › Startup apps.</source>
         <translation>Logitech G HUB çalışıyor ve farenin ayarlarının üzerine yazabilir. Sistem tepsisinden kapatın ve Görev Yöneticisi › Başlangıç uygulamaları bölümünde devre dışı bırakın.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1168"/>
-        <location filename="../app.py" line="1297"/>
+        <location filename="../app.py" line="1169"/>
+        <location filename="../app.py" line="1298"/>
         <source>Profile {slot}</source>
         <translation>Profil {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1169"/>
+        <location filename="../app.py" line="1170"/>
         <source>{name}  ·  slot {slot}</source>
         <translation>{name}  ·  yuva {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1201"/>
+        <location filename="../app.py" line="1202"/>
         <source>Welcome to G502 Hub</source>
         <translation>G502 Hub&apos;a hoş geldiniz</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1202"/>
+        <location filename="../app.py" line="1203"/>
         <source>Set up your {model} on Windows: lighting, buttons, DPI, profiles and macros.
 
 What you change is saved on the mouse itself, so it keeps working on any computer, even without this app. This short tour shows where everything is.</source>
@@ -3064,7 +3064,7 @@ What you change is saved on the mouse itself, so it keeps working on any compute
 Yaptığınız değişiklikler farenin kendisine kaydedilir; böylece bu uygulama olmadan bile her bilgisayarda çalışmaya devam eder. Bu kısa tur her şeyin nerede olduğunu gösterir.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1206"/>
+        <location filename="../app.py" line="1207"/>
         <source>Set up your {model} on Windows: buttons, DPI, profiles and macros.
 
 What you change is saved on the mouse itself, so it keeps working on any computer, even without this app. This short tour shows where everything is.</source>
@@ -3073,45 +3073,45 @@ What you change is saved on the mouse itself, so it keeps working on any compute
 Yaptığınız değişiklikler farenin kendisine kaydedilir; böylece bu uygulama olmadan bile her bilgisayarda çalışmaya devam eder. Bu kısa tur her şeyin nerede olduğunu gösterir.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1226"/>
+        <location filename="../app.py" line="1227"/>
         <source>Up to 5 DPI levels: G8 and G7 step up and down through them, and the DPI shift level applies while you hold G6. The top bar shows the level in use.</source>
         <translation>En fazla 5 DPI seviyesi: G8 ve G7 seviyeler arasında yukarı ve aşağı geçer, G6&apos;yı basılı tuttuğunuz sürece DPI kaydırma seviyesi kullanılır. Üst çubuk kullanılan seviyeyi gösterir.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1292"/>
+        <location filename="../app.py" line="1293"/>
         <source>{name}, editing</source>
         <translation>{name}, düzenleniyor</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1296"/>
+        <location filename="../app.py" line="1297"/>
         <source>Profile {n}: {name}</source>
         <translation>Profil {n}: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1301"/>
+        <location filename="../app.py" line="1302"/>
         <source>None</source>
         <translation>Yok</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1309"/>
+        <location filename="../app.py" line="1310"/>
         <source>No mouse connected</source>
         <translation>Bağlı fare yok</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1311"/>
-        <location filename="../app.py" line="1350"/>
+        <location filename="../app.py" line="1312"/>
+        <location filename="../app.py" line="1351"/>
         <source>Profile: {name}</source>
         <translation>Profil: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1312"/>
-        <location filename="../app.py" line="1351"/>
+        <location filename="../app.py" line="1313"/>
+        <location filename="../app.py" line="1352"/>
         <source>Rule: {name}</source>
         <translation>Kural: {name}</translation>
     </message>
     <message>
         <location filename="../app.py" line="631"/>
-        <location filename="../app.py" line="1209"/>
+        <location filename="../app.py" line="1210"/>
         <source>Profiles</source>
         <translation>Profiller</translation>
     </message>
@@ -3167,32 +3167,32 @@ Yaptığınız değişiklikler farenin kendisine kaydedilir; böylece bu uygulam
         <translation>Farenin kendi profilleri</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1008"/>
+        <location filename="../app.py" line="1009"/>
         <source>Unsaved</source>
         <translation>Kaydedilmedi</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1210"/>
+        <location filename="../app.py" line="1211"/>
         <source>Your mouse holds {n} profiles. This is the one in use: pick another here, or press G9 on the mouse. Every page edits the profile shown here.</source>
         <translation>Farenizde {n} profil bulunur. Kullanımdaki profil budur: buradan başka birini seçin veya faredeki G9&apos;a basın. Her sayfa burada gösterilen profili düzenler.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1215"/>
+        <location filename="../app.py" line="1216"/>
         <source>Lighting</source>
         <translation>Aydınlatma</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1216"/>
+        <location filename="../app.py" line="1217"/>
         <source>Colors and effects for the DPI lights and the logo, saved on the mouse. Live effects follow your screen, your music or your game while the app runs.</source>
         <translation>DPI ışıkları ve logo için renkler ve efektler, farede kayıtlı. Canlı efektler, uygulama çalışırken ekranınızı, müziğinizi veya oyununuzu izler.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1220"/>
+        <location filename="../app.py" line="1221"/>
         <source>Buttons</source>
         <translation>Düğmeler</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1221"/>
+        <location filename="../app.py" line="1222"/>
         <source>Click a button on the picture, then choose what it does on the left: a click, a key, a media key, a DPI change or a macro. Try it now.
 
 The G-Shift tab gives every button a second action, used while you hold the button set to G-Shift.</source>
@@ -3201,82 +3201,82 @@ The G-Shift tab gives every button a second action, used while you hold the butt
 G-Shift sekmesi her düğmeye ikinci bir işlev verir; bu işlev, G-Shift atanmış düğmeyi basılı tuttuğunuzda kullanılır.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1225"/>
+        <location filename="../app.py" line="1226"/>
         <source>Sensitivity</source>
         <translation>Hassasiyet</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1229"/>
+        <location filename="../app.py" line="1230"/>
         <source>Onboard profiles</source>
         <translation>Dahili profiller</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1230"/>
+        <location filename="../app.py" line="1231"/>
         <source>Name each profile, leave it out of the G9 cycle, copy it to another slot, save it to a file or reset it. Backups of the mouse&apos;s memory are under the cards.</source>
         <translation>Her profile ad verin, G9 döngüsünden çıkarın, başka bir yuvaya kopyalayın, bir dosyaya kaydedin veya sıfırlayın. Fare belleğinin yedekleri kartların altındadır.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1245"/>
+        <location filename="../app.py" line="1246"/>
         <source>Start G502 Hub with your computer, keep it in the tray and change the language. Updates are in About, and the ? button at the top shows this tour again.</source>
         <translation>G502 Hub&apos;ı bilgisayarınızla başlatın, sistem tepsisinde tutun ve dili değiştirin. Güncellemeler Hakkında bölümünde; üstteki ? düğmesi bu turu yeniden gösterir.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1468"/>
+        <location filename="../app.py" line="1469"/>
         <source>{version} is out</source>
         <translation>{version} çıktı</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1481"/>
+        <location filename="../app.py" line="1482"/>
         <source>G502 Hub {version} is out. See About to update it.</source>
         <translation>G502 Hub {version} çıktı. Hakkında bölümünden güncelleyin.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1233"/>
+        <location filename="../app.py" line="1234"/>
         <source>Macros</source>
         <translation>Makrolar</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1234"/>
+        <location filename="../app.py" line="1235"/>
         <source>Record keys, clicks, scrolling and waits, then put the macro on a button. Macros saved on the mouse work anywhere; ones run by G502 Hub can also type text and repeat while you hold the button.</source>
         <translation>Tuşları, tıklamaları, kaydırmayı ve beklemeleri kaydedin, ardından makroyu bir düğmeye atayın. Farede kayıtlı makrolar her yerde çalışır; G502 Hub&apos;ın çalıştırdıkları ayrıca metin yazabilir ve düğmeyi basılı tuttuğunuz sürece tekrarlayabilir.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1238"/>
+        <location filename="../app.py" line="1239"/>
         <source>Games &amp; apps</source>
         <translation>Oyunlar ve uygulamalar</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1239"/>
+        <location filename="../app.py" line="1240"/>
         <source>Rules change the lighting or switch profile while a game, an app or a video is in front, and switch back when it&apos;s gone.</source>
         <translation>Kurallar, bir oyun, uygulama veya video öndeyken aydınlatmayı ya da profili değiştirir; o kapanınca her şey eski hâline döner.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1241"/>
+        <location filename="../app.py" line="1242"/>
         <source>Rules switch profile while a game, an app or a video is in front, and switch back when it&apos;s gone.</source>
         <translation>Kurallar, bir oyun, uygulama veya video öndeyken profili değiştirir; o kapanınca önceki profile geri döner.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1244"/>
+        <location filename="../app.py" line="1245"/>
         <source>Settings</source>
         <translation>Ayarlar</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1263"/>
+        <location filename="../app.py" line="1264"/>
         <source>Open G502 Hub</source>
         <translation>G502 Hub&apos;ı aç</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1265"/>
+        <location filename="../app.py" line="1266"/>
         <source>Quit</source>
         <translation>Çık</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1451"/>
+        <location filename="../app.py" line="1452"/>
         <source>quitting</source>
         <translation>çıkmadan önce</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1522"/>
+        <location filename="../app.py" line="1523"/>
         <source>G502 Hub keeps running in the tray. Quit it from the tray menu.</source>
         <translation>G502 Hub sistem tepsisinde çalışmaya devam ediyor. Tepsi menüsünden çıkabilirsiniz.</translation>
     </message>
@@ -4263,202 +4263,222 @@ Runtime &amp; sandbox
         <translation>AYARLAR</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="91"/>
+        <location filename="../pages/settings.py" line="92"/>
         <source>Settings</source>
         <translation>Ayarlar</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="119"/>
+        <location filename="../pages/settings.py" line="120"/>
         <source>Language</source>
         <translation>Dil</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="109"/>
+        <location filename="../pages/settings.py" line="110"/>
         <source>System default ({language})</source>
         <translation>Sistem varsayılanı ({language})</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="105"/>
+        <location filename="../pages/settings.py" line="106"/>
         <source>General</source>
         <translation>Genel</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="120"/>
+        <location filename="../pages/settings.py" line="121"/>
         <source>Restart required. Please quit G502 Hub from the tray menu and open it again to apply.</source>
         <translation>Yeniden başlatma gerekiyor. Değişikliğin uygulanması için G502 Hub&apos;ı tepsi menüsünden kapatıp yeniden açın.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="133"/>
+        <location filename="../pages/settings.py" line="134"/>
         <source>Keep running in the tray when I close the window</source>
         <translation>Pencereyi kapattığımda sistem tepsisinde çalışmaya devam et</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="160"/>
+        <location filename="../pages/settings.py" line="172"/>
         <source>Updates</source>
         <translation>Güncellemeler</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="141"/>
+        <location filename="../pages/settings.py" line="142"/>
         <source>Show DPI and profile changes on screen</source>
         <translation>DPI ve profil değişikliklerini ekranda göster</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="127"/>
+        <location filename="../pages/settings.py" line="128"/>
         <source>Start G502 Hub when I log in</source>
         <translation>Oturum açtığımda G502 Hub&apos;ı başlat</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="128"/>
+        <location filename="../pages/settings.py" line="129"/>
         <source>In the tray, ready for your rules and live effects.</source>
         <translation>Sistem tepsisinde, kuralların ve canlı efektlerin için hazır.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="158"/>
+        <location filename="../pages/settings.py" line="170"/>
         <source>Updates in About</source>
         <translation>Güncellemeler Hakkında&apos;da</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="164"/>
+        <location filename="../pages/settings.py" line="176"/>
         <source>Mouse picture</source>
         <translation>Fare resmi</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="169"/>
+        <location filename="../pages/settings.py" line="181"/>
         <source>Logitech&apos;s photo of your mouse</source>
         <translation>Farenizin Logitech fotoğrafı</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="235"/>
+        <location filename="../pages/settings.py" line="247"/>
         <source>Restart G502 Hub?</source>
         <translation>G502 Hub yeniden başlatılsın mı?</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="236"/>
+        <location filename="../pages/settings.py" line="248"/>
         <source>The new language shows after a restart. Restart now?</source>
         <translation>Yeni dil yeniden başlattıktan sonra görünür. Şimdi yeniden başlatılsın mı?</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="221"/>
+        <location filename="../pages/settings.py" line="233"/>
         <source>G502 Hub {version} is out (you have {current}).</source>
         <translation>G502 Hub {version} çıktı (sizdeki: {current}).</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="134"/>
+        <location filename="../pages/settings.py" line="135"/>
         <source>Game rules, Lua scripts, macros run by the app, live lighting and the DPI popup only work while G502 Hub runs. Settings saved on the mouse work either way.</source>
         <translation>Oyun kuralları, Lua betikleri, uygulama tarafından çalıştırılan makrolar, canlı aydınlatma ve DPI açılır penceresi yalnızca G502 Hub çalışırken işler. Fareye kaydedilen ayarlar her durumda çalışır.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="146"/>
+        <location filename="../pages/settings.py" line="147"/>
         <source>Pop-up from the tray icon when the profile switches</source>
         <translation>Profil değiştiğinde tepsi simgesinden açılır bildirim</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="147"/>
+        <location filename="../pages/settings.py" line="148"/>
         <source>With the rule that switched it; not while G502 Hub is in front.</source>
         <translation>Onu değiştiren kuralla birlikte; G502 Hub öndeyken gösterilmez.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="153"/>
+        <location filename="../pages/settings.py" line="154"/>
         <source>Running mouse icon</source>
         <translation>Koşan fare simgesi</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="154"/>
+        <location filename="../pages/settings.py" line="155"/>
         <source>The mouse on the taskbar and in the tray runs while G502 Hub is open; off, it stands still.</source>
         <translation>Görev çubuğundaki ve bildirim alanındaki fare, G502 Hub açıkken koşar; kapalıyken yerinde durur.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="176"/>
+        <location filename="../pages/settings.py" line="160"/>
+        <source>Dark</source>
+        <translation>Koyu</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="160"/>
+        <source>Light</source>
+        <translation>Açık</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="166"/>
+        <source>App icon</source>
+        <translation>Uygulama simgesi</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="167"/>
+        <source>The mouse on a black tile or a white one, on the taskbar and in the tray.</source>
+        <translation>Görev çubuğunda ve bildirim alanında, siyah veya beyaz zemin üzerinde fare.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="188"/>
         <source>Onboard memory</source>
         <translation>Dahili bellek</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="186"/>
+        <location filename="../pages/settings.py" line="198"/>
         <source>Ask before changing the primary and secondary buttons</source>
         <translation>Birincil ve ikincil düğmeleri değiştirmeden önce sor</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="187"/>
+        <location filename="../pages/settings.py" line="199"/>
         <source>G1 and G2, the left and right buttons.</source>
         <translation>G1 ve G2, sol ve sağ düğmeler.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="190"/>
+        <location filename="../pages/settings.py" line="202"/>
         <source>Erase…</source>
         <translation>Sil…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="194"/>
+        <location filename="../pages/settings.py" line="206"/>
         <source>Erase onboard profiles</source>
         <translation>Dahili profilleri sil</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="202"/>
+        <location filename="../pages/settings.py" line="214"/>
         <source>Edit mode</source>
         <translation>Düzenleme modu</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="205"/>
+        <location filename="../pages/settings.py" line="217"/>
         <source>{minutes} min</source>
         <translation>{minutes} dk</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="209"/>
+        <location filename="../pages/settings.py" line="221"/>
         <source>Edit mode ends after</source>
         <translation>Düzenleme modu şu süre sonra biter</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="210"/>
+        <location filename="../pages/settings.py" line="222"/>
         <source>A profile loaded to edit (the EDITING chip) goes back to the rules&apos; profile after this long without a change or a click in G502 Hub. If it has unsaved changes, you&apos;re asked first.</source>
         <translation>Düzenlemek için yüklenen profil (DÜZENLENİYOR etiketi), G502 Hub&apos;da bu süre boyunca değişiklik ya da tıklama olmazsa kuralların profiline döner. Kaydedilmemiş değişiklikler varsa önce sorulur.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="223"/>
+        <location filename="../pages/settings.py" line="235"/>
         <source>G502 Hub {version} is the latest version.</source>
         <translation>G502 Hub {version} en son sürüm.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="224"/>
+        <location filename="../pages/settings.py" line="236"/>
         <source>You have G502 Hub {version}.</source>
         <translation>G502 Hub {version} sürümünü kullanıyorsunuz.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="241"/>
+        <location filename="../pages/settings.py" line="253"/>
         <source>Logitech&apos;s product photo of the {model}. It&apos;s their image, so G502 Hub doesn&apos;t include it: it was downloaded from logitechg.com the first time the app saw this mouse, and is kept in {path}.</source>
         <translation>Logitech&apos;in {model} ürün fotoğrafı. Bu onların görseli olduğu için G502 Hub bunu içermez: uygulama bu fareyi ilk gördüğünde logitechg.com&apos;dan indirildi ve {path} konumunda saklanıyor.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="247"/>
+        <location filename="../pages/settings.py" line="259"/>
         <source>Downloaded once from logitechg.com and kept in {path}.</source>
         <translation>logitechg.com&apos;dan bir kez indirildi ve {path} içinde saklanıyor.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="250"/>
+        <location filename="../pages/settings.py" line="262"/>
         <source>Downloading…</source>
         <translation>İndiriliyor…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="250"/>
+        <location filename="../pages/settings.py" line="262"/>
         <source>Download again</source>
         <translation>Yeniden indir</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="256"/>
+        <location filename="../pages/settings.py" line="268"/>
         <source>Off (Windows Mode): the profiles are saved on this PC. The one in use is copied into slot 1 of the mouse when it&apos;s loaded or saved.</source>
         <translation>Kapalı (Windows Modu): profiller bu bilgisayarda kayıtlı. Kullanılan profil yüklendiğinde veya kaydedildiğinde farenin 1. yuvasına kopyalanır.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="180"/>
+        <location filename="../pages/settings.py" line="192"/>
         <source>ON-BOARD memory</source>
         <translation>ON-BOARD bellek</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="195"/>
+        <location filename="../pages/settings.py" line="207"/>
         <source>Empties onboard profile slots. A backup is saved first.</source>
         <translation>Dahili bellekteki profil yuvalarını boşaltır. Önce bir yedek kaydedilir.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="254"/>
+        <location filename="../pages/settings.py" line="266"/>
         <source>On: the profiles are the mouse&apos;s own slots, and changes go to the mouse right away.</source>
         <translation>Açık: profiller farenin kendi yuvalarıdır ve değişiklikler hemen fareye gider.</translation>
     </message>

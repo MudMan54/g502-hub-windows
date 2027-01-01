@@ -358,7 +358,7 @@ class MainWindow(QMainWindow):
         self.live.colors.connect(self._live_light)
         self.live.status.connect(self._status)
         self.tray = self._make_tray()
-        self.icon_animator = appmark.IconAnimator(self, self.tray)  # the mouse runs on the taskbar and tray
+        self.icon_animator = appmark.IconAnimator(self, self.tray, appmark.style_setting())  # the running mouse
         self.icon_animator.set_running(settings.load().get("animate_icon", True))
         # A pop-up from the tray icon when the profile switches (the last one, once switching settles)
         self._seen_profile = None
@@ -770,6 +770,7 @@ class MainWindow(QMainWindow):
             page.show_tour = self.start_tour
             page.open_about = lambda: self.open_page(AboutPage)
             page.animate_icon_changed = self.icon_animator.set_running
+            page.icon_style_changed = self.icon_animator.set_style
         if isinstance(page, AboutPage):
             page.restart_app = self.restart
 

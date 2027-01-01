@@ -202,7 +202,7 @@ def _tray_card_class():
 # ------------------------------------------------------------ app icon
 
 def app_icon():
-    """The app's icon, standing still: the mouse (the rodent) on its black tile (gui/appmark.py,
-    which also runs it on the taskbar and in the tray)."""
+    """The app's icon, standing still: the mouse (the rodent) on its tile, dark or light as picked
+    in Settings (gui/appmark.py, which also runs it on the taskbar and in the tray)."""
     from . import appmark
-    return appmark.app_icon()
+    return appmark.app_icon(style=appmark.style_setting())

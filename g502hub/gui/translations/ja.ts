@@ -821,27 +821,27 @@ Click the number to measure yours: double-click here three times at your usual p
 <context>
     <name>EraseDialog</name>
     <message>
-        <location filename="../pages/settings.py" line="298"/>
+        <location filename="../pages/settings.py" line="316"/>
         <source>Erase onboard memory</source>
         <translation>オンボードメモリを消去</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="303"/>
+        <location filename="../pages/settings.py" line="321"/>
         <source>Pick the profile slots to erase.</source>
         <translation>消去するプロファイルスロットを選んでください。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="312"/>
+        <location filename="../pages/settings.py" line="330"/>
         <source>Keep at least one profile.</source>
         <translation>少なくとも 1 つのプロファイルを残してください。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="318"/>
+        <location filename="../pages/settings.py" line="336"/>
         <source>Erase</source>
         <translation>消去</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="336"/>
+        <location filename="../pages/settings.py" line="354"/>
         <source>Erase the selected profile slots? Only the backup saved first can bring them back.</source>
         <translation>選択したプロファイルスロットを消去しますか？元に戻せるのは事前に保存したバックアップだけです。</translation>
     </message>
@@ -2739,17 +2739,17 @@ Click the number to measure yours: double-click here three times at your usual p
         <translation>使用中のオンボードプロファイル</translation>
     </message>
     <message>
-        <location filename="../app.py" line="868"/>
+        <location filename="../app.py" line="869"/>
         <source>{page}  (Ctrl+{n})</source>
         <translation>{page}  (Ctrl+{n})</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1130"/>
+        <location filename="../app.py" line="1131"/>
         <source>PROFILE {n}:  {name}</source>
         <translation>プロファイル{n}:  {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1131"/>
+        <location filename="../app.py" line="1132"/>
         <source>PROFILE {n}</source>
         <translation>プロファイル{n}</translation>
     </message>
@@ -2765,7 +2765,7 @@ Click the number to measure yours: double-click here three times at your usual p
     </message>
     <message>
         <location filename="../app.py" line="439"/>
-        <location filename="../app.py" line="1015"/>
+        <location filename="../app.py" line="1016"/>
         <source>Write to mouse</source>
         <translation>マウスに書き込む</translation>
     </message>
@@ -2786,7 +2786,7 @@ Click the number to measure yours: double-click here three times at your usual p
     </message>
     <message>
         <location filename="../app.py" line="491"/>
-        <location filename="../pages/settings.py" line="307"/>
+        <location filename="../pages/settings.py" line="325"/>
         <source>Profile {n}</source>
         <translation>プロファイル{n}</translation>
     </message>
@@ -2822,7 +2822,7 @@ Click the number to measure yours: double-click here three times at your usual p
     </message>
     <message>
         <location filename="../app.py" line="300"/>
-        <location filename="../app.py" line="1015"/>
+        <location filename="../app.py" line="1016"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
@@ -2868,7 +2868,7 @@ Click the number to measure yours: double-click here three times at your usual p
     </message>
     <message>
         <location filename="../app.py" line="510"/>
-        <location filename="../app.py" line="1008"/>
+        <location filename="../app.py" line="1009"/>
         <source>Editing</source>
         <translation>編集中</translation>
     </message>
@@ -2994,68 +2994,68 @@ Click the number to measure yours: double-click here three times at your usual p
         <translation>{connection} · オンボードメモリ</translation>
     </message>
     <message>
-        <location filename="../app.py" line="940"/>
+        <location filename="../app.py" line="941"/>
         <source>{connection} · asleep</source>
         <translation>{connection} · スリープ中</translation>
     </message>
     <message>
-        <location filename="../app.py" line="950"/>
+        <location filename="../app.py" line="951"/>
         <source>No mouse</source>
         <translation>マウスなし</translation>
     </message>
     <message>
-        <location filename="../app.py" line="950"/>
+        <location filename="../app.py" line="951"/>
         <source>Looking for your mouse…</source>
         <translation>マウスを探しています…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1655"/>
+        <location filename="../app.py" line="1656"/>
         <source>Moved the saved profiles, rules and macros to {folder}</source>
         <translation>保存済みのプロファイル、ルール、マクロを {folder} に移しました</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1055"/>
+        <location filename="../app.py" line="1056"/>
         <source>Discard the unsaved changes to “{name}”?</source>
         <translation>「{name}」の未保存の変更を破棄しますか？</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1056"/>
+        <location filename="../app.py" line="1057"/>
         <source>Discard unsaved changes and read the mouse again?</source>
         <translation>未保存の変更を破棄して、マウスを読み込み直しますか？</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1062"/>
+        <location filename="../app.py" line="1063"/>
         <source>Changes discarded</source>
         <translation>変更を破棄しました</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1122"/>
+        <location filename="../app.py" line="1123"/>
         <source>EDITING {name}</source>
         <translation>編集中 {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1154"/>
+        <location filename="../app.py" line="1155"/>
         <source>Logitech G HUB is running and may overwrite the mouse&apos;s settings. Quit it from the tray and turn it off in Task Manager › Startup apps.</source>
         <translation>Logitech G HUB が実行中のため、マウスの設定が上書きされる可能性があります。タスクトレイから終了し、タスク マネージャー › スタートアップ アプリで無効にしてください。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1168"/>
-        <location filename="../app.py" line="1297"/>
+        <location filename="../app.py" line="1169"/>
+        <location filename="../app.py" line="1298"/>
         <source>Profile {slot}</source>
         <translation>プロファイル{slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1169"/>
+        <location filename="../app.py" line="1170"/>
         <source>{name}  ·  slot {slot}</source>
         <translation>{name}  ·  スロット{slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1201"/>
+        <location filename="../app.py" line="1202"/>
         <source>Welcome to G502 Hub</source>
         <translation>G502 Hubへようこそ</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1202"/>
+        <location filename="../app.py" line="1203"/>
         <source>Set up your {model} on Windows: lighting, buttons, DPI, profiles and macros.
 
 What you change is saved on the mouse itself, so it keeps working on any computer, even without this app. This short tour shows where everything is.</source>
@@ -3064,7 +3064,7 @@ What you change is saved on the mouse itself, so it keeps working on any compute
 変更内容はマウス本体に保存されるので、このアプリがなくても、どのコンピューターでもそのまま使えます。この短いツアーで、各機能の場所をご紹介します。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1206"/>
+        <location filename="../app.py" line="1207"/>
         <source>Set up your {model} on Windows: buttons, DPI, profiles and macros.
 
 What you change is saved on the mouse itself, so it keeps working on any computer, even without this app. This short tour shows where everything is.</source>
@@ -3073,45 +3073,45 @@ What you change is saved on the mouse itself, so it keeps working on any compute
 変更内容はマウス本体に保存されるので、このアプリがなくても、どのコンピューターでもそのまま使えます。この短いツアーで、各機能の場所をご紹介します。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1226"/>
+        <location filename="../app.py" line="1227"/>
         <source>Up to 5 DPI levels: G8 and G7 step up and down through them, and the DPI shift level applies while you hold G6. The top bar shows the level in use.</source>
         <translation>DPI レベルは最大 5 つ: G8 と G7 で上下に切り替え、G6 を押している間は DPI シフトのレベルになります。上部のバーに使用中のレベルが表示されます。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1292"/>
+        <location filename="../app.py" line="1293"/>
         <source>{name}, editing</source>
         <translation>{name}（編集中）</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1296"/>
+        <location filename="../app.py" line="1297"/>
         <source>Profile {n}: {name}</source>
         <translation>プロファイル{n}: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1301"/>
+        <location filename="../app.py" line="1302"/>
         <source>None</source>
         <translation>なし</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1309"/>
+        <location filename="../app.py" line="1310"/>
         <source>No mouse connected</source>
         <translation>マウスが接続されていません</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1311"/>
-        <location filename="../app.py" line="1350"/>
+        <location filename="../app.py" line="1312"/>
+        <location filename="../app.py" line="1351"/>
         <source>Profile: {name}</source>
         <translation>プロファイル: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1312"/>
-        <location filename="../app.py" line="1351"/>
+        <location filename="../app.py" line="1313"/>
+        <location filename="../app.py" line="1352"/>
         <source>Rule: {name}</source>
         <translation>ルール: {name}</translation>
     </message>
     <message>
         <location filename="../app.py" line="631"/>
-        <location filename="../app.py" line="1209"/>
+        <location filename="../app.py" line="1210"/>
         <source>Profiles</source>
         <translation>プロファイル</translation>
     </message>
@@ -3167,32 +3167,32 @@ What you change is saved on the mouse itself, so it keeps working on any compute
         <translation>マウス本体のプロファイル</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1008"/>
+        <location filename="../app.py" line="1009"/>
         <source>Unsaved</source>
         <translation>未保存</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1210"/>
+        <location filename="../app.py" line="1211"/>
         <source>Your mouse holds {n} profiles. This is the one in use: pick another here, or press G9 on the mouse. Every page edits the profile shown here.</source>
         <translation>マウスには{n}個のプロファイルがあります。ここに表示されているのが使用中のプロファイルです。ここで別のプロファイルを選ぶか、マウスのG9を押して切り替えます。どのページでも、ここに表示されているプロファイルを編集します。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1215"/>
+        <location filename="../app.py" line="1216"/>
         <source>Lighting</source>
         <translation>ライティング</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1216"/>
+        <location filename="../app.py" line="1217"/>
         <source>Colors and effects for the DPI lights and the logo, saved on the mouse. Live effects follow your screen, your music or your game while the app runs.</source>
         <translation>DPIライトとロゴの色とエフェクトを設定し、マウスに保存します。ライブエフェクトは、アプリの実行中に画面や音楽、ゲームに合わせて変化します。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1220"/>
+        <location filename="../app.py" line="1221"/>
         <source>Buttons</source>
         <translation>ボタン</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1221"/>
+        <location filename="../app.py" line="1222"/>
         <source>Click a button on the picture, then choose what it does on the left: a click, a key, a media key, a DPI change or a macro. Try it now.
 
 The G-Shift tab gives every button a second action, used while you hold the button set to G-Shift.</source>
@@ -3201,82 +3201,82 @@ The G-Shift tab gives every button a second action, used while you hold the butt
 G-Shiftタブでは、すべてのボタンに2つ目の動作を設定できます。G-Shiftに設定したボタンを押している間は、こちらの動作になります。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1225"/>
+        <location filename="../app.py" line="1226"/>
         <source>Sensitivity</source>
         <translation>感度</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1229"/>
+        <location filename="../app.py" line="1230"/>
         <source>Onboard profiles</source>
         <translation>オンボードプロファイル</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1230"/>
+        <location filename="../app.py" line="1231"/>
         <source>Name each profile, leave it out of the G9 cycle, copy it to another slot, save it to a file or reset it. Backups of the mouse&apos;s memory are under the cards.</source>
         <translation>プロファイルごとに名前を付けたり、G9のサイクルから外したり、別のスロットにコピーしたり、ファイルに保存したり、リセットしたりできます。マウスのメモリのバックアップはカードの下にあります。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1245"/>
+        <location filename="../app.py" line="1246"/>
         <source>Start G502 Hub with your computer, keep it in the tray and change the language. Updates are in About, and the ? button at the top shows this tour again.</source>
         <translation>G502 Hubの自動起動、トレイへの常駐、言語の変更を設定できます。アップデートは「情報」にあり、上部の「?」ボタンでこのツアーをもう一度表示できます。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1468"/>
+        <location filename="../app.py" line="1469"/>
         <source>{version} is out</source>
         <translation>{version} が公開</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1481"/>
+        <location filename="../app.py" line="1482"/>
         <source>G502 Hub {version} is out. See About to update it.</source>
         <translation>G502 Hub {version}が公開されました。「情報」からアップデートしてください。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1233"/>
+        <location filename="../app.py" line="1234"/>
         <source>Macros</source>
         <translation>マクロ</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1234"/>
+        <location filename="../app.py" line="1235"/>
         <source>Record keys, clicks, scrolling and waits, then put the macro on a button. Macros saved on the mouse work anywhere; ones run by G502 Hub can also type text and repeat while you hold the button.</source>
         <translation>キー、クリック、スクロール、待機を記録して、マクロをボタンに割り当てます。マウスに保存したマクロはどこでも使えます。G502 Hubで実行するマクロは、テキスト入力や、ボタンを押している間の繰り返しもできます。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1238"/>
+        <location filename="../app.py" line="1239"/>
         <source>Games &amp; apps</source>
         <translation>ゲーム&amp;アプリ</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1239"/>
+        <location filename="../app.py" line="1240"/>
         <source>Rules change the lighting or switch profile while a game, an app or a video is in front, and switch back when it&apos;s gone.</source>
         <translation>ゲーム、アプリ、動画が前面にある間、ルールでライティングを変えたりプロファイルを切り替えたりし、なくなると元に戻します。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1241"/>
+        <location filename="../app.py" line="1242"/>
         <source>Rules switch profile while a game, an app or a video is in front, and switch back when it&apos;s gone.</source>
         <translation>ゲーム、アプリ、動画が前面にある間、ルールでプロファイルを切り替え、なくなると元に戻します。</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1244"/>
+        <location filename="../app.py" line="1245"/>
         <source>Settings</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1263"/>
+        <location filename="../app.py" line="1264"/>
         <source>Open G502 Hub</source>
         <translation>G502 Hubを開く</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1265"/>
+        <location filename="../app.py" line="1266"/>
         <source>Quit</source>
         <translation>終了</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1451"/>
+        <location filename="../app.py" line="1452"/>
         <source>quitting</source>
         <translation>終了する</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1522"/>
+        <location filename="../app.py" line="1523"/>
         <source>G502 Hub keeps running in the tray. Quit it from the tray menu.</source>
         <translation>G502 Hubはトレイで動作し続けます。終了するにはトレイメニューを使ってください。</translation>
     </message>
@@ -4263,202 +4263,222 @@ Runtime &amp; sandbox
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="91"/>
+        <location filename="../pages/settings.py" line="92"/>
         <source>Settings</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="119"/>
+        <location filename="../pages/settings.py" line="120"/>
         <source>Language</source>
         <translation>言語</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="109"/>
+        <location filename="../pages/settings.py" line="110"/>
         <source>System default ({language})</source>
         <translation>システムのデフォルト（{language}）</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="105"/>
+        <location filename="../pages/settings.py" line="106"/>
         <source>General</source>
         <translation>全般</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="120"/>
+        <location filename="../pages/settings.py" line="121"/>
         <source>Restart required. Please quit G502 Hub from the tray menu and open it again to apply.</source>
         <translation>再起動が必要です。適用するには、トレイメニューからG502 Hubを終了して、もう一度開いてください。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="133"/>
+        <location filename="../pages/settings.py" line="134"/>
         <source>Keep running in the tray when I close the window</source>
         <translation>ウィンドウを閉じてもトレイで動作を続ける</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="160"/>
+        <location filename="../pages/settings.py" line="172"/>
         <source>Updates</source>
         <translation>アップデート</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="141"/>
+        <location filename="../pages/settings.py" line="142"/>
         <source>Show DPI and profile changes on screen</source>
         <translation>DPIとプロファイルの変更を画面に表示</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="127"/>
+        <location filename="../pages/settings.py" line="128"/>
         <source>Start G502 Hub when I log in</source>
         <translation>ログイン時に G502 Hub を起動</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="128"/>
+        <location filename="../pages/settings.py" line="129"/>
         <source>In the tray, ready for your rules and live effects.</source>
         <translation>トレイに常駐し、ルールとライブエフェクトに備えます。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="158"/>
+        <location filename="../pages/settings.py" line="170"/>
         <source>Updates in About</source>
         <translation>アップデートは「情報」に</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="164"/>
+        <location filename="../pages/settings.py" line="176"/>
         <source>Mouse picture</source>
         <translation>マウスの画像</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="169"/>
+        <location filename="../pages/settings.py" line="181"/>
         <source>Logitech&apos;s photo of your mouse</source>
         <translation>Logitech によるマウスの写真</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="235"/>
+        <location filename="../pages/settings.py" line="247"/>
         <source>Restart G502 Hub?</source>
         <translation>G502 Hubを再起動しますか？</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="236"/>
+        <location filename="../pages/settings.py" line="248"/>
         <source>The new language shows after a restart. Restart now?</source>
         <translation>新しい言語は再起動後に反映されます。今すぐ再起動しますか？</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="221"/>
+        <location filename="../pages/settings.py" line="233"/>
         <source>G502 Hub {version} is out (you have {current}).</source>
         <translation>G502 Hub {version}が公開されました（現在のバージョン: {current}）。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="134"/>
+        <location filename="../pages/settings.py" line="135"/>
         <source>Game rules, Lua scripts, macros run by the app, live lighting and the DPI popup only work while G502 Hub runs. Settings saved on the mouse work either way.</source>
         <translation>ゲームルール、Lua スクリプト、アプリ実行マクロ、ライブライティング、DPI ポップアップは G502 Hub の起動中のみ動作します。マウス本体に保存された設定はどちらでも機能します。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="146"/>
+        <location filename="../pages/settings.py" line="147"/>
         <source>Pop-up from the tray icon when the profile switches</source>
         <translation>プロファイルが切り替わったらトレイアイコンから通知する</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="147"/>
+        <location filename="../pages/settings.py" line="148"/>
         <source>With the rule that switched it; not while G502 Hub is in front.</source>
         <translation>切り替えたルールも表示します。G502 Hub が前面にある間は表示しません。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="153"/>
+        <location filename="../pages/settings.py" line="154"/>
         <source>Running mouse icon</source>
         <translation>走るネズミのアイコン</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="154"/>
+        <location filename="../pages/settings.py" line="155"/>
         <source>The mouse on the taskbar and in the tray runs while G502 Hub is open; off, it stands still.</source>
         <translation>G502 Hub を開いている間、タスクバーと通知領域のネズミが走ります。オフにすると止まったままです。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="176"/>
+        <location filename="../pages/settings.py" line="160"/>
+        <source>Dark</source>
+        <translation>ダーク</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="160"/>
+        <source>Light</source>
+        <translation>ライト</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="166"/>
+        <source>App icon</source>
+        <translation>アプリのアイコン</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="167"/>
+        <source>The mouse on a black tile or a white one, on the taskbar and in the tray.</source>
+        <translation>タスクバーと通知領域のネズミを、黒または白の背景で表示します。</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="188"/>
         <source>Onboard memory</source>
         <translation>オンボードメモリ</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="186"/>
+        <location filename="../pages/settings.py" line="198"/>
         <source>Ask before changing the primary and secondary buttons</source>
         <translation>主ボタンと副ボタンを変更する前に確認する</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="187"/>
+        <location filename="../pages/settings.py" line="199"/>
         <source>G1 and G2, the left and right buttons.</source>
         <translation>G1とG2（左右のボタン）。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="190"/>
+        <location filename="../pages/settings.py" line="202"/>
         <source>Erase…</source>
         <translation>消去…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="194"/>
+        <location filename="../pages/settings.py" line="206"/>
         <source>Erase onboard profiles</source>
         <translation>オンボードプロファイルを消去</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="202"/>
+        <location filename="../pages/settings.py" line="214"/>
         <source>Edit mode</source>
         <translation>編集モード</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="205"/>
+        <location filename="../pages/settings.py" line="217"/>
         <source>{minutes} min</source>
         <translation>{minutes} 分</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="209"/>
+        <location filename="../pages/settings.py" line="221"/>
         <source>Edit mode ends after</source>
         <translation>編集モードが終わるまで</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="210"/>
+        <location filename="../pages/settings.py" line="222"/>
         <source>A profile loaded to edit (the EDITING chip) goes back to the rules&apos; profile after this long without a change or a click in G502 Hub. If it has unsaved changes, you&apos;re asked first.</source>
         <translation>編集用に読み込んだプロファイル (「編集中」チップ) は、G502 Hub で変更もクリックもないままこの時間がたつと、ルールのプロファイルに戻ります。未保存の変更があれば先に確認します。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="223"/>
+        <location filename="../pages/settings.py" line="235"/>
         <source>G502 Hub {version} is the latest version.</source>
         <translation>G502 Hub {version}は最新バージョンです。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="224"/>
+        <location filename="../pages/settings.py" line="236"/>
         <source>You have G502 Hub {version}.</source>
         <translation>現在のバージョンはG502 Hub {version}です。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="241"/>
+        <location filename="../pages/settings.py" line="253"/>
         <source>Logitech&apos;s product photo of the {model}. It&apos;s their image, so G502 Hub doesn&apos;t include it: it was downloaded from logitechg.com the first time the app saw this mouse, and is kept in {path}.</source>
         <translation>Logitechによる{model}の製品写真です。Logitechの画像のため、G502 Hubには含まれていません。アプリがこのマウスを初めて検出したときにlogitechg.comからダウンロードされ、{path}に保存されています。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="247"/>
+        <location filename="../pages/settings.py" line="259"/>
         <source>Downloaded once from logitechg.com and kept in {path}.</source>
         <translation>logitechg.com から一度だけダウンロードし、{path} に保存しています。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="250"/>
+        <location filename="../pages/settings.py" line="262"/>
         <source>Downloading…</source>
         <translation>ダウンロードしています…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="250"/>
+        <location filename="../pages/settings.py" line="262"/>
         <source>Download again</source>
         <translation>再ダウンロード</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="256"/>
+        <location filename="../pages/settings.py" line="268"/>
         <source>Off (Windows Mode): the profiles are saved on this PC. The one in use is copied into slot 1 of the mouse when it&apos;s loaded or saved.</source>
         <translation>オフ（Windows モード）: プロファイルはこの PC に保存されます。使用中のものは、読み込みや保存のときにマウスのスロット 1 にコピーされます。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="180"/>
+        <location filename="../pages/settings.py" line="192"/>
         <source>ON-BOARD memory</source>
         <translation>ON-BOARD メモリ</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="195"/>
+        <location filename="../pages/settings.py" line="207"/>
         <source>Empties onboard profile slots. A backup is saved first.</source>
         <translation>オンボードのプロファイルスロットを空にします。先にバックアップを保存します。</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="254"/>
+        <location filename="../pages/settings.py" line="266"/>
         <source>On: the profiles are the mouse&apos;s own slots, and changes go to the mouse right away.</source>
         <translation>オン: プロファイルはマウス本体のスロットで、変更はすぐにマウスに送られます。</translation>
     </message>

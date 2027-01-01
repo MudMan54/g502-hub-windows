@@ -821,27 +821,27 @@ Click the number to measure yours: double-click here three times at your usual p
 <context>
     <name>EraseDialog</name>
     <message>
-        <location filename="../pages/settings.py" line="298"/>
+        <location filename="../pages/settings.py" line="316"/>
         <source>Erase onboard memory</source>
         <translation>Очистить встроенную память</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="303"/>
+        <location filename="../pages/settings.py" line="321"/>
         <source>Pick the profile slots to erase.</source>
         <translation>Выберите слоты профилей для очистки.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="312"/>
+        <location filename="../pages/settings.py" line="330"/>
         <source>Keep at least one profile.</source>
         <translation>Оставьте хотя бы один профиль.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="318"/>
+        <location filename="../pages/settings.py" line="336"/>
         <source>Erase</source>
         <translation>Очистить</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="336"/>
+        <location filename="../pages/settings.py" line="354"/>
         <source>Erase the selected profile slots? Only the backup saved first can bring them back.</source>
         <translation>Очистить выбранные слоты профилей? Вернуть их сможет только сохранённая заранее резервная копия.</translation>
     </message>
@@ -2739,17 +2739,17 @@ Click the number to measure yours: double-click here three times at your usual p
         <translation>Активный встроенный профиль</translation>
     </message>
     <message>
-        <location filename="../app.py" line="868"/>
+        <location filename="../app.py" line="869"/>
         <source>{page}  (Ctrl+{n})</source>
         <translation>{page}  (Ctrl+{n})</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1130"/>
+        <location filename="../app.py" line="1131"/>
         <source>PROFILE {n}:  {name}</source>
         <translation>ПРОФИЛЬ {n}:  {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1131"/>
+        <location filename="../app.py" line="1132"/>
         <source>PROFILE {n}</source>
         <translation>ПРОФИЛЬ {n}</translation>
     </message>
@@ -2765,7 +2765,7 @@ Click the number to measure yours: double-click here three times at your usual p
     </message>
     <message>
         <location filename="../app.py" line="439"/>
-        <location filename="../app.py" line="1015"/>
+        <location filename="../app.py" line="1016"/>
         <source>Write to mouse</source>
         <translation>Записать в мышь</translation>
     </message>
@@ -2786,7 +2786,7 @@ Click the number to measure yours: double-click here three times at your usual p
     </message>
     <message>
         <location filename="../app.py" line="491"/>
-        <location filename="../pages/settings.py" line="307"/>
+        <location filename="../pages/settings.py" line="325"/>
         <source>Profile {n}</source>
         <translation>Профиль {n}</translation>
     </message>
@@ -2822,7 +2822,7 @@ Click the number to measure yours: double-click here three times at your usual p
     </message>
     <message>
         <location filename="../app.py" line="300"/>
-        <location filename="../app.py" line="1015"/>
+        <location filename="../app.py" line="1016"/>
         <source>Save</source>
         <translation>Сохранить</translation>
     </message>
@@ -2868,7 +2868,7 @@ Click the number to measure yours: double-click here three times at your usual p
     </message>
     <message>
         <location filename="../app.py" line="510"/>
-        <location filename="../app.py" line="1008"/>
+        <location filename="../app.py" line="1009"/>
         <source>Editing</source>
         <translation>Правится</translation>
     </message>
@@ -2994,68 +2994,68 @@ Click the number to measure yours: double-click here three times at your usual p
         <translation>{connection} · встроенная память</translation>
     </message>
     <message>
-        <location filename="../app.py" line="940"/>
+        <location filename="../app.py" line="941"/>
         <source>{connection} · asleep</source>
         <translation>{connection} · спит</translation>
     </message>
     <message>
-        <location filename="../app.py" line="950"/>
+        <location filename="../app.py" line="951"/>
         <source>No mouse</source>
         <translation>Нет мыши</translation>
     </message>
     <message>
-        <location filename="../app.py" line="950"/>
+        <location filename="../app.py" line="951"/>
         <source>Looking for your mouse…</source>
         <translation>Поиск мыши…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1655"/>
+        <location filename="../app.py" line="1656"/>
         <source>Moved the saved profiles, rules and macros to {folder}</source>
         <translation>Сохранённые профили, правила и макросы перемещены в {folder}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1055"/>
+        <location filename="../app.py" line="1056"/>
         <source>Discard the unsaved changes to “{name}”?</source>
         <translation>Отменить несохранённые изменения в «{name}»?</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1056"/>
+        <location filename="../app.py" line="1057"/>
         <source>Discard unsaved changes and read the mouse again?</source>
         <translation>Отменить несохранённые изменения и заново прочитать мышь?</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1062"/>
+        <location filename="../app.py" line="1063"/>
         <source>Changes discarded</source>
         <translation>Изменения отменены</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1122"/>
+        <location filename="../app.py" line="1123"/>
         <source>EDITING {name}</source>
         <translation>ПРАВКА {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1154"/>
+        <location filename="../app.py" line="1155"/>
         <source>Logitech G HUB is running and may overwrite the mouse&apos;s settings. Quit it from the tray and turn it off in Task Manager › Startup apps.</source>
         <translation>Logitech G HUB запущен и может перезаписать настройки мыши. Закройте его из области уведомлений и отключите в Диспетчере задач › Автозагрузка приложений.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1168"/>
-        <location filename="../app.py" line="1297"/>
+        <location filename="../app.py" line="1169"/>
+        <location filename="../app.py" line="1298"/>
         <source>Profile {slot}</source>
         <translation>Профиль {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1169"/>
+        <location filename="../app.py" line="1170"/>
         <source>{name}  ·  slot {slot}</source>
         <translation>{name}  ·  слот {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1201"/>
+        <location filename="../app.py" line="1202"/>
         <source>Welcome to G502 Hub</source>
         <translation>Добро пожаловать в G502 Hub</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1202"/>
+        <location filename="../app.py" line="1203"/>
         <source>Set up your {model} on Windows: lighting, buttons, DPI, profiles and macros.
 
 What you change is saved on the mouse itself, so it keeps working on any computer, even without this app. This short tour shows where everything is.</source>
@@ -3064,7 +3064,7 @@ What you change is saved on the mouse itself, so it keeps working on any compute
 Все изменения сохраняются в самой мыши, поэтому она работает на любом компьютере, даже без этого приложения. Этот краткий обзор покажет, где что находится.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1206"/>
+        <location filename="../app.py" line="1207"/>
         <source>Set up your {model} on Windows: buttons, DPI, profiles and macros.
 
 What you change is saved on the mouse itself, so it keeps working on any computer, even without this app. This short tour shows where everything is.</source>
@@ -3073,45 +3073,45 @@ What you change is saved on the mouse itself, so it keeps working on any compute
 Все изменения сохраняются в самой мыши, поэтому она работает на любом компьютере, даже без этого приложения. Этот краткий обзор покажет, где что находится.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1226"/>
+        <location filename="../app.py" line="1227"/>
         <source>Up to 5 DPI levels: G8 and G7 step up and down through them, and the DPI shift level applies while you hold G6. The top bar shows the level in use.</source>
         <translation>До 5 уровней DPI: G8 и G7 переключают их вверх и вниз, а уровень сдвига DPI действует, пока вы удерживаете G6. Верхняя панель показывает текущий уровень.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1292"/>
+        <location filename="../app.py" line="1293"/>
         <source>{name}, editing</source>
         <translation>{name}, правка</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1296"/>
+        <location filename="../app.py" line="1297"/>
         <source>Profile {n}: {name}</source>
         <translation>Профиль {n}: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1301"/>
+        <location filename="../app.py" line="1302"/>
         <source>None</source>
         <translation>Нет</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1309"/>
+        <location filename="../app.py" line="1310"/>
         <source>No mouse connected</source>
         <translation>Мышь не подключена</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1311"/>
-        <location filename="../app.py" line="1350"/>
+        <location filename="../app.py" line="1312"/>
+        <location filename="../app.py" line="1351"/>
         <source>Profile: {name}</source>
         <translation>Профиль: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1312"/>
-        <location filename="../app.py" line="1351"/>
+        <location filename="../app.py" line="1313"/>
+        <location filename="../app.py" line="1352"/>
         <source>Rule: {name}</source>
         <translation>Правило: {name}</translation>
     </message>
     <message>
         <location filename="../app.py" line="631"/>
-        <location filename="../app.py" line="1209"/>
+        <location filename="../app.py" line="1210"/>
         <source>Profiles</source>
         <translation>Профили</translation>
     </message>
@@ -3167,32 +3167,32 @@ What you change is saved on the mouse itself, so it keeps working on any compute
         <translation>Собственные профили мыши</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1008"/>
+        <location filename="../app.py" line="1009"/>
         <source>Unsaved</source>
         <translation>Не сохранено</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1210"/>
+        <location filename="../app.py" line="1211"/>
         <source>Your mouse holds {n} profiles. This is the one in use: pick another here, or press G9 on the mouse. Every page edits the profile shown here.</source>
         <translation>Профилей в мыши: {n}. Здесь показан текущий: выберите другой или нажмите G9 на мыши. Все страницы изменяют профиль, показанный здесь.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1215"/>
+        <location filename="../app.py" line="1216"/>
         <source>Lighting</source>
         <translation>Подсветка</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1216"/>
+        <location filename="../app.py" line="1217"/>
         <source>Colors and effects for the DPI lights and the logo, saved on the mouse. Live effects follow your screen, your music or your game while the app runs.</source>
         <translation>Цвета и эффекты для индикаторов DPI и логотипа, которые хранятся в мыши. Живые эффекты реагируют на экран, музыку или игру, пока работает приложение.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1220"/>
+        <location filename="../app.py" line="1221"/>
         <source>Buttons</source>
         <translation>Кнопки</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1221"/>
+        <location filename="../app.py" line="1222"/>
         <source>Click a button on the picture, then choose what it does on the left: a click, a key, a media key, a DPI change or a macro. Try it now.
 
 The G-Shift tab gives every button a second action, used while you hold the button set to G-Shift.</source>
@@ -3201,82 +3201,82 @@ The G-Shift tab gives every button a second action, used while you hold the butt
 Вкладка G-Shift даёт каждой кнопке второе действие, которое работает, пока зажата кнопка G-Shift.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1225"/>
+        <location filename="../app.py" line="1226"/>
         <source>Sensitivity</source>
         <translation>Чувствительность</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1229"/>
+        <location filename="../app.py" line="1230"/>
         <source>Onboard profiles</source>
         <translation>Встроенные профили</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1230"/>
+        <location filename="../app.py" line="1231"/>
         <source>Name each profile, leave it out of the G9 cycle, copy it to another slot, save it to a file or reset it. Backups of the mouse&apos;s memory are under the cards.</source>
         <translation>Задайте имя каждому профилю, исключите его из перебора по G9, скопируйте в другой слот, сохраните в файл или сбросьте. Резервные копии памяти мыши — под карточками.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1245"/>
+        <location filename="../app.py" line="1246"/>
         <source>Start G502 Hub with your computer, keep it in the tray and change the language. Updates are in About, and the ? button at the top shows this tour again.</source>
         <translation>Автозапуск G502 Hub вместе с компьютером, работа в трее и выбор языка. Обновления — в разделе «О программе», а кнопка ? вверху снова покажет этот обзор.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1468"/>
+        <location filename="../app.py" line="1469"/>
         <source>{version} is out</source>
         <translation>Вышла {version}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1481"/>
+        <location filename="../app.py" line="1482"/>
         <source>G502 Hub {version} is out. See About to update it.</source>
         <translation>Вышел G502 Hub {version}. Обновите его в разделе «О программе».</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1233"/>
+        <location filename="../app.py" line="1234"/>
         <source>Macros</source>
         <translation>Макросы</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1234"/>
+        <location filename="../app.py" line="1235"/>
         <source>Record keys, clicks, scrolling and waits, then put the macro on a button. Macros saved on the mouse work anywhere; ones run by G502 Hub can also type text and repeat while you hold the button.</source>
         <translation>Запишите клавиши, клики, прокрутку и паузы, а затем назначьте макрос на кнопку. Макросы в памяти мыши работают везде; макросы через G502 Hub умеют ещё и печатать текст и повторяться, пока кнопка зажата.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1238"/>
+        <location filename="../app.py" line="1239"/>
         <source>Games &amp; apps</source>
         <translation>Игры и приложения</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1239"/>
+        <location filename="../app.py" line="1240"/>
         <source>Rules change the lighting or switch profile while a game, an app or a video is in front, and switch back when it&apos;s gone.</source>
         <translation>Правила меняют подсветку или переключают профиль, пока на переднем плане игра, приложение или видео, а потом возвращают всё как было.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1241"/>
+        <location filename="../app.py" line="1242"/>
         <source>Rules switch profile while a game, an app or a video is in front, and switch back when it&apos;s gone.</source>
         <translation>Правила переключают профиль, пока на переднем плане игра, приложение или видео, а потом возвращают прежний.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1244"/>
+        <location filename="../app.py" line="1245"/>
         <source>Settings</source>
         <translation>Настройки</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1263"/>
+        <location filename="../app.py" line="1264"/>
         <source>Open G502 Hub</source>
         <translation>Открыть G502 Hub</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1265"/>
+        <location filename="../app.py" line="1266"/>
         <source>Quit</source>
         <translation>Выход</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1451"/>
+        <location filename="../app.py" line="1452"/>
         <source>quitting</source>
         <translation>выходом</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1522"/>
+        <location filename="../app.py" line="1523"/>
         <source>G502 Hub keeps running in the tray. Quit it from the tray menu.</source>
         <translation>G502 Hub продолжает работать в трее. Выйти можно через меню в трее.</translation>
     </message>
@@ -4263,202 +4263,222 @@ Runtime &amp; sandbox
         <translation>НАСТРОЙКИ</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="91"/>
+        <location filename="../pages/settings.py" line="92"/>
         <source>Settings</source>
         <translation>Настройки</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="119"/>
+        <location filename="../pages/settings.py" line="120"/>
         <source>Language</source>
         <translation>Язык</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="109"/>
+        <location filename="../pages/settings.py" line="110"/>
         <source>System default ({language})</source>
         <translation>Как в системе ({language})</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="105"/>
+        <location filename="../pages/settings.py" line="106"/>
         <source>General</source>
         <translation>Общие</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="120"/>
+        <location filename="../pages/settings.py" line="121"/>
         <source>Restart required. Please quit G502 Hub from the tray menu and open it again to apply.</source>
         <translation>Нужен перезапуск. Выйдите из G502 Hub через меню в трее и откройте его снова, чтобы применить изменения.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="133"/>
+        <location filename="../pages/settings.py" line="134"/>
         <source>Keep running in the tray when I close the window</source>
         <translation>Оставаться в трее при закрытии окна</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="160"/>
+        <location filename="../pages/settings.py" line="172"/>
         <source>Updates</source>
         <translation>Обновления</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="141"/>
+        <location filename="../pages/settings.py" line="142"/>
         <source>Show DPI and profile changes on screen</source>
         <translation>Показывать смену DPI и профиля на экране</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="127"/>
+        <location filename="../pages/settings.py" line="128"/>
         <source>Start G502 Hub when I log in</source>
         <translation>Запускать G502 Hub при входе в систему</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="128"/>
+        <location filename="../pages/settings.py" line="129"/>
         <source>In the tray, ready for your rules and live effects.</source>
         <translation>В трее, наготове для правил и живых эффектов.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="158"/>
+        <location filename="../pages/settings.py" line="170"/>
         <source>Updates in About</source>
         <translation>Обновления в «О программе»</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="164"/>
+        <location filename="../pages/settings.py" line="176"/>
         <source>Mouse picture</source>
         <translation>Изображение мыши</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="169"/>
+        <location filename="../pages/settings.py" line="181"/>
         <source>Logitech&apos;s photo of your mouse</source>
         <translation>Фото вашей мыши от Logitech</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="235"/>
+        <location filename="../pages/settings.py" line="247"/>
         <source>Restart G502 Hub?</source>
         <translation>Перезапустить G502 Hub?</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="236"/>
+        <location filename="../pages/settings.py" line="248"/>
         <source>The new language shows after a restart. Restart now?</source>
         <translation>Новый язык появится после перезапуска. Перезапустить сейчас?</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="221"/>
+        <location filename="../pages/settings.py" line="233"/>
         <source>G502 Hub {version} is out (you have {current}).</source>
         <translation>Вышел G502 Hub {version} (у вас {current}).</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="134"/>
+        <location filename="../pages/settings.py" line="135"/>
         <source>Game rules, Lua scripts, macros run by the app, live lighting and the DPI popup only work while G502 Hub runs. Settings saved on the mouse work either way.</source>
         <translation>Игровые правила, скрипты Lua, макросы приложения, живая подсветка и всплывающее окно DPI работают только пока запущен G502 Hub. Настройки в памяти мыши работают в любом случае.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="146"/>
+        <location filename="../pages/settings.py" line="147"/>
         <source>Pop-up from the tray icon when the profile switches</source>
         <translation>Всплывающее уведомление от значка в трее при смене профиля</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="147"/>
+        <location filename="../pages/settings.py" line="148"/>
         <source>With the rule that switched it; not while G502 Hub is in front.</source>
         <translation>С правилом, которое его сменило; не пока G502 Hub на переднем плане.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="153"/>
+        <location filename="../pages/settings.py" line="154"/>
         <source>Running mouse icon</source>
         <translation>Значок бегущей мыши</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="154"/>
+        <location filename="../pages/settings.py" line="155"/>
         <source>The mouse on the taskbar and in the tray runs while G502 Hub is open; off, it stands still.</source>
         <translation>Мышь на панели задач и в области уведомлений бежит, пока G502 Hub открыт; если выключить, она стоит на месте.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="176"/>
+        <location filename="../pages/settings.py" line="160"/>
+        <source>Dark</source>
+        <translation>Тёмный</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="160"/>
+        <source>Light</source>
+        <translation>Светлый</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="166"/>
+        <source>App icon</source>
+        <translation>Значок приложения</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="167"/>
+        <source>The mouse on a black tile or a white one, on the taskbar and in the tray.</source>
+        <translation>Мышь на чёрном или белом фоне, на панели задач и в области уведомлений.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="188"/>
         <source>Onboard memory</source>
         <translation>Встроенная память</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="186"/>
+        <location filename="../pages/settings.py" line="198"/>
         <source>Ask before changing the primary and secondary buttons</source>
         <translation>Спрашивать перед изменением основной и дополнительной кнопок</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="187"/>
+        <location filename="../pages/settings.py" line="199"/>
         <source>G1 and G2, the left and right buttons.</source>
         <translation>G1 и G2 — левая и правая кнопки.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="190"/>
+        <location filename="../pages/settings.py" line="202"/>
         <source>Erase…</source>
         <translation>Очистить…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="194"/>
+        <location filename="../pages/settings.py" line="206"/>
         <source>Erase onboard profiles</source>
         <translation>Очистить встроенные профили</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="202"/>
+        <location filename="../pages/settings.py" line="214"/>
         <source>Edit mode</source>
         <translation>Режим правки</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="205"/>
+        <location filename="../pages/settings.py" line="217"/>
         <source>{minutes} min</source>
         <translation>{minutes} мин</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="209"/>
+        <location filename="../pages/settings.py" line="221"/>
         <source>Edit mode ends after</source>
         <translation>Режим правки завершается через</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="210"/>
+        <location filename="../pages/settings.py" line="222"/>
         <source>A profile loaded to edit (the EDITING chip) goes back to the rules&apos; profile after this long without a change or a click in G502 Hub. If it has unsaved changes, you&apos;re asked first.</source>
         <translation>Профиль, загруженный для правки (метка ПРАВКА), возвращается к профилю правил, если столько времени в G502 Hub не было изменений и щелчков. Если есть несохранённые изменения, сначала появится вопрос.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="223"/>
+        <location filename="../pages/settings.py" line="235"/>
         <source>G502 Hub {version} is the latest version.</source>
         <translation>G502 Hub {version} — последняя версия.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="224"/>
+        <location filename="../pages/settings.py" line="236"/>
         <source>You have G502 Hub {version}.</source>
         <translation>У вас G502 Hub {version}.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="241"/>
+        <location filename="../pages/settings.py" line="253"/>
         <source>Logitech&apos;s product photo of the {model}. It&apos;s their image, so G502 Hub doesn&apos;t include it: it was downloaded from logitechg.com the first time the app saw this mouse, and is kept in {path}.</source>
         <translation>Фотография {model} от Logitech. Это их изображение, поэтому G502 Hub его не включает: оно было загружено с logitechg.com, когда приложение впервые увидело эту мышь, и хранится в {path}.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="247"/>
+        <location filename="../pages/settings.py" line="259"/>
         <source>Downloaded once from logitechg.com and kept in {path}.</source>
         <translation>Скачано один раз с logitechg.com и хранится в {path}.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="250"/>
+        <location filename="../pages/settings.py" line="262"/>
         <source>Downloading…</source>
         <translation>Загрузка…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="250"/>
+        <location filename="../pages/settings.py" line="262"/>
         <source>Download again</source>
         <translation>Скачать заново</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="256"/>
+        <location filename="../pages/settings.py" line="268"/>
         <source>Off (Windows Mode): the profiles are saved on this PC. The one in use is copied into slot 1 of the mouse when it&apos;s loaded or saved.</source>
         <translation>Выкл. (режим Windows): профили сохранены на этом компьютере. Используемый профиль копируется в слот 1 мыши при загрузке или сохранении.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="180"/>
+        <location filename="../pages/settings.py" line="192"/>
         <source>ON-BOARD memory</source>
         <translation>Память ON-BOARD</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="195"/>
+        <location filename="../pages/settings.py" line="207"/>
         <source>Empties onboard profile slots. A backup is saved first.</source>
         <translation>Очищает слоты профилей во встроенной памяти. Сначала сохраняется резервная копия.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="254"/>
+        <location filename="../pages/settings.py" line="266"/>
         <source>On: the profiles are the mouse&apos;s own slots, and changes go to the mouse right away.</source>
         <translation>Вкл.: профили — это слоты самой мыши, и изменения сразу отправляются в мышь.</translation>
     </message>

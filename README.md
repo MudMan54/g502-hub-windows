@@ -10,12 +10,14 @@ Based on G502 Hub 0.11.1 by Ahmed Saad · Free and open source (GPL-3)
 
 **1.0.4 · January 1, 2027**
 
-<img src="docs/screenshots/app-icon.gif" width="96" align="right" alt="The new app icon: a grey mouse running on a black tile">
+<img src="docs/screenshots/app-icon-light.gif" width="80" align="right" alt="The light app icon: the mouse running on a white tile">
+<img src="docs/screenshots/app-icon.gif" width="80" align="right" alt="The dark app icon: a grey mouse running on a black tile">
 
 - **A new app icon: a running mouse.** A grey mouse with pink ears, nose, paws and tail, on a
-  black tile so it stands out. While G502 Hub is open it runs on the taskbar button and in the
-  tray: its legs stride, its tail waves and its ears and nose twitch, ten frames a second. The EXE
-  shows it standing mid-stride. **Settings › Running mouse icon** stops it.
+  black tile (**Dark**) or a white one (**Light**), picked in **Settings › App icon**. While G502
+  Hub is open it runs on the taskbar button and in the tray: its legs stride, its tail waves and
+  its ears and nose twitch, ten frames a second. The EXE shows the Dark one standing mid-stride.
+  **Settings › Running mouse icon** stops it.
 - **Low battery is hard to miss**: at 20 % and below (not charging), the battery readout's
   background flashes red and green, half a second each, with the level and percentage in white.
 
@@ -494,9 +496,11 @@ mouse's name in the top bar once the mouse is found.
   taskbar to have it right above. **Settings › Pop-up from the tray icon when the profile
   switches** turns it off.
 - **The running mouse.** The app's icon is a mouse (the rodent) that runs on the taskbar button
-  and in the tray while G502 Hub is open. **Settings › Running mouse icon** makes it stand still
-  (the setting is kept). Shortcuts and the EXE in Explorer show it standing still: Windows can't
-  move an icon file.
+  and in the tray while G502 Hub is open. **Settings › App icon** puts it on a black tile
+  (**Dark**, the default) or a white one with a grey edge (**Light**, for a light taskbar); it
+  changes at once. **Settings › Running mouse icon** makes it stand still. Both settings are
+  kept. Shortcuts and the EXE in Explorer show the Dark one standing still: Windows can't move an
+  icon file, and the EXE's icon is fixed when it's built.
 - **More of the page below (or above)?** When a page doesn't fit the window, its scrollbar
   flashes toward the rest of it: small pills light up one after another from the scrollbar's
   handle toward the part out of sight, three times. That happens when the page opens, when the

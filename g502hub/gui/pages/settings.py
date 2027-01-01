@@ -2,12 +2,12 @@
 
 import os
 
-from PySide6.QtCore import QCoreApplication, QLocale, Qt
+from PySide6.QtCore import QCoreApplication, QLocale, QSize, Qt
 from PySide6.QtWidgets import (QCheckBox, QComboBox, QDialog, QDialogButtonBox, QFrame, QHBoxLayout, QLabel,
                                QMessageBox, QPushButton, QScrollArea, QVBoxLayout, QWidget)
 
 from ... import about, settings
-from .. import photo, system, theme
+from .. import appmark, photo, system, theme
 from ..i18n import AVAILABLE_LANGUAGES, detect_system_language, effective_language, get_current_language
 from ..updates import Updates
 from ..widgets import LinkButton, Switch, heading, muted
@@ -82,6 +82,7 @@ class SettingsPage(Page):
         self.edit_timeout_changed = None  # set by the window: edit mode's time starts over
         self.open_about = None  # set by the window: updates live in About
         self.animate_icon_changed = None  # set by the window: the mouse on the taskbar runs, or stops
+        self.icon_style_changed = None  # set by the window: the icon's tile, dark or light
         self.center = QScrollArea()
         self.center.setWidgetResizable(True)
         inner = QWidget()
@@ -154,6 +155,17 @@ class SettingsPage(Page):
                               self.tr("The mouse on the taskbar and in the tray runs while G502 Hub is open; "
                                       "off, it stands still."),
                               self.animate_icon))
+        col.addWidget(line())
+        self.icon_style = QComboBox()
+        for style, label in (("dark", self.tr("Dark")), ("light", self.tr("Light"))):
+            self.icon_style.addItem(appmark.app_icon(style=style, sizes=(16, 20, 24, 32, 40)), label, style)
+        self.icon_style.setIconSize(QSize(20, 20))
+        self.icon_style.setCurrentIndex(self.icon_style.findData(appmark.style_setting()))
+        self.icon_style.setMinimumWidth(110)
+        self.icon_style.currentIndexChanged.connect(self._icon_style_picked)
+        col.addWidget(setting(self.tr("App icon"),
+                              self.tr("The mouse on a black tile or a white one, on the taskbar and in the tray."),
+                              self.icon_style))
         col.addWidget(line())
         to_about = LinkButton(self.tr("Updates in About") + "  ›")
         to_about.clicked.connect(lambda: self.open_about and self.open_about())
@@ -278,6 +290,12 @@ class SettingsPage(Page):
         if dialog.exec() != QDialog.DialogCode.Accepted:
             return
         self.state.erase_slots(dialog.slots())
+
+    def _icon_style_picked(self):
+        style = self.icon_style.currentData()
+        settings.update(icon_style=style)
+        if self.icon_style_changed:
+            self.icon_style_changed(style)
 
     def _animate_icon(self, on):
         settings.update(animate_icon=on)

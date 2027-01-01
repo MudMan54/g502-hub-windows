@@ -61,6 +61,27 @@ def test_the_mark_is_a_grey_mouse_with_pink_ears_on_a_black_tile(qapp):  # noqa:
     assert any(small.pixelColor(x, 9).hsvSaturationF() < 0.3 for x in range(16))  # still a mouse at 16 px
 
 
+def test_the_light_icon_is_a_white_tile_with_an_edge_and_an_outlined_mouse(qapp):  # noqa: F811
+    image = appmark.mark_image(256, style="light")
+    top = image.pixelColor(128, 8)
+    assert top.alpha() == 255 and top.valueF() > 0.97 and top.hsvSaturationF() < 0.05  # white
+    edge = image.pixelColor(0, 128)
+    assert edge.alpha() > 100 and 0.6 < edge.valueF() < 0.85  # the grey edge, to show on a light taskbar
+    dark = appmark.mark_image(256, style="dark")
+    assert image.bits().tobytes() != dark.bits().tobytes()
+    assert appmark.mark_image(64, style="nonsense").bits().tobytes() == appmark.mark_image(64).bits().tobytes()
+
+
+def test_the_icons_look_comes_from_settings(qapp):  # noqa: F811
+    assert appmark.style_setting() == "dark"  # the default
+    settings.update(icon_style="light")
+    assert appmark.style_setting() == "light"
+    tile = system.app_icon().pixmap(32, 32).toImage().pixelColor(16, 2)
+    assert tile.valueF() > 0.95  # white: the still icon takes the setting
+    settings.update(icon_style="purple")
+    assert appmark.style_setting() == "dark"
+
+
 def test_the_frames_make_it_run(qapp):  # noqa: F811
     frames = [appmark.mark_image(64, i / appmark.FRAMES) for i in range(appmark.FRAMES)]
     assert len({f.bits().tobytes() for f in frames}) == appmark.FRAMES  # every frame different
@@ -97,6 +118,24 @@ def test_the_animator_runs_the_mouse_on_the_taskbar_and_in_the_tray(qapp):  # no
     assert len(tray.icons) == 4
 
 
+def test_switching_looks_shows_at_once_running_or_still(qapp):  # noqa: F811
+    host = QWidget()
+    host.show()
+    tray = Tray()
+    runner = appmark.IconAnimator(host, tray, "dark")
+    runner.set_running(True)
+    dark_frames = [f.cacheKey() for f in runner.frames]
+    runner.set_style("light")
+    assert runner.style == "light" and runner.running and len(runner.frames) == appmark.FRAMES
+    assert not {f.cacheKey() for f in runner.frames} & set(dark_frames)  # drawn again
+    assert tray.icons[-1] == runner.frames[runner.frame].cacheKey()  # shown straight away
+    runner.set_running(False)
+    runner.set_style("dark")
+    assert tray.icons[-1] == runner.still.cacheKey() and not runner.frames  # still: drawn when it runs again
+    runner.set_style("bogus")
+    assert runner.style == "dark"
+
+
 def test_the_window_runs_it_unless_settings_say_not(window, monkeypatch):  # noqa: F811
     from unittest.mock import MagicMock
     from g502hub.gui.pages.settings import SettingsPage
@@ -110,6 +149,10 @@ def test_the_window_runs_it_unless_settings_say_not(window, monkeypatch):  # noq
     assert not w.icon_animator.running and settings.load()["animate_icon"] is False
     page.animate_icon.setChecked(True)
     assert w.icon_animator.running
+    assert page.icon_style.currentData() == "dark" and page.icon_style.count() == 2
+    assert not page.icon_style.itemIcon(1).isNull()  # each look previewed in the list
+    page.icon_style.setCurrentIndex(page.icon_style.findData("light"))
+    assert w.icon_animator.style == "light" and settings.load()["icon_style"] == "light"
 
 
 def test_the_exes_icon_is_a_still_frame_of_the_same_drawing(qapp, tmp_path):  # noqa: F811
