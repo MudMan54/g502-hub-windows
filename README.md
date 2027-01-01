@@ -1,12 +1,23 @@
 # G502 Hub for Windows
 
-**Latest: version 1.0.3, January 1, 2027** ·
+**Latest: version 1.0.4, January 1, 2027** ·
 [Download `G502Hub.exe` or the zip](https://github.com/MudMan54/g502-hub-windows/releases/latest) ·
 Windows 10 and 11 · G502 HERO, Proteus Spectrum, Proteus Core, LIGHTSPEED, X, X LIGHTSPEED and
 X PLUS ([details](#supported-mice)) · Quit G HUB first ([why](#before-you-start-quit-g-hub)) ·
 Based on G502 Hub 0.11.1 by Ahmed Saad · Free and open source (GPL-3)
 
 ## What's new
+
+**1.0.4 · January 1, 2027**
+
+<img src="docs/screenshots/app-icon.gif" width="96" align="right" alt="The new app icon: a grey mouse running on a black tile">
+
+- **A new app icon: a running mouse.** A grey mouse with pink ears, nose, paws and tail, on a
+  black tile so it stands out. While G502 Hub is open it runs on the taskbar button and in the
+  tray: its legs stride, its tail waves and its ears and nose twitch, ten frames a second. The EXE
+  shows it standing mid-stride. **Settings › Running mouse icon** stops it.
+- **Low battery is hard to miss**: at 20 % and below (not charging), the battery readout's
+  background flashes red and green, half a second each, with the level and percentage in white.
 
 **1.0.3 · January 1, 2027**
 
@@ -49,7 +60,7 @@ Every change is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Overview
 
-An unofficial G HUB alternative for Logitech G502 mice, on Windows 10 and 11. Version 1.0.3 is a
+An unofficial G HUB alternative for Logitech G502 mice, on Windows 10 and 11. Version 1.0.4 is a
 Windows version of [G502 Hub](https://github.com/Ahmedxsaad/g502-hub) 0.11.1 by Ahmed Saad (see
 [Credits](#credits)): it talks to the mouse over
 HID++ 2.0 and sets up DPI levels and DPI shift, buttons and G-Shift, lighting with live screen, audio
@@ -127,7 +138,7 @@ G HUB doesn't, or does its own way.
   card pops up right over it when a rule switches profile. It never takes the focus from a game.
 - **Messages get room**: while a note shows after the profile name (a rule taking over as an app
   comes to the front, for three seconds; Saved…), the DPI and battery step aside for it.
-- **The battery level flashes red under 20 %** when the mouse isn't charging.
+- **The battery readout flashes red and green at 20 % and below** when the mouse isn't charging.
 - **The window opens where you left it**: same monitor and size, even with monitors scaled
   differently.
 - **Scrollbar hints** flash toward the part of a page that's out of sight.
@@ -198,7 +209,7 @@ keyboards, Qt's translations for languages G502 Hub doesn't have, and every Lua 
 out.
 
 The EXE carries the day it was built: once the mouse is found, the top bar shows the version and
-that day after the mouse's name ("G502 X PLUS ● v1.0.3 · Jan 1, 2027"), and the About page shows
+that day after the mouse's name ("G502 X PLUS ● v1.0.4 · Jan 1, 2027"), and the About page shows
 them too. Run from the Python files, it shows the day that copy was made.
 
 Its own environment keeps the build apart from the Python you use for other things: PyInstaller
@@ -443,7 +454,7 @@ to pick it. A long mapping
 ## About
 
 The About page says this is the **Windows-only version** and who made it, next to G502 Hub's own
-author and the projects it's built on, with the version and the day it was built ("Version 1.0.3 ·
+author and the projects it's built on, with the version and the day it was built ("Version 1.0.4 ·
 built Jan 1, 2027"; also in **Copy for a bug report**). The same version and day follow the
 mouse's name in the top bar once the mouse is found.
 
@@ -452,7 +463,7 @@ mouse's name in the top bar once the mouse is found.
 | Feature | How it works |
 |---|---|
 | DPI, report rate, buttons, G-Shift, onboard lighting, profiles, on-mouse macros, backups | HID++ through `hidapi` |
-| Battery level | From the mouse (0x1004), or its voltage (0x1001 on the G502 LIGHTSPEED); under 20 % (not charging) it flashes red in the top bar |
+| Battery level | From the mouse (0x1004), or its voltage (0x1001 on the G502 LIGHTSPEED); at 20 % and below (not charging) its background flashes red and green in the top bar |
 | Toggle buttons, macros played by the app, Lua scripts | `SendInput` with keyboard scancodes |
 | Key names and typed text | The active Windows keyboard layout (AZERTY, QWERTZ and so on) |
 | `IsModifierPressed()` and lock keys in Lua | Asked from Windows directly; no setup |
@@ -482,6 +493,10 @@ mouse's name in the top bar once the mouse is found.
   hidden in the tray's overflow (˄), the card shows by the clock instead: drag the icon onto the
   taskbar to have it right above. **Settings › Pop-up from the tray icon when the profile
   switches** turns it off.
+- **The running mouse.** The app's icon is a mouse (the rodent) that runs on the taskbar button
+  and in the tray while G502 Hub is open. **Settings › Running mouse icon** makes it stand still
+  (the setting is kept). Shortcuts and the EXE in Explorer show it standing still: Windows can't
+  move an icon file.
 - **More of the page below (or above)?** When a page doesn't fit the window, its scrollbar
   flashes toward the rest of it: small pills light up one after another from the scrollbar's
   handle toward the part out of sight, three times. That happens when the page opens, when the

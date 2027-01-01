@@ -1,3 +1,3 @@
 """A G HUB replacement for Logitech G502 mice on Windows (HERO, Proteus Spectrum, Proteus Core, LIGHTSPEED, X LIGHTSPEED, X, X PLUS)."""
 
-__version__ = "1.0.3"
+__version__ = "1.0.4"

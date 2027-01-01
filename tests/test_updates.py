@@ -187,4 +187,4 @@ def test_the_links_are_this_versions_and_the_original_is_credited():
                              ("Original G502 Hub", "https://github.com/Ahmedxsaad/g502-hub")]
     assert about.guide_url() == "https://github.com/MudMan54/g502-hub-windows#readme"
     assert ("github.com/Ahmedxsaad", "https://github.com/Ahmedxsaad") in about.author_links()  # his own links
-    assert (__version__, about.BASED_ON) == ("1.0.3", "0.11.1")
+    assert (__version__, about.BASED_ON) == ("1.0.4", "0.11.1")

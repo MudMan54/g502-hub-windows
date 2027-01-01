@@ -78,9 +78,11 @@ def test_a_window_opened_meanwhile_is_left_alone(monkeypatch):
 
 def test_a_late_tray_gets_the_menu_in_the_right_state():
     calls = []
-    window = SimpleNamespace(_make_tray=lambda: "tray", _update_tray_status=lambda: calls.append("status"))
+    window = SimpleNamespace(_make_tray=lambda: "tray", _update_tray_status=lambda: calls.append("status"),
+                             icon_animator=SimpleNamespace(tray=None))
     app_mod.MainWindow._add_tray(window)
     assert window.tray == "tray" and calls == ["status"]
+    assert window.icon_animator.tray == "tray"  # the running mouse goes in the new tray too
 
 
 # ------------------------------------------------------------ the profile and rule on now

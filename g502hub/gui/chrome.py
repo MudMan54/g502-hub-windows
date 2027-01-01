@@ -60,14 +60,14 @@ def paint_icon(painter, name, rect, color):
                        .pixmap(round(rect.width()), round(rect.height())))
 
 
-LOW_BATTERY = 20  # under this (and not charging), the top bar's battery level flashes red
+LOW_BATTERY = 20  # at or below this (and not charging), the top bar's battery flashes red and green
 
 
 def battery_color(percent, charging):
-    """Green while there's plenty or it charges, amber from 40 %, red under 20 %."""
+    """Green while there's plenty or it charges, amber from 40 %, red at 20 % and below."""
     if charging:
         return theme.OK
-    return theme.DANGER if percent < LOW_BATTERY else theme.AMBER if percent <= 40 else theme.OK
+    return theme.DANGER if percent <= LOW_BATTERY else theme.AMBER if percent <= 40 else theme.OK
 
 
 class Flip:
@@ -482,14 +482,16 @@ class Readout(Flip, QWidget):
 
 class BatteryPill(Flip, QWidget):
     """The battery: a cell that fills to the level, the percentage large, a bolt while it charges.
-    Under 20 % (not charging), the level and the percentage flash red."""
+    At 20 % and below (not charging), its background flashes red and green, the cell and the
+    percentage in white on both."""
 
-    FLASH_MS = 500  # red half a second, dim half a second
+    FLASH_MS = 500  # red half a second, green half a second
+    FLASH_COLORS = ("#d7363e", "#1f9a52")  # deep enough for white to read on either
 
     def __init__(self, parent=None):
         super().__init__(parent)
         self.percent, self.charging = 100, False
-        self.lit = True  # the red half of a flash
+        self.lit = True  # the red half of a flash (False: the green half)
         self._flash = QTimer(self, interval=self.FLASH_MS)
         self._flash.timeout.connect(self._toggle)
         self.setFixedHeight(40)
@@ -509,7 +511,7 @@ class BatteryPill(Flip, QWidget):
 
     @property
     def low(self):
-        return self.percent < LOW_BATTERY and not self.charging
+        return self.percent <= LOW_BATTERY and not self.charging
 
     def _keep_flashing(self):
         """Flash while it's low and on screen (no timer otherwise)."""
@@ -545,18 +547,13 @@ class BatteryPill(Flip, QWidget):
 
     def paintEvent(self, _):
         p = _painter(self)
-        pill(p, self.rect(), theme.SURFACE, "#6a2a33" if self.low else theme.BORDER)
-        if self.low:
-            fill = QColor(theme.DANGER)
-            fill.setAlphaF(0.10)
-            p.setBrush(fill)
-            r = QRectF(self.rect()).adjusted(0.5, 0.5, -0.5, -0.5)
-            p.drawRoundedRect(r, r.height() / 2, r.height() / 2)
-        color = battery_color(self.percent, self.charging)
-        dim = self.low and not self.lit  # the dark half of a flash
-        if dim:
-            color = theme.FAINT
-        outline = QColor(theme.DANGER if self.low else theme.TEXT)
+        if self.low:  # red, then green, then red…
+            back = QColor(self.FLASH_COLORS[0] if self.lit else self.FLASH_COLORS[1])
+            pill(p, self.rect(), back, back.lighter(130))
+        else:
+            pill(p, self.rect(), theme.SURFACE, theme.BORDER)
+        color = "#ffffff" if self.low else battery_color(self.percent, self.charging)
+        outline = QColor("#ffffff" if self.low else theme.TEXT)
         # the cell reads left to right whatever the language, like the battery icon it is
         body = self.fr(13, 12, 30, 16)
         p.setPen(QPen(outline, 1.5))
@@ -566,13 +563,13 @@ class BatteryPill(Flip, QWidget):
         p.setBrush(outline)
         p.drawRoundedRect(QRectF(body.x() + 27.5, 17, 2.5, 6), 1, 1)
         level = QRectF(body.x() + 3, 15, max(3.0, 21 * self.percent / 100), 10)
-        if not dim:
+        if not self.low:
             glow(p, level.center(), 10, color, 0.35)
         p.setBrush(QColor(color))
         p.drawRoundedRect(level, 2, 2)
         f = theme.font(15, QFont.Weight.Bold)
         p.setFont(f)
-        p.setPen(QColor(theme.MUTED if dim else "#ff8a8e" if self.low else theme.TEXT))
+        p.setPen(QColor("#ffffff" if self.low else theme.TEXT))
         tw = text_width(f, self._text())
         p.drawText(self.fr(52, 0, tw + 2, 40), self.lead(), self._text())
         if self.charging:

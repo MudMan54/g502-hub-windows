@@ -651,42 +651,42 @@ Continue?</source>
         <translation>قيمة DPI الحالية على الماوس: المستوى {level} من {total}</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="500"/>
+        <location filename="../chrome.py" line="502"/>
         <source>Battery: {percent} %, charging</source>
         <translation>البطارية: {percent}٪، قيد الشحن</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="502"/>
+        <location filename="../chrome.py" line="504"/>
         <source>Battery: {percent} %, low: charge the mouse soon</source>
         <translation>البطارية: {percent}٪، منخفضة: اشحن الماوس قريبًا</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="504"/>
+        <location filename="../chrome.py" line="506"/>
         <source>Battery: {percent} %</source>
         <translation>البطارية: {percent}٪</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="537"/>
+        <location filename="../chrome.py" line="539"/>
         <source>{percent}%</source>
         <translation>{percent}٪</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="764"/>
+        <location filename="../chrome.py" line="761"/>
         <source>Battery</source>
         <translation>البطارية</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="767"/>
+        <location filename="../chrome.py" line="764"/>
         <source>{percent} %, charging</source>
         <translation>{percent}٪، قيد الشحن</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="768"/>
+        <location filename="../chrome.py" line="765"/>
         <source>{percent} %</source>
         <translation>{percent} %</translation>
     </message>
     <message>
-        <location filename="../chrome.py" line="886"/>
+        <location filename="../chrome.py" line="883"/>
         <source>Undo</source>
         <translation>تراجع</translation>
     </message>
@@ -821,27 +821,27 @@ Click the number to measure yours: double-click here three times at your usual p
 <context>
     <name>EraseDialog</name>
     <message>
-        <location filename="../pages/settings.py" line="284"/>
+        <location filename="../pages/settings.py" line="298"/>
         <source>Erase onboard memory</source>
         <translation>مسح الذاكرة المدمجة</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="289"/>
+        <location filename="../pages/settings.py" line="303"/>
         <source>Pick the profile slots to erase.</source>
         <translation>اختر خانات ملفات التعريف التي تريد مسحها.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="298"/>
+        <location filename="../pages/settings.py" line="312"/>
         <source>Keep at least one profile.</source>
         <translation>أبقِ ملف تعريف واحدًا على الأقل.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="304"/>
+        <location filename="../pages/settings.py" line="318"/>
         <source>Erase</source>
         <translation>مسح</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="322"/>
+        <location filename="../pages/settings.py" line="336"/>
         <source>Erase the selected profile slots? Only the backup saved first can bring them back.</source>
         <translation>مسح خانات ملفات التعريف المحددة؟ لا يمكن استعادتها إلا من النسخة الاحتياطية المحفوظة أولًا.</translation>
     </message>
@@ -2734,43 +2734,43 @@ Click the number to measure yours: double-click here three times at your usual p
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../app.py" line="400"/>
+        <location filename="../app.py" line="402"/>
         <source>Active onboard profile</source>
         <translation>ملف التعريف المدمج النشط</translation>
     </message>
     <message>
-        <location filename="../app.py" line="865"/>
+        <location filename="../app.py" line="868"/>
         <source>{page}  (Ctrl+{n})</source>
         <translation>{page}  (Ctrl+{n})</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1127"/>
+        <location filename="../app.py" line="1130"/>
         <source>PROFILE {n}:  {name}</source>
         <translation>ملف التعريف {n}:  {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1128"/>
+        <location filename="../app.py" line="1131"/>
         <source>PROFILE {n}</source>
         <translation>ملف التعريف {n}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="393"/>
+        <location filename="../app.py" line="395"/>
         <source>The mouse, and how it&apos;s connected</source>
         <translation>الماوس وطريقة اتصاله</translation>
     </message>
     <message>
-        <location filename="../app.py" line="431"/>
+        <location filename="../app.py" line="433"/>
         <source>Discard</source>
         <translation>تجاهل</translation>
     </message>
     <message>
-        <location filename="../app.py" line="437"/>
-        <location filename="../app.py" line="1012"/>
+        <location filename="../app.py" line="439"/>
+        <location filename="../app.py" line="1015"/>
         <source>Write to mouse</source>
         <translation>الكتابة إلى الماوس</translation>
     </message>
     <message>
-        <location filename="../app.py" line="463"/>
+        <location filename="../app.py" line="465"/>
         <source>See what&apos;s new and how to update</source>
         <translation>اطّلع على الجديد وطريقة التحديث</translation>
     </message>
@@ -2780,59 +2780,59 @@ Click the number to measure yours: double-click here three times at your usual p
         <translation>المساعدة</translation>
     </message>
     <message>
-        <location filename="../app.py" line="486"/>
+        <location filename="../app.py" line="488"/>
         <source>On the mouse</source>
         <translation>على الماوس</translation>
     </message>
     <message>
-        <location filename="../app.py" line="489"/>
-        <location filename="../pages/settings.py" line="293"/>
+        <location filename="../app.py" line="491"/>
+        <location filename="../pages/settings.py" line="307"/>
         <source>Profile {n}</source>
         <translation>ملف التعريف {n}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="490"/>
+        <location filename="../app.py" line="492"/>
         <source>In the G9 cycle</source>
         <translation>ضمن تدوير G9</translation>
     </message>
     <message>
-        <location filename="../app.py" line="490"/>
+        <location filename="../app.py" line="492"/>
         <source>Not in the G9 cycle</source>
         <translation>خارج تدوير G9</translation>
     </message>
     <message>
-        <location filename="../app.py" line="491"/>
+        <location filename="../app.py" line="493"/>
         <source>{cycle} · {hz} Hz</source>
         <translation>{cycle} · {hz} هرتز</translation>
     </message>
     <message>
-        <location filename="../app.py" line="496"/>
+        <location filename="../app.py" line="498"/>
         <source>Manage profiles</source>
         <translation>إدارة ملفات التعريف</translation>
     </message>
     <message>
-        <location filename="../app.py" line="507"/>
+        <location filename="../app.py" line="509"/>
         <source>In use</source>
         <translation>قيد الاستخدام</translation>
     </message>
     <message>
-        <location filename="../app.py" line="519"/>
+        <location filename="../app.py" line="521"/>
         <source>No saved profiles yet</source>
         <translation>لا توجد ملفات تعريف محفوظة بعد</translation>
     </message>
     <message>
         <location filename="../app.py" line="300"/>
-        <location filename="../app.py" line="1012"/>
+        <location filename="../app.py" line="1015"/>
         <source>Save</source>
         <translation>حفظ</translation>
     </message>
     <message>
-        <location filename="../app.py" line="646"/>
+        <location filename="../app.py" line="648"/>
         <source>turning ON-BOARD memory on</source>
         <translation>تشغيل ذاكرة ON-BOARD</translation>
     </message>
     <message>
-        <location filename="../app.py" line="632"/>
+        <location filename="../app.py" line="634"/>
         <source>ON-BOARD memory</source>
         <translation>ذاكرة ON-BOARD</translation>
     </message>
@@ -2857,205 +2857,205 @@ Click the number to measure yours: double-click here three times at your usual p
         <translation>تحميل ملف تعريف محفوظ على هذا الكمبيوتر</translation>
     </message>
     <message>
-        <location filename="../app.py" line="394"/>
+        <location filename="../app.py" line="396"/>
         <source>G502 Hub {version}, built {date}</source>
         <translation>G502 Hub {version}، بُني في {date}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="410"/>
+        <location filename="../app.py" line="412"/>
         <source>Click when you&apos;re done editing: the active rule&apos;s profile loads</source>
         <translation>انقر عند انتهاء التعديل: يُحمَّل ملف تعريف القاعدة النشطة</translation>
     </message>
     <message>
-        <location filename="../app.py" line="508"/>
-        <location filename="../app.py" line="1005"/>
+        <location filename="../app.py" line="510"/>
+        <location filename="../app.py" line="1008"/>
         <source>Editing</source>
         <translation>قيد التعديل</translation>
     </message>
     <message>
-        <location filename="../app.py" line="508"/>
+        <location filename="../app.py" line="510"/>
         <source>Active rule</source>
         <translation>القاعدة النشطة</translation>
     </message>
     <message>
-        <location filename="../app.py" line="528"/>
-        <location filename="../app.py" line="537"/>
+        <location filename="../app.py" line="530"/>
+        <location filename="../app.py" line="539"/>
         <source>New profile…</source>
         <translation>ملف تعريف جديد…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="529"/>
+        <location filename="../app.py" line="531"/>
         <source>With the mouse&apos;s factory settings</source>
         <translation>بإعدادات المصنع للماوس</translation>
     </message>
     <message>
-        <location filename="../app.py" line="558"/>
+        <location filename="../app.py" line="560"/>
         <source>Save profile</source>
         <translation>حفظ ملف التعريف</translation>
     </message>
     <message>
-        <location filename="../app.py" line="558"/>
+        <location filename="../app.py" line="560"/>
         <source>My profile</source>
         <translation>ملف التعريف الخاص بي</translation>
     </message>
     <message>
-        <location filename="../app.py" line="572"/>
+        <location filename="../app.py" line="574"/>
         <source>Load a profile</source>
         <translation>تحميل ملف تعريف</translation>
     </message>
     <message>
-        <location filename="../app.py" line="573"/>
+        <location filename="../app.py" line="575"/>
         <source>G502 Hub profiles (*{suffix})</source>
         <translation>ملفات تعريف G502 Hub (*{suffix})</translation>
     </message>
     <message>
-        <location filename="../app.py" line="582"/>
+        <location filename="../app.py" line="584"/>
         <source>Couldn&apos;t load {filename}: {error}</source>
         <translation>تعذّر تحميل {filename}: {error}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="596"/>
+        <location filename="../app.py" line="598"/>
         <source>Done editing</source>
         <translation>إنهاء التعديل</translation>
     </message>
     <message>
-        <location filename="../app.py" line="597"/>
+        <location filename="../app.py" line="599"/>
         <source>Are you done editing “{name}”? It has unsaved changes.</source>
         <translation>هل انتهيت من تعديل “{name}”؟ فيه تغييرات غير محفوظة.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="677"/>
+        <location filename="../app.py" line="679"/>
         <source>Back up the mouse now</source>
         <translation>نسخ الماوس احتياطيًا الآن</translation>
     </message>
     <message>
-        <location filename="../app.py" line="678"/>
+        <location filename="../app.py" line="680"/>
         <source>Restore a backup…</source>
         <translation>استعادة نسخة احتياطية…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="679"/>
+        <location filename="../app.py" line="681"/>
         <source>Open the backups folder</source>
         <translation>فتح مجلد النسخ الاحتياطية</translation>
     </message>
     <message>
-        <location filename="../app.py" line="681"/>
+        <location filename="../app.py" line="683"/>
         <source>Copy details for a bug report</source>
         <translation>نسخ التفاصيل لتقرير خطأ</translation>
     </message>
     <message>
-        <location filename="../app.py" line="683"/>
+        <location filename="../app.py" line="685"/>
         <source>Copied. Paste it into your bug report.</source>
         <translation>تم النسخ. الصقه في تقرير الخطأ.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="692"/>
+        <location filename="../app.py" line="694"/>
         <source>Backing up…</source>
         <translation>جارٍ النسخ الاحتياطي…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="693"/>
+        <location filename="../app.py" line="695"/>
         <source>Backup failed: {error}</source>
         <translation>فشل النسخ الاحتياطي: {error}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="694"/>
+        <location filename="../app.py" line="696"/>
         <source>Saved a backup of the mouse</source>
         <translation>تم حفظ نسخة احتياطية من الماوس</translation>
     </message>
     <message>
-        <location filename="../app.py" line="698"/>
+        <location filename="../app.py" line="700"/>
         <source>Take the tour</source>
         <translation>بدء الجولة</translation>
     </message>
     <message>
-        <location filename="../app.py" line="701"/>
+        <location filename="../app.py" line="703"/>
         <source>Report a bug</source>
         <translation>الإبلاغ عن خطأ</translation>
     </message>
     <message>
-        <location filename="../app.py" line="703"/>
+        <location filename="../app.py" line="705"/>
         <source>Website and guides</source>
         <translation>الموقع والأدلة</translation>
     </message>
     <message>
-        <location filename="../app.py" line="705"/>
+        <location filename="../app.py" line="707"/>
         <source>About G502 Hub</source>
         <translation>حول G502 Hub</translation>
     </message>
     <message>
-        <location filename="../app.py" line="711"/>
+        <location filename="../app.py" line="713"/>
         <source>{connection} · profiles on this PC</source>
         <translation>{connection} · ملفات تعريف على هذا الحاسوب</translation>
     </message>
     <message>
-        <location filename="../app.py" line="712"/>
+        <location filename="../app.py" line="714"/>
         <source>{connection} · onboard memory</source>
         <translation>{connection} · الذاكرة المدمجة</translation>
     </message>
     <message>
-        <location filename="../app.py" line="937"/>
+        <location filename="../app.py" line="940"/>
         <source>{connection} · asleep</source>
         <translation>{connection} · في السكون</translation>
     </message>
     <message>
-        <location filename="../app.py" line="947"/>
+        <location filename="../app.py" line="950"/>
         <source>No mouse</source>
         <translation>لا يوجد ماوس</translation>
     </message>
     <message>
-        <location filename="../app.py" line="947"/>
+        <location filename="../app.py" line="950"/>
         <source>Looking for your mouse…</source>
         <translation>جارٍ البحث عن الماوس…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1651"/>
+        <location filename="../app.py" line="1655"/>
         <source>Moved the saved profiles, rules and macros to {folder}</source>
         <translation>نُقلت ملفات التعريف والقواعد ووحدات الماكرو المحفوظة إلى {folder}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1052"/>
+        <location filename="../app.py" line="1055"/>
         <source>Discard the unsaved changes to “{name}”?</source>
         <translation>هل تريد تجاهل التغييرات غير المحفوظة في «{name}»؟</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1053"/>
+        <location filename="../app.py" line="1056"/>
         <source>Discard unsaved changes and read the mouse again?</source>
         <translation>تجاهل التغييرات غير المحفوظة وقراءة الماوس من جديد؟</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1059"/>
+        <location filename="../app.py" line="1062"/>
         <source>Changes discarded</source>
         <translation>تم تجاهل التغييرات</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1119"/>
+        <location filename="../app.py" line="1122"/>
         <source>EDITING {name}</source>
         <translation>تعديل {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1151"/>
+        <location filename="../app.py" line="1154"/>
         <source>Logitech G HUB is running and may overwrite the mouse&apos;s settings. Quit it from the tray and turn it off in Task Manager › Startup apps.</source>
         <translation>برنامج Logitech G HUB قيد التشغيل وقد يستبدل إعدادات الفأرة. أغلقه من علبة النظام وأوقفه في إدارة المهام › تطبيقات بدء التشغيل.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1165"/>
-        <location filename="../app.py" line="1293"/>
+        <location filename="../app.py" line="1168"/>
+        <location filename="../app.py" line="1297"/>
         <source>Profile {slot}</source>
         <translation>ملف التعريف {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1166"/>
+        <location filename="../app.py" line="1169"/>
         <source>{name}  ·  slot {slot}</source>
         <translation>{name}  ·  الخانة {slot}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1198"/>
+        <location filename="../app.py" line="1201"/>
         <source>Welcome to G502 Hub</source>
         <translation>مرحبًا بك في G502 Hub</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1199"/>
+        <location filename="../app.py" line="1202"/>
         <source>Set up your {model} on Windows: lighting, buttons, DPI, profiles and macros.
 
 What you change is saved on the mouse itself, so it keeps working on any computer, even without this app. This short tour shows where everything is.</source>
@@ -3064,7 +3064,7 @@ What you change is saved on the mouse itself, so it keeps working on any compute
 تُحفظ تغييراتك على الماوس نفسه، لذا يظل يعمل على أي كمبيوتر حتى دون هذا التطبيق. توضح لك هذه الجولة القصيرة مكان كل شيء.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1203"/>
+        <location filename="../app.py" line="1206"/>
         <source>Set up your {model} on Windows: buttons, DPI, profiles and macros.
 
 What you change is saved on the mouse itself, so it keeps working on any computer, even without this app. This short tour shows where everything is.</source>
@@ -3073,45 +3073,45 @@ What you change is saved on the mouse itself, so it keeps working on any compute
 تُحفظ تغييراتك على الماوس نفسه، لذا يظل يعمل على أي كمبيوتر حتى دون هذا التطبيق. توضح لك هذه الجولة القصيرة مكان كل شيء.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1223"/>
+        <location filename="../app.py" line="1226"/>
         <source>Up to 5 DPI levels: G8 and G7 step up and down through them, and the DPI shift level applies while you hold G6. The top bar shows the level in use.</source>
         <translation>حتى 5 مستويات DPI: ينتقل G8 وG7 بينها صعودًا ونزولًا، ويُطبَّق مستوى تحويل DPI ما دمت تضغط على G6. يعرض الشريط العلوي المستوى المستخدم.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1288"/>
+        <location filename="../app.py" line="1292"/>
         <source>{name}, editing</source>
         <translation>{name}، قيد التعديل</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1292"/>
+        <location filename="../app.py" line="1296"/>
         <source>Profile {n}: {name}</source>
         <translation>ملف التعريف {n}: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1297"/>
+        <location filename="../app.py" line="1301"/>
         <source>None</source>
         <translation>لا شيء</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1305"/>
+        <location filename="../app.py" line="1309"/>
         <source>No mouse connected</source>
         <translation>لا يوجد ماوس متصل</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1307"/>
-        <location filename="../app.py" line="1346"/>
+        <location filename="../app.py" line="1311"/>
+        <location filename="../app.py" line="1350"/>
         <source>Profile: {name}</source>
         <translation>ملف التعريف: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1308"/>
-        <location filename="../app.py" line="1347"/>
+        <location filename="../app.py" line="1312"/>
+        <location filename="../app.py" line="1351"/>
         <source>Rule: {name}</source>
         <translation>القاعدة: {name}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="629"/>
-        <location filename="../app.py" line="1206"/>
+        <location filename="../app.py" line="631"/>
+        <location filename="../app.py" line="1209"/>
         <source>Profiles</source>
         <translation>ملفات التعريف</translation>
     </message>
@@ -3121,78 +3121,78 @@ What you change is saved on the mouse itself, so it keeps working on any compute
         <translation>وضع ويندوز أو ذاكرة ON-BOARD</translation>
     </message>
     <message>
-        <location filename="../app.py" line="503"/>
-        <location filename="../app.py" line="630"/>
+        <location filename="../app.py" line="505"/>
+        <location filename="../app.py" line="632"/>
         <source>Windows Mode</source>
         <translation>وضع ويندوز</translation>
     </message>
     <message>
-        <location filename="../app.py" line="509"/>
+        <location filename="../app.py" line="511"/>
         <source>{rule} (default)</source>
         <translation>{rule} (افتراضي)</translation>
     </message>
     <message>
-        <location filename="../app.py" line="512"/>
+        <location filename="../app.py" line="514"/>
         <source>unsaved changes</source>
         <translation>تغييرات غير محفوظة</translation>
     </message>
     <message>
-        <location filename="../app.py" line="541"/>
+        <location filename="../app.py" line="543"/>
         <source>Rename…</source>
         <translation>إعادة تسمية…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="543"/>
+        <location filename="../app.py" line="545"/>
         <source>Duplicate</source>
         <translation>تكرار</translation>
     </message>
     <message>
-        <location filename="../app.py" line="544"/>
+        <location filename="../app.py" line="546"/>
         <source>Export to a file…</source>
         <translation>تصدير إلى ملف…</translation>
     </message>
     <message>
-        <location filename="../app.py" line="546"/>
+        <location filename="../app.py" line="548"/>
         <source>Delete</source>
         <translation>حذف</translation>
     </message>
     <message>
-        <location filename="../app.py" line="631"/>
+        <location filename="../app.py" line="633"/>
         <source>Saved on this PC, picked by your rules</source>
         <translation>محفوظة على هذا الحاسوب وتختارها قواعدك</translation>
     </message>
     <message>
-        <location filename="../app.py" line="633"/>
+        <location filename="../app.py" line="635"/>
         <source>The mouse&apos;s own profiles</source>
         <translation>ملفات تعريف الماوس نفسه</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1005"/>
+        <location filename="../app.py" line="1008"/>
         <source>Unsaved</source>
         <translation>غير محفوظ</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1207"/>
+        <location filename="../app.py" line="1210"/>
         <source>Your mouse holds {n} profiles. This is the one in use: pick another here, or press G9 on the mouse. Every page edits the profile shown here.</source>
         <translation>عدد ملفات التعريف في الماوس: {n}. هذا هو الملف المستخدم حاليًا: اختر غيره من هنا، أو اضغط G9 على الماوس. كل صفحة تعدّل ملف التعريف المعروض هنا.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1212"/>
+        <location filename="../app.py" line="1215"/>
         <source>Lighting</source>
         <translation>الإضاءة</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1213"/>
+        <location filename="../app.py" line="1216"/>
         <source>Colors and effects for the DPI lights and the logo, saved on the mouse. Live effects follow your screen, your music or your game while the app runs.</source>
         <translation>ألوان وتأثيرات لأضواء DPI والشعار، محفوظة على الماوس. التأثيرات الحية تتبع شاشتك أو موسيقاك أو لعبتك أثناء تشغيل التطبيق.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1217"/>
+        <location filename="../app.py" line="1220"/>
         <source>Buttons</source>
         <translation>الأزرار</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1218"/>
+        <location filename="../app.py" line="1221"/>
         <source>Click a button on the picture, then choose what it does on the left: a click, a key, a media key, a DPI change or a macro. Try it now.
 
 The G-Shift tab gives every button a second action, used while you hold the button set to G-Shift.</source>
@@ -3201,82 +3201,82 @@ The G-Shift tab gives every button a second action, used while you hold the butt
 تمنح علامة تبويب G-Shift كل زر وظيفة ثانية تُستخدم أثناء الضغط على الزر المُعيَّن لـ G-Shift.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1222"/>
+        <location filename="../app.py" line="1225"/>
         <source>Sensitivity</source>
         <translation>الحساسية</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1226"/>
+        <location filename="../app.py" line="1229"/>
         <source>Onboard profiles</source>
         <translation>ملفات التعريف المدمجة</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1227"/>
+        <location filename="../app.py" line="1230"/>
         <source>Name each profile, leave it out of the G9 cycle, copy it to another slot, save it to a file or reset it. Backups of the mouse&apos;s memory are under the cards.</source>
         <translation>سمِّ كل ملف تعريف، أو استبعده من تدوير G9، أو انسخه إلى خانة أخرى، أو احفظه في ملف، أو أعد تعيينه. تجد النسخ الاحتياطية لذاكرة الماوس أسفل البطاقات.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1242"/>
+        <location filename="../app.py" line="1245"/>
         <source>Start G502 Hub with your computer, keep it in the tray and change the language. Updates are in About, and the ? button at the top shows this tour again.</source>
         <translation>شغّل G502 Hub مع بدء تشغيل الكمبيوتر، وأبقه في علبة النظام، وغيّر اللغة. التحديثات في صفحة حول، ويعرض الزر ? في الأعلى هذه الجولة مجددًا.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1464"/>
+        <location filename="../app.py" line="1468"/>
         <source>{version} is out</source>
         <translation>صدر {version}</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1477"/>
+        <location filename="../app.py" line="1481"/>
         <source>G502 Hub {version} is out. See About to update it.</source>
         <translation>صدر G502 Hub {version}. حدّثه من صفحة حول.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1230"/>
+        <location filename="../app.py" line="1233"/>
         <source>Macros</source>
         <translation>الماكرو</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1231"/>
+        <location filename="../app.py" line="1234"/>
         <source>Record keys, clicks, scrolling and waits, then put the macro on a button. Macros saved on the mouse work anywhere; ones run by G502 Hub can also type text and repeat while you hold the button.</source>
         <translation>سجّل المفاتيح والنقرات والتمرير وفترات الانتظار، ثم عيّن الماكرو لزر. الماكرو المحفوظ على الماوس يعمل في أي مكان؛ أما الذي يشغّله G502 Hub فيمكنه أيضًا كتابة نص والتكرار أثناء الضغط على الزر.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1235"/>
+        <location filename="../app.py" line="1238"/>
         <source>Games &amp; apps</source>
         <translation>الألعاب والتطبيقات</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1236"/>
+        <location filename="../app.py" line="1239"/>
         <source>Rules change the lighting or switch profile while a game, an app or a video is in front, and switch back when it&apos;s gone.</source>
         <translation>تغيّر القواعد الإضاءة أو تبدّل ملف التعريف أثناء وجود لعبة أو تطبيق أو فيديو في الواجهة، ثم تعيد كل شيء كما كان عند انتهائه.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1238"/>
+        <location filename="../app.py" line="1241"/>
         <source>Rules switch profile while a game, an app or a video is in front, and switch back when it&apos;s gone.</source>
         <translation>تبدّل القواعد ملف التعريف أثناء وجود لعبة أو تطبيق أو فيديو في الواجهة، ثم تعيده كما كان عند انتهائه.</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1241"/>
+        <location filename="../app.py" line="1244"/>
         <source>Settings</source>
         <translation>الإعدادات</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1260"/>
+        <location filename="../app.py" line="1263"/>
         <source>Open G502 Hub</source>
         <translation>فتح G502 Hub</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1262"/>
+        <location filename="../app.py" line="1265"/>
         <source>Quit</source>
         <translation>خروج</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1447"/>
+        <location filename="../app.py" line="1451"/>
         <source>quitting</source>
         <translation>الخروج</translation>
     </message>
     <message>
-        <location filename="../app.py" line="1518"/>
+        <location filename="../app.py" line="1522"/>
         <source>G502 Hub keeps running in the tray. Quit it from the tray menu.</source>
         <translation>يواصل G502 Hub العمل في علبة النظام. للخروج منه استخدم قائمة علبة النظام.</translation>
     </message>
@@ -4263,192 +4263,202 @@ Runtime &amp; sandbox
         <translation>الإعدادات</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="90"/>
+        <location filename="../pages/settings.py" line="91"/>
         <source>Settings</source>
         <translation>الإعدادات</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="118"/>
+        <location filename="../pages/settings.py" line="119"/>
         <source>Language</source>
         <translation>اللغة</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="108"/>
+        <location filename="../pages/settings.py" line="109"/>
         <source>System default ({language})</source>
         <translation>افتراضي النظام ({language})</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="104"/>
+        <location filename="../pages/settings.py" line="105"/>
         <source>General</source>
         <translation>عام</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="119"/>
+        <location filename="../pages/settings.py" line="120"/>
         <source>Restart required. Please quit G502 Hub from the tray menu and open it again to apply.</source>
         <translation>يلزم إعادة التشغيل. أغلق G502 Hub من قائمة علبة النظام ثم افتحه مجددًا لتطبيق التغيير.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="132"/>
+        <location filename="../pages/settings.py" line="133"/>
         <source>Keep running in the tray when I close the window</source>
         <translation>مواصلة العمل في علبة النظام عند إغلاق النافذة</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="151"/>
+        <location filename="../pages/settings.py" line="160"/>
         <source>Updates</source>
         <translation>التحديثات</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="140"/>
+        <location filename="../pages/settings.py" line="141"/>
         <source>Show DPI and profile changes on screen</source>
         <translation>إظهار تغييرات DPI وملف التعريف على الشاشة</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="126"/>
+        <location filename="../pages/settings.py" line="127"/>
         <source>Start G502 Hub when I log in</source>
         <translation>تشغيل G502 Hub عند تسجيل الدخول</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="127"/>
+        <location filename="../pages/settings.py" line="128"/>
         <source>In the tray, ready for your rules and live effects.</source>
         <translation>في علبة النظام، جاهز لقواعدك وتأثيراتك الحية.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="149"/>
+        <location filename="../pages/settings.py" line="158"/>
         <source>Updates in About</source>
         <translation>التحديثات في صفحة حول</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="155"/>
+        <location filename="../pages/settings.py" line="164"/>
         <source>Mouse picture</source>
         <translation>صورة الماوس</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="160"/>
+        <location filename="../pages/settings.py" line="169"/>
         <source>Logitech&apos;s photo of your mouse</source>
         <translation>صورة Logitech للماوس الخاص بك</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="226"/>
+        <location filename="../pages/settings.py" line="235"/>
         <source>Restart G502 Hub?</source>
         <translation>إعادة تشغيل G502 Hub؟</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="227"/>
+        <location filename="../pages/settings.py" line="236"/>
         <source>The new language shows after a restart. Restart now?</source>
         <translation>ستظهر اللغة الجديدة بعد إعادة التشغيل. هل تريد إعادة التشغيل الآن؟</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="212"/>
+        <location filename="../pages/settings.py" line="221"/>
         <source>G502 Hub {version} is out (you have {current}).</source>
         <translation>صدر G502 Hub {version} (لديك {current}).</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="133"/>
+        <location filename="../pages/settings.py" line="134"/>
         <source>Game rules, Lua scripts, macros run by the app, live lighting and the DPI popup only work while G502 Hub runs. Settings saved on the mouse work either way.</source>
         <translation>تعمل قواعد الألعاب وبرامج Lua النصية ووحدات الماكرو التي يشغلها التطبيق والإضاءة المباشرة والنافذة المنبثقة لـ DPI فقط أثناء تشغيل G502 Hub. أما الإعدادات المحفوظة على الماوس فتعمل في كلتا الحالتين.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="145"/>
+        <location filename="../pages/settings.py" line="146"/>
         <source>Pop-up from the tray icon when the profile switches</source>
         <translation>إشعار منبثق من أيقونة شريط المهام عند تبديل ملف التعريف</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="146"/>
+        <location filename="../pages/settings.py" line="147"/>
         <source>With the rule that switched it; not while G502 Hub is in front.</source>
         <translation>مع القاعدة التي بدّلته؛ لا يظهر ما دام G502 Hub في المقدمة.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="167"/>
+        <location filename="../pages/settings.py" line="153"/>
+        <source>Running mouse icon</source>
+        <translation>أيقونة الفأر الراكض</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="154"/>
+        <source>The mouse on the taskbar and in the tray runs while G502 Hub is open; off, it stands still.</source>
+        <translation>يركض الفأر في شريط المهام وفي منطقة الإعلام ما دام G502 Hub مفتوحًا؛ وعند الإيقاف يبقى ساكنًا.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settings.py" line="176"/>
         <source>Onboard memory</source>
         <translation>الذاكرة المدمجة</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="177"/>
+        <location filename="../pages/settings.py" line="186"/>
         <source>Ask before changing the primary and secondary buttons</source>
         <translation>السؤال قبل تغيير الزرين الأساسي والثانوي</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="178"/>
+        <location filename="../pages/settings.py" line="187"/>
         <source>G1 and G2, the left and right buttons.</source>
         <translation>G1 وG2، الزران الأيسر والأيمن.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="181"/>
+        <location filename="../pages/settings.py" line="190"/>
         <source>Erase…</source>
         <translation>مسح…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="185"/>
+        <location filename="../pages/settings.py" line="194"/>
         <source>Erase onboard profiles</source>
         <translation>مسح ملفات التعريف المدمجة</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="193"/>
+        <location filename="../pages/settings.py" line="202"/>
         <source>Edit mode</source>
         <translation>وضع التعديل</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="196"/>
+        <location filename="../pages/settings.py" line="205"/>
         <source>{minutes} min</source>
         <translation>{minutes} د</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="200"/>
+        <location filename="../pages/settings.py" line="209"/>
         <source>Edit mode ends after</source>
         <translation>ينتهي وضع التعديل بعد</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="201"/>
+        <location filename="../pages/settings.py" line="210"/>
         <source>A profile loaded to edit (the EDITING chip) goes back to the rules&apos; profile after this long without a change or a click in G502 Hub. If it has unsaved changes, you&apos;re asked first.</source>
         <translation>يعود ملف التعريف المحمَّل للتعديل (شارة «تعديل») إلى ملف تعريف القواعد بعد هذه المدة دون تغيير أو نقرة في G502 Hub. وإن كانت فيه تغييرات غير محفوظة، يُسأل أولًا.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="214"/>
+        <location filename="../pages/settings.py" line="223"/>
         <source>G502 Hub {version} is the latest version.</source>
         <translation>الإصدار {version} من G502 Hub هو الأحدث.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="215"/>
+        <location filename="../pages/settings.py" line="224"/>
         <source>You have G502 Hub {version}.</source>
         <translation>لديك G502 Hub {version}.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="232"/>
+        <location filename="../pages/settings.py" line="241"/>
         <source>Logitech&apos;s product photo of the {model}. It&apos;s their image, so G502 Hub doesn&apos;t include it: it was downloaded from logitechg.com the first time the app saw this mouse, and is kept in {path}.</source>
         <translation>صورة منتج {model} من Logitech. إنها صورتهم، لذا لا يتضمنها G502 Hub: نُزّلت من logitechg.com أول مرة رأى فيها التطبيق هذا الماوس، وهي محفوظة في {path}.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="238"/>
+        <location filename="../pages/settings.py" line="247"/>
         <source>Downloaded once from logitechg.com and kept in {path}.</source>
         <translation>نُزّلت مرة واحدة من logitechg.com وتُحفظ في {path}.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="241"/>
+        <location filename="../pages/settings.py" line="250"/>
         <source>Downloading…</source>
         <translation>جارٍ التنزيل…</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="241"/>
+        <location filename="../pages/settings.py" line="250"/>
         <source>Download again</source>
         <translation>تنزيل مجددًا</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="247"/>
+        <location filename="../pages/settings.py" line="256"/>
         <source>Off (Windows Mode): the profiles are saved on this PC. The one in use is copied into slot 1 of the mouse when it&apos;s loaded or saved.</source>
         <translation>متوقفة (وضع ويندوز): ملفات التعريف محفوظة على هذا الحاسوب. يُنسخ الملف المستخدم إلى الخانة 1 في الماوس عند تحميله أو حفظه.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="171"/>
+        <location filename="../pages/settings.py" line="180"/>
         <source>ON-BOARD memory</source>
         <translation>ذاكرة ON-BOARD</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="186"/>
+        <location filename="../pages/settings.py" line="195"/>
         <source>Empties onboard profile slots. A backup is saved first.</source>
         <translation>يفرغ خانات ملفات التعريف في الذاكرة المدمجة. تُحفظ نسخة احتياطية أولًا.</translation>
     </message>
     <message>
-        <location filename="../pages/settings.py" line="245"/>
+        <location filename="../pages/settings.py" line="254"/>
         <source>On: the profiles are the mouse&apos;s own slots, and changes go to the mouse right away.</source>
         <translation>مشغّلة: ملفات التعريف هي خانات الماوس نفسه، وتصل التغييرات إلى الماوس فورًا.</translation>
     </message>

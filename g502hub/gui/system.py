@@ -202,21 +202,7 @@ def _tray_card_class():
 # ------------------------------------------------------------ app icon
 
 def app_icon():
-    """The app's mark (a dark tile with a lit cyan dot) at the sizes Windows asks for."""
-    from PySide6.QtCore import QPointF, QRectF, Qt
-    from PySide6.QtGui import QColor, QIcon, QPainter, QPen, QPixmap
-    from . import theme
-    from .chrome import dot
-    icon = QIcon()
-    for s in (16, 20, 24, 32, 40, 48, 64, 128, 256):
-        pm = QPixmap(s, s)
-        pm.fill(Qt.GlobalColor.transparent)
-        p = QPainter(pm)
-        p.setRenderHint(QPainter.RenderHint.Antialiasing)
-        p.setPen(QPen(QColor("#262b36"), max(1, s / 38)))
-        p.setBrush(QColor("#07080b"))
-        p.drawRoundedRect(QRectF(0.5, 0.5, s - 1, s - 1), s * 0.27, s * 0.27)
-        dot(p, QPointF(s / 2, s / 2), s * 0.42, theme.ACCENT)
-        p.end()
-        icon.addPixmap(pm)
-    return icon
+    """The app's icon, standing still: the mouse (the rodent) on its black tile (gui/appmark.py,
+    which also runs it on the taskbar and in the tray)."""
+    from . import appmark
+    return appmark.app_icon()

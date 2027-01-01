@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.0.4 (2027-01-01)
+
+### Changed
+
+- **A new app icon: a running mouse** (the rodent), grey with pink ears, nose, paws and tail, on a
+  black tile, in place of the dark tile with a cyan dot. While G502 Hub is open
+  it runs on the taskbar button and in the tray (legs striding, tail waving, ears and nose
+  twitching; eight frames a stride, ten a second). **Settings › Running mouse icon** makes it stand
+  still. The EXE's icon is a still frame of the same drawing, written by `tools/make_icon.py`; at
+  24 px and smaller the mouse is drawn closer and bolder so it stays clear.
+- **Low battery**: at 20 % and below (it was under 20 %), when the mouse isn't charging, the
+  battery readout's background flashes red and green, half a second each, with the level and the
+  percentage in white on both.
+
 ## 1.0.3 (2027-01-01)
 
 ### Added

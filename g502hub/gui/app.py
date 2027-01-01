@@ -15,7 +15,7 @@ from PySide6.QtWidgets import (QAbstractSpinBox, QApplication, QButtonGroup, QFr
 from .. import about, pcprofiles, settings, winplat
 from ..device import saved_leds
 from ..keylabels import KeyLabels
-from . import appicons, labels, pcactions, system, theme, unsaved
+from . import appicons, appmark, labels, pcactions, system, theme, unsaved
 from ..pcprofiles import DEFAULT as DEFAULT_PROFILE
 from .collector import MainThreadCollector
 from .chrome import (ONBOARD_RED, Backdrop, BatteryPill, DeviceCard, DeviceChip, HelpButton, Mark, Menu, ProfilePill,
@@ -358,6 +358,8 @@ class MainWindow(QMainWindow):
         self.live.colors.connect(self._live_light)
         self.live.status.connect(self._status)
         self.tray = self._make_tray()
+        self.icon_animator = appmark.IconAnimator(self, self.tray)  # the mouse runs on the taskbar and tray
+        self.icon_animator.set_running(settings.load().get("animate_icon", True))
         # A pop-up from the tray icon when the profile switches (the last one, once switching settles)
         self._seen_profile = None
         self._popup_timer = QTimer(self, singleShot=True, interval=PROFILE_POPUP_DELAY_MS,
@@ -767,6 +769,7 @@ class MainWindow(QMainWindow):
             page.restart_app = self.restart
             page.show_tour = self.start_tour
             page.open_about = lambda: self.open_page(AboutPage)
+            page.animate_icon_changed = self.icon_animator.set_running
         if isinstance(page, AboutPage):
             page.restart_app = self.restart
 
@@ -1269,6 +1272,7 @@ class MainWindow(QMainWindow):
     def _add_tray(self):
         """A tray turned up after G502 Hub started: put the icon in it."""
         self.tray = self._make_tray()
+        self.icon_animator.tray = self.tray
         if self.tray is not None:
             self._update_tray_status()
 

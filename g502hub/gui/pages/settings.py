@@ -81,6 +81,7 @@ class SettingsPage(Page):
         self.toggle_onboard = None  # set by the window: asks about unsaved changes first
         self.edit_timeout_changed = None  # set by the window: edit mode's time starts over
         self.open_about = None  # set by the window: updates live in About
+        self.animate_icon_changed = None  # set by the window: the mouse on the taskbar runs, or stops
         self.center = QScrollArea()
         self.center.setWidgetResizable(True)
         inner = QWidget()
@@ -145,6 +146,14 @@ class SettingsPage(Page):
         col.addWidget(setting(self.tr("Pop-up from the tray icon when the profile switches"),
                               self.tr("With the rule that switched it; not while G502 Hub is in front."),
                               self.profile_popup))
+        col.addWidget(line())
+        self.animate_icon = Switch()
+        self.animate_icon.setChecked(settings.load().get("animate_icon", True))
+        self.animate_icon.toggled.connect(self._animate_icon)
+        col.addWidget(setting(self.tr("Running mouse icon"),
+                              self.tr("The mouse on the taskbar and in the tray runs while G502 Hub is open; "
+                                      "off, it stands still."),
+                              self.animate_icon))
         col.addWidget(line())
         to_about = LinkButton(self.tr("Updates in About") + "  ›")
         to_about.clicked.connect(lambda: self.open_about and self.open_about())
@@ -269,6 +278,11 @@ class SettingsPage(Page):
         if dialog.exec() != QDialog.DialogCode.Accepted:
             return
         self.state.erase_slots(dialog.slots())
+
+    def _animate_icon(self, on):
+        settings.update(animate_icon=on)
+        if self.animate_icon_changed:
+            self.animate_icon_changed(on)
 
     def _toggle_photo(self):
         self.view.fetch_photo()

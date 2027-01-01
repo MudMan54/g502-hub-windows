@@ -25,8 +25,8 @@ def app():
 def test_battery_is_green_then_amber_then_red_and_green_while_charging():
     assert chrome.battery_color(80, False) == theme.OK
     assert chrome.battery_color(40, False) == theme.AMBER
-    assert chrome.battery_color(20, False) == theme.AMBER
-    assert chrome.battery_color(19, False) == theme.DANGER
+    assert chrome.battery_color(21, False) == theme.AMBER
+    assert chrome.battery_color(20, False) == theme.DANGER
     assert chrome.battery_color(5, True) == theme.OK
 
 
@@ -40,19 +40,23 @@ def test_the_battery_pill_says_the_level_and_marks_it_low(app):
     assert not pill.low and pill.sizeHint().width() > chrome.BatteryPill().sizeHint().width() - 1
 
 
-def test_under_20_percent_the_battery_level_flashes_red(app):
+def test_at_20_percent_and_below_the_battery_background_flashes_red_and_green(app):
+    from PySide6.QtGui import QColor
     pill = chrome.BatteryPill()
-    pill.show_battery(20, False)
+    pill.show_battery(21, False)
     pill.show()
-    assert not pill.low and not pill._flash.isActive()  # 20 %: not yet
-    pill.show_battery(19, False)
+    assert not pill.low and not pill._flash.isActive()  # 21 %: not yet
+    pill.show_battery(20, False)
     assert pill.low and pill._flash.isActive() and pill._flash.interval() == 500 and pill.lit
     assert "low" in pill.toolTip()
+
+    def background():
+        return pill.grab().toImage().pixelColor(pill.width() - 6, pill.height() // 2)
+    assert background() == QColor(chrome.BatteryPill.FLASH_COLORS[0])  # red
     pill._toggle()
-    assert not pill.lit
-    pill.grab()  # the dim half paints
+    assert not pill.lit and background() == QColor(chrome.BatteryPill.FLASH_COLORS[1])  # green
     pill._toggle()
-    pill.grab()  # the red half too
+    assert background() == QColor(chrome.BatteryPill.FLASH_COLORS[0])  # red again
     pill.show_battery(19, True)  # charging: steady
     assert not pill._flash.isActive() and pill.lit
     pill.show_battery(5, False)
