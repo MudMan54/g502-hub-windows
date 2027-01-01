@@ -1,5 +1,54 @@
 # G502 Hub for Windows
 
+**Latest: version 1.0.3, January 1, 2027** ·
+[Download `G502Hub.exe` or the zip](https://github.com/MudMan54/g502-hub-windows/releases/latest) ·
+Windows 10 and 11 · G502 HERO, Proteus Spectrum, Proteus Core, LIGHTSPEED, X, X LIGHTSPEED and
+X PLUS ([details](#supported-mice)) · Quit G HUB first ([why](#before-you-start-quit-g-hub)) ·
+Based on G502 Hub 0.11.1 by Ahmed Saad · Free and open source (GPL-3)
+
+## What's new
+
+**1.0.3 · January 1, 2027**
+
+- **Each rule shows its program's icon**, the one Windows shows for the game's or app's `.exe`: on
+  the rule cards, beside the profile name in the top bar while the rule is on (with the profile's
+  color as a dot on its corner), in the profile menu, on the card over the tray icon, and in
+  **+ New rule** and **Pick a program…**. Icons are kept in `%LOCALAPPDATA%\G502 Hub\icons`, so
+  they still show after the program closes. [More](#games--apps-rules)
+
+**1.0.2 · December 31, 2026**
+
+- The GitHub build runs on the Node.js 24 versions of its actions. No changes to the app.
+
+**1.0.1 · December 30, 2026**
+
+- **Everything in `Documents\g502`**: profiles, with `rules`, `macros` (now a file each) and
+  `scripts` folders, and every Load and Save opens there. 1.0.0's `Documents\G502 Hub` moves over
+  by itself at the first start.
+- **Editing in the top bar, for everything**: buttons, Sensitivity, lighting, rules, macros and
+  scripts. The DPI and battery step aside, a yellow **Discard** and a dark red **Save** slide in,
+  and **Esc** puts it all back. The rule editor has its own **Discard** too.
+- **Double-click speed measuring**: click the number beside the DPI and double-click three times
+  at your usual pace; the speed that suits you is set. [More](#double-click-speed)
+- **Each profile keeps its own DPI level**, when you switch away and back and after a restart.
+- **Room for messages**: the note when an app comes to the front shows for three seconds, and the
+  DPI and battery step aside while any note shows.
+- The **?** help button is in the left rail below GAMES & APPS, scrollbars flash toward what's out
+  of sight, and the Scripts page has **Save to .lua…**.
+- A smaller, faster-starting EXE (the zip has a folder version that starts quicker still), Qt's
+  dialog buttons in your language, and a rare crash fixed.
+
+**1.0.0 · December 29, 2026**
+
+- The first Windows release: **Windows Mode** (profiles on this PC, as many as you like) and
+  **ON-BOARD memory**, G HUB-style rules for games and apps with a wait before letting go, the
+  double-click speed beside the DPI, labelled buttons, and the profile and rule on the tray icon.
+  [What's different from G HUB](#whats-different-from-logitech-g-hub)
+
+Every change is in [CHANGELOG.md](CHANGELOG.md).
+
+## Overview
+
 An unofficial G HUB alternative for Logitech G502 mice, on Windows 10 and 11. Version 1.0.3 is a
 Windows version of [G502 Hub](https://github.com/Ahmedxsaad/g502-hub) 0.11.1 by Ahmed Saad (see
 [Credits](#credits)): it talks to the mouse over
